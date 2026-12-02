@@ -55,11 +55,20 @@ function defaultStorage() {
   try { return globalThis.sessionStorage ?? null; } catch { return null; }
 }
 
+// "No data" (the source doesn't cover this country or year) is different from an
+// outage (timeout, network error, 5xx). Only "no data" may fall back to estimates;
+// an outage is reported as "Couldn't check" so real holidays aren't silently replaced.
+function noData(message) {
+  const err = new Error(message);
+  err.noData = true;
+  return err;
+}
+
 // A "successful" response with no holidays in it is treated as a failure, never cached:
 // an empty Singapore list would silently make every leave count wrong.
 function checkShape(country, raw) {
   const list = holidaySource(country) === 'holidayexplore' ? raw?.holidays : raw;
-  if (!Array.isArray(list) || list.length === 0) throw new Error(`No holiday data for ${country}`);
+  if (!Array.isArray(list) || list.length === 0) throw noData(`No holiday data for ${country}`);
 }
 
 async function getJson(url, fetchFn, timeoutMs) {
@@ -67,6 +76,8 @@ async function getJson(url, fetchFn, timeoutMs) {
   const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
     const res = await fetchFn(url, { signal: controller.signal });
+    if (res.status === 204) return null; // Nager: country not covered
+    if (res.status === 404) throw noData(`No holiday data at ${url}`);
     if (!res.ok) throw new Error(`Holiday request failed with HTTP ${res.status}: ${url}`);
     return await res.json();
   } finally {
@@ -104,8 +115,9 @@ export async function fetchHolidays(country, place, { year = thisYear(), fetchFn
     list = applyFilter(country, raw, place);
     if (list.length < minCount) throw new Error(`Only ${list.length} holidays for ${country}, expected at least ${minCount}`);
   } catch (err) {
-    if (!fallback) throw err;
-    list = await fetchPreviousYear(country, year, fetchFn, timeoutMs);
+    if (!fallback || !err.noData) throw err;
+    // Estimates are not cached, so the next search asks the real source again.
+    return fetchPreviousYear(country, year, fetchFn, timeoutMs);
   }
 
   try { storage?.setItem(key, JSON.stringify(list)); } catch { /* ignore */ }

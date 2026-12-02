@@ -211,3 +211,38 @@ test('cache is per year', async () => {
   assert.equal(calls, 2);
   assert.equal(out[0].date, '2028-01-01');
 });
+
+// --- outages must not turn into estimated holidays ----------------------------
+
+test('a timeout does not fall back to estimated dates', async () => {
+  const urls = [];
+  const fetchFn = (u, { signal }) => {
+    urls.push(u);
+    if (u.includes('caldays')) return Promise.resolve(okResponse(caldaysLK));
+    return new Promise((_, reject) => signal.addEventListener('abort', () => reject(new Error('aborted'))));
+  };
+  await assert.rejects(fetchHolidays('JP', { id: 'tokyo', country: 'JP' }, { year: 2027, fetchFn, storage: memoryStorage(), timeoutMs: 50 }));
+  assert.ok(!urls.some((u) => u.includes('caldays')), 'caldays must not be called');
+});
+
+test('a server error does not fall back to estimated dates', async () => {
+  const urls = [];
+  const fetchFn = async (u) => { urls.push(u); return u.includes('caldays') ? okResponse(caldaysLK) : { ok: false, status: 503, json: async () => ({}) }; };
+  await assert.rejects(fetchHolidays('JP', { id: 'tokyo', country: 'JP' }, { year: 2027, fetchFn, storage: memoryStorage() }));
+  assert.ok(!urls.some((u) => u.includes('caldays')));
+});
+
+test('estimated (fallback) holidays are not cached; the next call tries the real source again', async () => {
+  const storage = memoryStorage();
+  let nagerHasData = false;
+  const real = [{ date: '2027-02-04', name: 'Independence Day', global: true, counties: null, types: ['Public'] }];
+  const fetchFn = async (u) => {
+    if (u.includes('caldays')) return okResponse(caldaysLK);
+    return nagerHasData ? okResponse(real) : { ok: true, status: 204, json: async () => { throw new SyntaxError('Unexpected end of JSON input'); } };
+  };
+  const first = await fetchHolidays('LK', { id: 'kandy', country: 'LK' }, { year: 2027, fetchFn, storage });
+  assert.ok(first.every((h) => h.estimatedFrom));
+  nagerHasData = true;
+  const second = await fetchHolidays('LK', { id: 'kandy', country: 'LK' }, { year: 2027, fetchFn, storage });
+  assert.deepEqual(second, [{ date: '2027-02-04', name: 'Independence Day' }]);
+});
