@@ -4,7 +4,7 @@ Pick what you enjoy and when you'd like to go. Trip Finder suggests trips from S
 
 **Live site:** https://zaneho.github.io/trip-finder/
 
-![Trip Finder results](docs/preview/9-visa-flight-calendar.jpg)
+![Trip Finder results](docs/preview/8-exchange-rates.jpg)
 
 ## What each trip shows
 
