@@ -39,3 +39,9 @@ test('duplicate photos are shown once', () => {
 test('missing highlights for a place gives an empty strip', () => {
   assert.deepEqual(pickHighlights(undefined, ['history']), []);
 });
+
+test('new interests pick photos from their own categories', () => {
+  const h = { city: img('Tokyo'), themeparks: [img('Tokyo Disneyland')], museums: [img('Tokyo National Museum')], hotsprings: [img('Hakone')] };
+  assert.deepEqual(pickHighlights(h, ['themeparks', 'museums', 'hotsprings']).map((p) => p.name), ['Tokyo', 'Tokyo Disneyland', 'Tokyo National Museum']);
+  assert.deepEqual(pickHighlights(h, ['hotsprings', 'food']).map((p) => p.name), ['Tokyo', 'Hakone']);
+});

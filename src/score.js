@@ -50,6 +50,13 @@ export function interestMatch({ interests, scaled, climate, snowClimate = climat
     else if (i === 'snow') parts.snow = passesSnow(snowClimate) ? scaled.ski ?? 0 : 0;
     else if (i === 'beaches') parts.beaches = passesBeach(climate) ? scaled.beaches ?? 0 : 0;
     else if (i === 'festivals') parts.festivals = destHolidaysInRange === 0 ? 0 : destHolidaysInRange === 1 ? 60 : 100;
+    else if (i === 'food') parts.food = Math.round(((scaled.michelin ?? 0) + (scaled.markets ?? 0) + ((scaled.gastronomy ?? 0) > 0 ? 100 : 0)) / 3);
+    else if (i === 'themeparks') parts.themeparks = scaled.themeparks ?? 0;
+    else if (i === 'museums') parts.museums = scaled.museums ?? 0;
+    else if (i === 'hotsprings') parts.hotsprings = scaled.hotsprings ?? 0;
+    else if (i === 'shopping') parts.shopping = scaled.malls ?? 0;
+    else if (i === 'nightlife') parts.nightlife = scaled.nightlife ?? 0;
+    else if (i === 'diving') parts.diving = passesBeach(climate) ? scaled.diving ?? 0 : 0;
   }
   const values = Object.values(parts);
   const score = values.length ? Math.round(values.reduce((a, b) => a + b, 0) / values.length) : 0;
@@ -114,6 +121,24 @@ export function describeTrip(trip, interests) {
     else if (passesBeach(c)) lines.push(`${plural(counts.beaches, 'beach', 'beaches')} within 150 km, warm and dry`);
     else lines.push(`Beaches nearby, but too cool or wet in ${monthName}`);
   }
+  if (interests.includes('food')) {
+    const bits = [
+      counts.gastronomy ? 'UNESCO City of Gastronomy nearby' : '',
+      counts.michelin ? `${plural(counts.michelin, 'Michelin-starred restaurant')} within 150 km` : '',
+      counts.markets ? `${plural(counts.markets, 'food market and food court', 'food markets and food courts')} within 15 km` : '',
+    ].filter(Boolean);
+    lines.push(bits.length ? bits.join(' · ') : 'Few food listings found nearby');
+  }
+  if (interests.includes('themeparks')) lines.push(`${plural(counts.themeparks ?? 0, 'theme park')} within 150 km`);
+  if (interests.includes('museums')) lines.push(`${plural(counts.museums ?? 0, 'museum')} within 150 km`);
+  if (interests.includes('hotsprings')) lines.push(`${plural(counts.hotsprings ?? 0, 'hot spring')} within 150 km`);
+  if (interests.includes('shopping')) lines.push(`${plural(counts.malls ?? 0, 'shopping mall')} within 15 km`);
+  if (interests.includes('nightlife')) lines.push(`${plural(counts.nightlife ?? 0, 'bar, pub or club', 'bars, pubs and clubs')} within 10 km`);
+  if (interests.includes('diving')) {
+    if (!counts.diving) lines.push('No dive centres listed within 50 km');
+    else if (passesBeach(c)) lines.push(`${plural(counts.diving, 'dive centre or site', 'dive centres and sites')} within 50 km, warm and dry`);
+    else lines.push(`Diving nearby, but too cool or wet in ${monthName}`);
+  }
   const list = clashes.map((h) => `${h.name} (${shortDate(h.date)})`).join(', ');
   if (trip.holidaysUnknown) lines.push(`Couldn't check local holidays for ${countryName(trip.place.country)}`);
   else if (interests.includes('festivals')) lines.push(clashes.length ? `Local holidays: ${list}` : 'No local holidays during these dates');
@@ -122,7 +147,11 @@ export function describeTrip(trip, interests) {
   return lines;
 }
 
-const INTEREST_LABEL = { beaches: 'beaches', snow: 'snow & skiing', history: 'history & heritage', nature: 'nature & hiking', festivals: 'festivals' };
+const INTEREST_LABEL = {
+  beaches: 'beaches', snow: 'snow & skiing', history: 'history & heritage', nature: 'nature & hiking', festivals: 'festivals',
+  food: 'food', themeparks: 'theme parks', museums: 'museums & art', hotsprings: 'hot springs', shopping: 'shopping',
+  nightlife: 'nightlife', diving: 'diving & snorkelling',
+};
 
 export function noMatchMessage({ year, interests, month }) {
   const when = month == null ? String(year) : MONTHS[month - 1];

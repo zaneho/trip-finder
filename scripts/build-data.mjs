@@ -1,6 +1,8 @@
 // One-off data build: run with `node scripts/build-data.mjs` from the project root.
 // Writes data/climate.json (Open-Meteo monthly averages over the last 5 complete years),
-// data/meta.json (which years those are) and
+// data/meta.json (which years those are) and data/interests.json (Wikidata counts within
+// 150 km, plus OpenStreetMap counts of markets, malls, bars and dive centres).
+// Previously:
 // data/interests.json (Wikidata counts within 150 km of each place).
 
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -50,7 +52,74 @@ const CATEGORIES = {
   parks: '?item wdt:P31/wdt:P279* wd:Q46169 .',
   ski: '?item wdt:P31 wd:Q130003 .',
   beaches: '?item wdt:P31 wd:Q40080 .',
+  // amusement park, theme park, water park
+  themeparks: 'VALUES ?cls { wd:Q194195 wd:Q2416723 wd:Q740326 } ?item wdt:P31 ?cls .',
+  // museum, art museum
+  museums: 'VALUES ?cls { wd:Q33506 wd:Q207694 } ?item wdt:P31 ?cls .',
+  // hot spring, onsen
+  hotsprings: 'VALUES ?cls { wd:Q177380 wd:Q655311 } ?item wdt:P31 ?cls .',
+  // restaurants awarded a Michelin star
+  michelin: '?item wdt:P166 wd:Q20824563 .',
+  // UNESCO Creative Cities with the role "City of Gastronomy" (a qualifier on the membership statement)
+  gastronomy: '?st pq:P2868 wd:Q60617577 . ?item ?p ?st .',
 };
+
+// OpenStreetMap counts via Overpass, one query per place (radius in metres).
+const OSM = {
+  markets: ['nwr["amenity"~"^(marketplace|food_court)$"]', 15000],
+  malls: ['nwr["shop"="mall"]', 15000],
+  nightlife: ['nwr["amenity"~"^(bar|pub|nightclub)$"]', 10000],
+  diving: ['nwr["sport"="scuba_diving"]', 50000],
+};
+
+const OVERPASS = 'https://overpass-api.de/api';
+const OSM_CACHE = 'data/osm-counts.json';
+
+// Overpass allows a couple of queries at a time per IP. Wait for a free slot
+// (its /status page says when), and back off on 429 or timeouts.
+async function waitForSlot() {
+  for (let i = 0; i < 20; i++) {
+    const text = await fetch(`${OVERPASS}/status`, { headers: UA }).then((r) => r.text()).catch(() => '');
+    if (/\d+ slots? available now/.test(text)) return;
+    const secs = Math.min(...[...text.matchAll(/in (\d+) seconds/g)].map((m) => Number(m[1])), 60);
+    await sleep((Number.isFinite(secs) ? secs + 2 : 15) * 1000);
+  }
+}
+
+async function osmCounts(p) {
+  const body = Object.values(OSM).map(([sel, r]) => `${sel}(around:${r},${p.lat},${p.lon});out count;`).join('');
+  const query = `[out:json][timeout:120];${body}`;
+  for (let attempt = 1; attempt <= 6; attempt++) {
+    await waitForSlot();
+    const res = await fetch(`${OVERPASS}/interpreter`, {
+      method: 'POST', headers: { ...UA, 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: `data=${encodeURIComponent(query)}`, signal: AbortSignal.timeout(180000),
+    }).catch((err) => ({ ok: false, status: err.name }));
+    if (res.ok) {
+      const data = await res.json();
+      if (data.elements?.length === Object.keys(OSM).length) {
+        return Object.fromEntries(Object.keys(OSM).map((k, i) => [k, Number(data.elements[i]?.tags?.total ?? 0)]));
+      }
+    }
+    console.log(`  overpass ${p.id}: ${res.status ?? 'incomplete'}, retry ${attempt}`);
+    await sleep(30000 * attempt);
+  }
+  throw new Error(`Overpass failed for ${p.id}`);
+}
+
+// Resumable: counts already fetched are kept in data/osm-counts.json.
+async function allOsmCounts() {
+  let cache = {};
+  try { cache = JSON.parse(readFileSync(OSM_CACHE, 'utf8')); } catch { /* first run */ }
+  for (const p of places) {
+    if (cache[p.id]) continue;
+    cache[p.id] = await osmCounts(p);
+    writeFileSync(OSM_CACHE, JSON.stringify(cache, null, 2) + '\n');
+    console.log('osm', p.id, JSON.stringify(cache[p.id]));
+    await sleep(3000);
+  }
+  return cache;
+}
 
 async function fetchCategory(pattern) {
   const query = `SELECT DISTINCT ?item ?coord WHERE { ${pattern} ?item wdt:P625 ?coord . }`;
@@ -78,6 +147,8 @@ async function buildInterests() {
     }
     await sleep(3000);
   }
+  const osm = await allOsmCounts();
+  for (const p of places) Object.assign(out[p.id], osm[p.id]);
   return out;
 }
 

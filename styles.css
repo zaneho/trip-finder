@@ -138,7 +138,15 @@ button.secondary { background: transparent; color: var(--accent); border: 1px so
 .reasons { margin: 0; padding-left: 18px; color: var(--muted); }
 .reasons li.warn { color: var(--warn); background: var(--warn-soft); list-style: none; margin-left: -18px; padding: 2px 8px; border-radius: 6px; width: fit-content; }
 
-.credits { margin-top: 32px; font-size: 0.85rem; color: var(--muted); }
+.credits { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 0.85rem; color: var(--muted); display: grid; gap: 24px; grid-template-columns: 1fr 1.4fr; }
+@media (max-width: 620px) { .credits { grid-template-columns: 1fr; } }
+.credits h2 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text); margin: 0 0 8px; }
+.credits ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
+.credits dl { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; }
+.credits dt { font-weight: 600; color: var(--text); }
+.credits dd { margin: 0; }
+.form-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.surprise-label { color: var(--muted); font-size: 0.9rem; }
 
 .safety-lines { list-style: none; margin: 8px 0 0; padding: 8px 0 0; border-top: 1px dashed var(--line); display: grid; gap: 4px; font-size: 0.9rem; }
 .safety-lines li { padding: 2px 8px; border-radius: 6px; width: fit-content; max-width: 100%; }
@@ -159,5 +167,3 @@ button.secondary { background: transparent; color: var(--accent); border: 1px so
 .travel-lines li.good { color: var(--good); background: var(--good-soft); }
 .travel-lines li.warn { color: var(--warn); background: var(--warn-soft); }
 .travel-lines li.danger { color: var(--danger); background: var(--danger-soft); font-weight: 600; }
-.card-actions { margin-top: 12px; }
-button.small { padding: 6px 14px; font-size: 0.9rem; }

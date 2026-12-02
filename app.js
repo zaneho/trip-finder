@@ -8,7 +8,7 @@ import { fetchAdvice, adviceLines, fetchDisasters, nearbyDisasters, disasterLine
 import { currencyOf, fetchRateHistory, rateVerdict, verdictLine } from './src/currency.js';
 import { flightLine, timeDifferenceLine } from './src/travel.js';
 import { visaLine } from './src/visa.js';
-import { buildIcs, icsFileName } from './src/ics.js';
+import { pickSurprise } from './src/surprise.js';
 
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const form = document.getElementById('search');
@@ -148,20 +148,6 @@ function travelBlock(t, visa, tripDays) {
   return box;
 }
 
-function calendarButton(t, country) {
-  const button = el('button', { type: 'button', class: 'secondary small' }, 'Add to calendar');
-  button.addEventListener('click', () => {
-    const blob = new Blob([buildIcs({ ...t, country })], { type: 'text/calendar;charset=utf-8' });
-    const url = URL.createObjectURL(blob);
-    const a = el('a', { href: url, download: icsFileName(t) });
-    document.body.append(a);
-    a.click();
-    a.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
-  });
-  return el('div', { class: 'card-actions' }, button);
-}
-
 function renderTrips(trips, interests, highlightsById, safety, rates, visa, tripDays) {
   const list = el('ol', { class: 'trips' });
   trips.forEach((t) => {
@@ -182,15 +168,14 @@ function renderTrips(trips, interests, highlightsById, safety, rates, visa, trip
       reasons,
       travelBlock(t, visa, tripDays),
       rateBlock(t, rates),
-      safetyBlock(t, country, safety),
-      calendarButton(t, country)));
+      safetyBlock(t, country, safety)));
   });
   const n = trips.length;
   const summary = n === 5 ? 'Top 5 trips' : `Only ${n} place${n === 1 ? ' matches' : 's match'} your interests for these dates`;
   results.replaceChildren(el('p', { class: 'summary' }, summary), list);
 }
 
-async function search() {
+async function search({ autoLeave = false } = {}) {
   refreshYears();
   const today = localToday();
   const input = readForm();
@@ -225,11 +210,24 @@ async function search() {
     const nextKnown = sgNext.status === 'fulfilled';
     const sg = relabelSingapore([...sgThis.value, ...(nextKnown ? sgNext.value : [])]);
 
-    const ranges = listDateRanges({
-      year, month: input.month, tripDays: input.tripDays, maxLeave: input.maxLeave, today,
+    const rangeOptions = {
+      year, month: input.month, tripDays: input.tripDays, today,
       daysOff: buildDaysOff(sg, nextKnown ? [year, year + 1] : [year]),
       lastEnd: nextKnown ? `${year + 1}-12-31` : `${year}-12-31`,
-    });
+    };
+    let ranges = listDateRanges({ ...rangeOptions, maxLeave: input.maxLeave });
+    // Surprise ideas should always find something: raise the leave budget to the
+    // smallest amount that gives a trip in that month, and say so.
+    if (ranges.length === 0 && autoLeave) {
+      const any = listDateRanges({ ...rangeOptions, maxLeave: 15 });
+      if (any.length) {
+        const need = Math.min(...any.map((r) => r.leaveDays));
+        input.maxLeave = need;
+        form.maxLeave.value = String(need);
+        ranges = any.filter((r) => r.leaveDays <= need);
+        surpriseLabel.textContent += ` (needs ${need} leave days)`;
+      }
+    }
     const reachable = places.filter((p) => minTripDays(distanceKm(SINGAPORE, p)) <= input.tripDays);
     if (ranges.length === 0 || reachable.length === 0) {
       showMessage(noResultsMessage({ ...input, today }));
@@ -275,4 +273,19 @@ async function search() {
   }
 }
 
-form.addEventListener('submit', (e) => { e.preventDefault(); search(); });
+form.addEventListener('submit', (e) => { e.preventDefault(); surpriseLabel.textContent = ''; search(); });
+
+// "Surprise me": fill the form with a popular, sensible combination and search.
+const surpriseLabel = document.getElementById('surprise-label');
+let lastSurprise = null;
+document.getElementById('surprise').addEventListener('click', () => {
+  refreshYears();
+  const preset = pickSurprise({ previous: lastSurprise, year: Number(yearSelect.value), today: localToday() });
+  lastSurprise = preset;
+  for (const box of form.querySelectorAll('input[name="interest"]')) box.checked = preset.interests.includes(box.value);
+  form.month.value = String(preset.month);
+  form.tripDays.value = String(preset.tripDays);
+  form.maxLeave.value = String(preset.maxLeave);
+  surpriseLabel.textContent = `Idea: ${preset.label}`;
+  search({ autoLeave: true });
+});

@@ -250,4 +250,4 @@ Information only, like safety: it never changes the ranking.
 
 - **Visa rules for Singapore passports:** "Can I enter?" (canienter.com, CC BY-NC 4.0). Its free live API allows only 5 checks a day, so `scripts/build-visa.mjs` downloads the dataset digest (`https://api.canienter.com/llms-full.txt`, one request) and saves Singapore's row to `data/visa.json` (revision recorded). Cards show visa-free (with days, and a red warning when the trip is longer than the allowed stay), visa on arrival, ETA, e-visa or visa required. Re-run the script to refresh.
 - **Getting there:** estimated direct flight time (distance / 800 km/h + 30 min, nearest half hour) and the time difference from Singapore on the trip's start date, using each place's IANA time zone (`tz` in `data/places.json`), so daylight saving is right.
-- **Add to calendar:** each card downloads an .ics file: an all-day event for the trip, with the leave to apply for and holidays used, and (when leave is needed) a reminder 8 weeks before.
+- ~~Add to calendar~~: built, then removed at the author's request (2 December 2026).
