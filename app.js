@@ -1,7 +1,8 @@
 import { buildDaysOff, listDateRanges } from './src/dates.js';
 import { SINGAPORE, distanceKm, minTripDays } from './src/geo.js';
 import { fetchHolidays, relabelSingapore } from './src/holidays.js';
-import { rankTrips, describeTrip, noResultsMessage } from './src/score.js';
+import { rankTrips, describeTrip, noResultsMessage, noMatchMessage } from './src/score.js';
+import { pickHighlights } from './src/highlights.js';
 
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const form = document.getElementById('search');
@@ -13,7 +14,7 @@ const loadJson = (path) => fetch(path).then((r) => {
   if (!r.ok) throw new Error(`Couldn't load ${path}`);
   return r.json();
 });
-const dataReady = Promise.all(['data/places.json', 'data/climate.json', 'data/interests.json'].map(loadJson));
+const dataReady = Promise.all(['data/places.json', 'data/climate.json', 'data/interests.json', 'data/highlights.json'].map(loadJson));
 
 function el(tag, attrs = {}, ...children) {
   const node = document.createElement(tag);
@@ -50,7 +51,19 @@ function showMessage(text, retry) {
   results.replaceChildren(box);
 }
 
-function renderTrips(trips, interests) {
+function photoStrip(photos) {
+  const strip = el('div', { class: 'photos' });
+  for (const p of photos) {
+    const img = el('img', { src: p.thumb, alt: p.name, loading: 'lazy', decoding: 'async' });
+    img.addEventListener('error', () => img.closest('figure')?.remove());
+    strip.append(el('figure', {},
+      el('a', { href: p.page, target: '_blank', rel: 'noopener', title: `Photo: ${p.credit} (Wikimedia Commons)` }, img),
+      el('figcaption', {}, p.name)));
+  }
+  return strip;
+}
+
+function renderTrips(trips, interests, highlightsById) {
   const list = el('ol', { class: 'trips' });
   trips.forEach((t) => {
     const leave = t.leaveDays === 0 ? 'No leave needed' : `${t.leaveDays} leave day${t.leaveDays === 1 ? '' : 's'}`;
@@ -65,9 +78,13 @@ function renderTrips(trips, interests) {
     list.append(el('li', { class: 'trip' },
       el('h2', {}, t.place.name, country === t.place.name ? '' : el('span', { class: 'country' }, `, ${country}`)),
       meta,
+      // Photos only for interests this trip actually matches (no beach photo when it's too wet for the beach).
+      photoStrip(pickHighlights(highlightsById[t.place.id], interests.filter((i) => (t.parts[i] ?? 0) > 0))),
       reasons));
   });
-  results.replaceChildren(el('p', { class: 'summary' }, `Top ${trips.length} trip${trips.length === 1 ? '' : 's'}`), list);
+  const n = trips.length;
+  const summary = n === 5 ? 'Top 5 trips' : `Only ${n} place${n === 1 ? ' matches' : 's match'} your interests for these dates`;
+  results.replaceChildren(el('p', { class: 'summary' }, summary), list);
 }
 
 async function search() {
@@ -79,7 +96,7 @@ async function search() {
   button.textContent = 'Finding trips…';
   showMessage('Checking public holidays and weather…');
   try {
-    const [places, climateById, countsById] = await dataReady;
+    const [places, climateById, countsById, highlightsById] = await dataReady;
 
     let sg;
     try {
@@ -100,8 +117,8 @@ async function search() {
     const holidaysByPlace = Object.fromEntries(reachable.map((p, i) => [p.id, settled[i].status === 'fulfilled' ? settled[i].value : null]));
 
     const trips = rankTrips({ places: reachable, ranges, interests: input.interests, tripDays: input.tripDays, climateById, countsById, holidaysByPlace });
-    if (trips.length === 0) showMessage(noResultsMessage(input));
-    else renderTrips(trips, input.interests);
+    if (trips.length === 0) showMessage(noMatchMessage(input));
+    else renderTrips(trips, input.interests, highlightsById);
   } catch (err) {
     showMessage(`Something went wrong: ${err.message}`, search);
   } finally {

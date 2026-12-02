@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  tripMonth, weatherComfort, scaleCounts, interestMatch, rankTrips, describeTrip, noResultsMessage,
+  tripMonth, weatherComfort, scaleCounts, interestMatch, rankTrips, describeTrip, noResultsMessage, noMatchMessage,
 } from '../src/score.js';
 
 const month = (o) => ({ tmax: 25, tmin: 18, rainyDays: 5, snowDays: 0, ...o });
@@ -127,12 +127,12 @@ test('rankTrips: one range per place, top 5, sorted leave → interest → weath
 test('describeTrip explains a failed snow test', () => {
   const sapporo = { ...P('sapporo', 'JP', 43.06, 141.35) };
   const [trip] = rankTrips({
-    ...base, places: [sapporo], interests: ['snow'], tripDays: 5,
+    ...base, places: [sapporo], interests: ['nature', 'snow'], tripDays: 5,
     climateById: { sapporo: year({ tmax: 26.8, snowDays: 0 }) },
     countsById: { sapporo: { unesco: 0, parks: 2, ski: 37, beaches: 1 } },
     ranges: [range('2027-07-01', '2027-07-05', 3)], holidaysByPlace: { sapporo: [] },
   });
-  assert.ok(describeTrip(trip, ['snow']).includes('Ski resorts nearby, but no snow in July'));
+  assert.ok(describeTrip(trip, ['nature', 'snow']).includes('Ski resorts nearby, but no snow in July'));
 });
 
 test('describeTrip warns when holidays are unknown', () => {
@@ -166,4 +166,29 @@ test('describeTrip says when local holidays are estimated from 2026', () => {
 test('describeTrip has no estimate note for confirmed holidays', () => {
   const [trip] = rankTrips({ ...base, places: [kyoto], ranges: [range('2027-03-26', '2027-03-29', 1)] });
   assert.ok(!describeTrip(trip, ['history']).some((l) => l.includes('estimated')));
+});
+
+// --- only recommend places that match at least one interest ------------------
+
+const snowPlaces = {
+  places: [P('sapporo', 'JP', 43.06, 141.35), P('seoul', 'KR', 37.56, 126.99)],
+  tripDays: 5,
+  climateById: { sapporo: year({ tmax: 26.8, snowDays: 0 }), seoul: year({ tmax: 29, snowDays: 0 }) },
+  countsById: { sapporo: { unesco: 0, parks: 2, ski: 37, beaches: 1 }, seoul: { unesco: 8, parks: 9, ski: 6, beaches: 15 } },
+  ranges: [range('2027-08-07', '2027-08-11', 3)],
+  holidaysByPlace: { sapporo: [], seoul: [] },
+};
+
+test('rankTrips drops places that match none of the interests', () => {
+  assert.deepEqual(rankTrips({ ...snowPlaces, interests: ['snow'] }), []);
+});
+
+test('rankTrips keeps a place that matches at least one of several interests', () => {
+  const trips = rankTrips({ ...snowPlaces, interests: ['snow', 'history'] });
+  assert.deepEqual(trips.map((t) => t.place.id), ['seoul']);
+});
+
+test('noMatchMessage names the interests and month', () => {
+  assert.equal(noMatchMessage({ interests: ['snow'], month: 8 }), 'Nothing on the list matches snow & skiing in August. Try another month or add more interests.');
+  assert.equal(noMatchMessage({ interests: ['history', 'nature'], month: null }), 'Nothing on the list matches history & heritage or nature & hiking in 2027. Try another month or add more interests.');
 });

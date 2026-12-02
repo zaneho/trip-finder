@@ -73,7 +73,7 @@ export function rankTrips({ places, ranges, interests, tripDays, climateById, co
       const match = interestMatch({ interests, scaled: scaledById[place.id], climate, snowClimate, destHolidaysInRange: clashes.length });
       const interest = festivals || clashes.length === 0 ? match.score : Math.max(0, match.score - CLASH_PENALTY);
       candidates.push({
-        place, ...r, interest, parts: match.parts, weather: weatherComfort(climate),
+        place, ...r, interest, matchScore: match.score, parts: match.parts, weather: weatherComfort(climate),
         clashes, holidaysUnknown, holidaysEstimated, climate, snowClimate, counts: countsById[place.id], month: m + 1,
       });
     }
@@ -83,6 +83,9 @@ export function rankTrips({ places, ranges, interests, tripDays, climateById, co
   const seen = new Set();
   const top = [];
   for (const t of candidates) {
+    // Only recommend places that match at least one chosen interest.
+    // Uses the score before any holiday-clash penalty, so a clash lowers a match but never hides it.
+    if (t.matchScore === 0) continue;
     if (seen.has(t.place.id)) continue;
     seen.add(t.place.id);
     top.push(t);
@@ -113,6 +116,14 @@ export function describeTrip(trip, interests) {
   else if (clashes.length) lines.push(`Overlaps local holidays: ${list}`);
   if (trip.holidaysEstimated) lines.push('Local holidays estimated from 2026 dates');
   return lines;
+}
+
+const INTEREST_LABEL = { beaches: 'beaches', snow: 'snow & skiing', history: 'history & heritage', nature: 'nature & hiking', festivals: 'festivals' };
+
+export function noMatchMessage({ interests, month }) {
+  const when = month == null ? '2027' : MONTHS[month - 1];
+  const what = interests.map((i) => INTEREST_LABEL[i] ?? i).join(' or ');
+  return `Nothing on the list matches ${what} in ${when}. Try another month or add more interests.`;
 }
 
 export function noResultsMessage({ month, tripDays, maxLeave }) {

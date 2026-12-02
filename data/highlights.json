@@ -1,0 +1,2094 @@
+{
+  "bangkok": {
+    "city": {
+      "name": "Bangkok",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Temple_of_the_Emerald_of_buddha_or_Wat_Phra_Kaew_%28cropped%29.jpg/500px-Temple_of_the_Emerald_of_buddha_or_Wat_Phra_Kaew_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Temple_of_the_Emerald_of_buddha_or_Wat_Phra_Kaew_(cropped).jpg",
+      "credit": "Preecha.MJ, CC BY-SA 4.0"
+    },
+    "unesco": [
+      {
+        "name": "Ayutthaya Historical Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Ayutthaya_Historical_Park_%2844638637840%29.jpg/500px-Ayutthaya_Historical_Park_%2844638637840%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Ayutthaya_Historical_Park_(44638637840).jpg",
+        "credit": "Gary Todd from Xinzheng, China, CC0"
+      },
+      {
+        "name": "Phra Ratchawang Boran",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Phra_Thinang_Sanphet_Maha_Prasat_Royal_Palace_20231230.jpg/500px-Phra_Thinang_Sanphet_Maha_Prasat_Royal_Palace_20231230.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Phra_Thinang_Sanphet_Maha_Prasat_Royal_Palace_20231230.jpg",
+        "credit": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images, but please mention me as the author and may send me a message. (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract., CC BY 4.0"
+      },
+      {
+        "name": "Historic City of Ayutthaya",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Historic_City_of_Ayutthaya-111221.jpg/500px-Historic_City_of_Ayutthaya-111221.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Historic_City_of_Ayutthaya-111221.jpg",
+        "credit": "Francesco Bandarin, CC BY-SA 3.0 igo"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Khao Yai National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/KHAOYAI.JPG/500px-KHAOYAI.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:KHAOYAI.JPG",
+        "credit": "Jtri at Dutch Wikipedia, CC BY-SA 3.0"
+      },
+      {
+        "name": "Namtok Sam Lan National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Phra_Phuttha_Chai_National_Park_-_around_visitor_center.jpg/500px-Phra_Phuttha_Chai_National_Park_-_around_visitor_center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Phra_Phuttha_Chai_National_Park_-_around_visitor_center.jpg",
+        "credit": "Ananda, Public domain"
+      },
+      {
+        "name": "Namtok Chet Sao Noi National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Chet_Sao_Noi_National_Park.jpg/500px-Chet_Sao_Noi_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Chet_Sao_Noi_National_Park.jpg",
+        "credit": "Jakkeeman, CC BY-SA 4.0"
+      }
+    ],
+    "ski": [],
+    "beaches": [
+      {
+        "name": "Jomtien",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Jomtien_Beach_1.jpg/500px-Jomtien_Beach_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Jomtien_Beach_1.jpg",
+        "credit": "Pescov, CC BY-SA 4.0"
+      },
+      {
+        "name": "Bang Saen",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Bang_Saen_01.JPG/500px-Bang_Saen_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Bang_Saen_01.JPG",
+        "credit": "atreyu, CC BY-SA 3.0"
+      },
+      {
+        "name": "Hat Puek Tian",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Unnamed_Road%2C_Tambon_Puek_tian%2C_Amphoe_Tha_Yang%2C_Chang_Wat_Phetchaburi_76130%2C_Thailand_-_panoramio_%281%29.jpg/500px-Unnamed_Road%2C_Tambon_Puek_tian%2C_Amphoe_Tha_Yang%2C_Chang_Wat_Phetchaburi_76130%2C_Thailand_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Unnamed_Road,_Tambon_Puek_tian,_Amphoe_Tha_Yang,_Chang_Wat_Phetchaburi_76130,_Thailand_-_panoramio_(1).jpg",
+        "credit": "Mozhar, CC BY-SA 3.0"
+      }
+    ]
+  },
+  "chiang-mai": {
+    "city": {
+      "name": "Chiang Mai",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Panoramic_view_of_Chiang_Mai_City.jpg/500px-Panoramic_view_of_Chiang_Mai_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Chiang_Mai_City.jpg",
+      "credit": "Supanut Arunoprayote, CC BY 4.0"
+    },
+    "unesco": [],
+    "parks": [
+      {
+        "name": "Doi Inthanon National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Doi_Inthanon%2C_View_of_the_mountains%2C_Thailand.jpg/500px-Doi_Inthanon%2C_View_of_the_mountains%2C_Thailand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Doi_Inthanon,_View_of_the_mountains,_Thailand.jpg",
+        "credit": "Vyacheslav Argenberg, CC BY 4.0"
+      },
+      {
+        "name": "Doi Khun Tan National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Khun_Tan_%28%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B8%82%E0%B8%B8%E0%B8%99%E0%B8%95%E0%B8%B2%E0%B8%99%29.jpg/500px-Khun_Tan_%28%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B8%82%E0%B8%B8%E0%B8%99%E0%B8%95%E0%B8%B2%E0%B8%99%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Khun_Tan_(%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B8%82%E0%B8%B8%E0%B8%99%E0%B8%95%E0%B8%B2%E0%B8%99).jpg",
+        "credit": "Chit130512, CC BY-SA 3.0"
+      },
+      {
+        "name": "Op Luang National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Obluang_national_park%2C_Chiangmai_province%2C_Thailand.jpg/500px-Obluang_national_park%2C_Chiangmai_province%2C_Thailand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Obluang_national_park,_Chiangmai_province,_Thailand.jpg",
+        "credit": "Ditsakul, CC BY-SA 3.0"
+      }
+    ],
+    "ski": [],
+    "beaches": []
+  },
+  "phuket": {
+    "city": {
+      "name": "Phuket",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_Thai_Hua.JPG/500px-%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_Thai_Hua.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_Thai_Hua.JPG",
+      "credit": "Полина Славянская, CC BY 3.0"
+    },
+    "unesco": [],
+    "parks": [
+      {
+        "name": "Khao Sok",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Khao_Sok_National_Park%2C_Khlong_Sok%2C_Thailand_%28Unsplash%29.jpg/500px-Khao_Sok_National_Park%2C_Khlong_Sok%2C_Thailand_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Khao_Sok_National_Park,_Khlong_Sok,_Thailand_(Unsplash).jpg",
+        "credit": "Marcin Kaliński marcinkalinski, CC0"
+      },
+      {
+        "name": "Ao Phang Nga National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Isla_Tapu%2C_Phuket%2C_Tailandia%2C_2013-08-20%2C_DD_36.JPG/500px-Isla_Tapu%2C_Phuket%2C_Tailandia%2C_2013-08-20%2C_DD_36.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Isla_Tapu,_Phuket,_Tailandia,_2013-08-20,_DD_36.JPG",
+        "credit": "Diego Delso, CC BY-SA 3.0"
+      },
+      {
+        "name": "Mu Ko Lanta National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/%E0%B8%96%E0%B9%89%E0%B8%B3%E0%B9%83%E0%B8%95%E0%B9%89%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%A1%E0%B8%B9%E0%B9%88%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%AB%E0%B9%89%E0%B8%B2.jpg/500px-%E0%B8%96%E0%B9%89%E0%B8%B3%E0%B9%83%E0%B8%95%E0%B9%89%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%A1%E0%B8%B9%E0%B9%88%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%AB%E0%B9%89%E0%B8%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:%E0%B8%96%E0%B9%89%E0%B8%B3%E0%B9%83%E0%B8%95%E0%B9%89%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%A1%E0%B8%B9%E0%B9%88%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%AB%E0%B9%89%E0%B8%B2.jpg",
+        "credit": "Varakorn Kuldilok, CC BY-SA 3.0"
+      }
+    ],
+    "ski": [],
+    "beaches": [
+      {
+        "name": "Patong",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Patong_Beach_%281%29.jpg/500px-Patong_Beach_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Patong_Beach_(1).jpg",
+        "credit": "Wolfgang Holzem, CC BY-SA 4.0"
+      },
+      {
+        "name": "Railay Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Railay.jpg/500px-Railay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Railay.jpg",
+        "credit": "Wendy Harman, CC BY 2.0"
+      },
+      {
+        "name": "Hat Kata",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Kata_Beach_%285730364074%29.jpg/500px-Kata_Beach_%285730364074%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Kata_Beach_(5730364074).jpg",
+        "credit": "edwin.11, CC BY 2.0"
+      }
+    ]
+  },
+  "kuala-lumpur": {
+    "city": {
+      "name": "Kuala Lumpur",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Kuala_Lumpur_with_Petronas_Towers.jpg/500px-Kuala_Lumpur_with_Petronas_Towers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_with_Petronas_Towers.jpg",
+      "credit": "thomasgl, Public domain"
+    },
+    "unesco": [
+      {
+        "name": "Forest Research Institute Malaysia Forest Park Selangor",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/FRIM_canopy.JPG/500px-FRIM_canopy.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:FRIM_canopy.JPG",
+        "credit": "Mikenorton, CC BY-SA 3.0"
+      }
+    ],
+    "parks": [],
+    "ski": [],
+    "beaches": [
+      {
+        "name": "Puteri Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Puteri_Beach.JPG/500px-Puteri_Beach.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Puteri_Beach.JPG",
+        "credit": "Chongkian, CC BY-SA 4.0"
+      },
+      {
+        "name": "Tanjung Bidara Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Tanjung_Bidara_Beach.JPG/500px-Tanjung_Bidara_Beach.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Tanjung_Bidara_Beach.JPG",
+        "credit": "Chongkian, CC BY-SA 4.0"
+      },
+      {
+        "name": "Klebang Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Klebang_Beach.JPG/500px-Klebang_Beach.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Klebang_Beach.JPG",
+        "credit": "Chongkian, CC BY-SA 4.0"
+      }
+    ]
+  },
+  "penang": {
+    "city": {
+      "name": "Penang (George Town)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Skyline_of_George_Town%2C_Penang_at_night_January_2025_02-01.jpg/500px-Skyline_of_George_Town%2C_Penang_at_night_January_2025_02-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_George_Town,_Penang_at_night_January_2025_02-01.jpg",
+      "credit": "HundenvonPenang, CC BY-SA 4.0"
+    },
+    "unesco": [
+      {
+        "name": "Archaeological Heritage of the Lenggong Valley",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Lenggong.JPG/500px-Lenggong.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Lenggong.JPG",
+        "credit": "L joo at English Wikipedia, Public domain"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Belum Temenggor Forest Reserve",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Temenggor_Lake.jpg/500px-Temenggor_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Temenggor_Lake.jpg",
+        "credit": "Michi.nico, Public domain"
+      },
+      {
+        "name": "Penang National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Monkeybeach08.jpg/500px-Monkeybeach08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Monkeybeach08.jpg",
+        "credit": "Asiadetailfeed, CC BY-SA 3.0"
+      },
+      {
+        "name": "Thale Ban National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Thale_Ban_National_Park_Satun_Thailand.jpg/500px-Thale_Ban_National_Park_Satun_Thailand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Thale_Ban_National_Park_Satun_Thailand.jpg",
+        "credit": "KOSIN SUKHUM, CC BY-SA 4.0"
+      }
+    ],
+    "ski": [],
+    "beaches": [
+      {
+        "name": "Batu Ferringhi",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Batu_Ferringhi%2C_George_Town%2C_Penang_2023.jpg/500px-Batu_Ferringhi%2C_George_Town%2C_Penang_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Batu_Ferringhi,_George_Town,_Penang_2023.jpg",
+        "credit": "HundenvonPenang, CC BY-SA 4.0"
+      },
+      {
+        "name": "Cenang Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Cenang_Beach_view%2C_Langkawi.jpg/500px-Cenang_Beach_view%2C_Langkawi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Cenang_Beach_view,_Langkawi.jpg",
+        "credit": "NickLubushko, CC BY-SA 4.0"
+      },
+      {
+        "name": "Black Sand Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Black_Sand_Beach_Langkawi._%2850820020372%29.jpg/500px-Black_Sand_Beach_Langkawi._%2850820020372%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Black_Sand_Beach_Langkawi._(50820020372).jpg",
+        "credit": "Bernard Spragg. NZ from Christchurch, New Zealand, CC0"
+      }
+    ]
+  },
+  "bali": {
+    "city": {
+      "name": "Bali (Denpasar)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Aerial_view_of_Bajra_Sandhi_Monument_Denpasar_Bali_Indonesia.jpg/500px-Aerial_view_of_Bajra_Sandhi_Monument_Denpasar_Bali_Indonesia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Bajra_Sandhi_Monument_Denpasar_Bali_Indonesia.jpg",
+      "credit": "trezy humanoiz from Denpasar, indonesia, CC BY 2.0"
+    },
+    "unesco": [
+      {
+        "name": "Cultural Landscape of Bali Province: the Subak System as a Manifestation of the Tri Hita Karana Philosophy",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Bali_panorama.jpg/500px-Bali_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Bali_panorama.jpg",
+        "credit": "Unknown author, CC BY-SA 3.0"
+      },
+      {
+        "name": "Mengening Temple",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/WIKITIRTA_-_PURA_MENGENING_9.jpg/500px-WIKITIRTA_-_PURA_MENGENING_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:WIKITIRTA_-_PURA_MENGENING_9.jpg",
+        "credit": "Anggabuana, CC BY-SA 4.0"
+      },
+      {
+        "name": "Pegulingan Temple",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Mount_Agung%2C_Pegulingan_temple.jpg/500px-Mount_Agung%2C_Pegulingan_temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Mount_Agung,_Pegulingan_temple.jpg",
+        "credit": "FBilula, CC BY 4.0"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Baluran National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Wild_Deers_near_Bama_Point%2C_Baluran.jpg/500px-Wild_Deers_near_Bama_Point%2C_Baluran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Wild_Deers_near_Bama_Point,_Baluran.jpg",
+        "credit": "rochmad setyadi from Jakarta, DKI, Indonesia, CC BY-SA 2.0"
+      },
+      {
+        "name": "West Bali National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Bali_Barat_NP_2009.jpg/500px-Bali_Barat_NP_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Bali_Barat_NP_2009.jpg",
+        "credit": "Ron from Nieuwegein / South Moreton Oxfordshire, Netherlands / UK, CC BY-SA 2.0"
+      },
+      {
+        "name": "Alas Purwo National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Merak_Jawa.jpg/500px-Merak_Jawa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Merak_Jawa.jpg",
+        "credit": "Ari hidayat11, CC BY-SA 4.0"
+      }
+    ],
+    "ski": [],
+    "beaches": [
+      {
+        "name": "Sanur Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Pemandangan_Pantai_Sanur.jpg/500px-Pemandangan_Pantai_Sanur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Pemandangan_Pantai_Sanur.jpg",
+        "credit": "Arthamade, CC BY-SA 4.0"
+      },
+      {
+        "name": "Lovina Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Morning_of_Lovina_Beach_200507-6.jpg/500px-Morning_of_Lovina_Beach_200507-6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Morning_of_Lovina_Beach_200507-6.jpg",
+        "credit": "Unknown author, CC BY-SA 3.0"
+      },
+      {
+        "name": "Pantai Senggigi",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/SenggigiHighSt1.JPG/500px-SenggigiHighSt1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:SenggigiHighSt1.JPG",
+        "credit": "Torbenbrinker, CC BY-SA 3.0"
+      }
+    ]
+  },
+  "yogyakarta": {
+    "city": {
+      "name": "Yogyakarta",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Yogyakarta_Indonesia_Tugu-Yogyakarta-02.jpg/500px-Yogyakarta_Indonesia_Tugu-Yogyakarta-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Yogyakarta_Indonesia_Tugu-Yogyakarta-02.jpg",
+      "credit": "CEphoto, Uwe Aranas, CC BY-SA 3.0"
+    },
+    "unesco": [
+      {
+        "name": "Prambanan Temple",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Prambanan_Complex_1.jpg/500px-Prambanan_Complex_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Prambanan_Complex_1.jpg",
+        "credit": "Gunawan Kartapranata, CC BY-SA 3.0"
+      },
+      {
+        "name": "Sangiran",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Sangiran_17-02.JPG/500px-Sangiran_17-02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Sangiran_17-02.JPG",
+        "credit": "Gerbil, CC BY-SA 3.0"
+      },
+      {
+        "name": "Borobudur Temple Compounds",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Borobudur-Nothwest-view.jpg/500px-Borobudur-Nothwest-view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Borobudur-Nothwest-view.jpg",
+        "credit": "Gunawan Kartapranata, Public domain"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Gunung Merapi National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Mount_Merapi_in_2014.jpg/500px-Mount_Merapi_in_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Mount_Merapi_in_2014.jpg",
+        "credit": "Crisco 1492, CC BY-SA 3.0"
+      },
+      {
+        "name": "Mount Merbabu National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Pemandangan_Merbabu_dari_Kota_Salatiga_%281%29.jpg/500px-Pemandangan_Merbabu_dari_Kota_Salatiga_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Pemandangan_Merbabu_dari_Kota_Salatiga_(1).jpg",
+        "credit": "Anton Leddin, CC BY 2.5"
+      }
+    ],
+    "ski": [],
+    "beaches": [
+      {
+        "name": "Parangtritis Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Reflection_of_Parangtritis.jpg/500px-Reflection_of_Parangtritis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Reflection_of_Parangtritis.jpg",
+        "credit": "Muhammad Harits Fadhli, CC BY-SA 4.0"
+      },
+      {
+        "name": "Karang Bolong Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/West_end_of_Karang_Bolong%2C_Nusakembangan%2C_Cilacap_2015-03-21.jpg/500px-West_end_of_Karang_Bolong%2C_Nusakembangan%2C_Cilacap_2015-03-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:West_end_of_Karang_Bolong,_Nusakembangan,_Cilacap_2015-03-21.jpg",
+        "credit": "Crisco 1492, CC BY-SA 4.0"
+      },
+      {
+        "name": "Sembukan Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Pantai_Sembukan.jpg/500px-Pantai_Sembukan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Pantai_Sembukan.jpg",
+        "credit": "Penikmatbacaan, CC BY 4.0"
+      }
+    ]
+  },
+  "hanoi": {
+    "city": {
+      "name": "Hanoi",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Th%C3%A1p_R%C3%B9a_-_NKS.jpg/500px-Th%C3%A1p_R%C3%B9a_-_NKS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Th%C3%A1p_R%C3%B9a_-_NKS.jpg",
+      "credit": "NKSTTSSHNVN, CC BY-SA 4.0"
+    },
+    "unesco": [
+      {
+        "name": "Ha Long Bay",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Halong_ensemble_%28colour_corrected%29.jpg/500px-Halong_ensemble_%28colour_corrected%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Halong_ensemble_(colour_corrected).jpg",
+        "credit": "Thierry Boriecolour adjusted by Lycaon, Public domain"
+      },
+      {
+        "name": "Citadel of the Hồ Dynasty",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Ho_dynasty%27s_citadel%2C_Vietnam.jpg/500px-Ho_dynasty%27s_citadel%2C_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Ho_dynasty%27s_citadel,_Vietnam.jpg",
+        "credit": "Loi Nguyen Duc, CC BY 2.0"
+      },
+      {
+        "name": "Imperial Citadel of Thang Long",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Main_Gate_-_Citadel_of_Hanoi.jpg/500px-Main_Gate_-_Citadel_of_Hanoi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Main_Gate_-_Citadel_of_Hanoi.jpg",
+        "credit": "Grenouille vert, CC BY-SA 3.0"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Cuc Phuong National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Cuc.Phuong.National.Park.jpg/500px-Cuc.Phuong.National.Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Cuc.Phuong.National.Park.jpg",
+        "credit": "No machine-readable author provided. Ravikiran r assumed (based on copyright claims)., Public domain"
+      },
+      {
+        "name": "Ba Vi National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Ba_V%C3%AC_National_Park%2C_foggy_road.jpg/500px-Ba_V%C3%AC_National_Park%2C_foggy_road.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Ba_V%C3%AC_National_Park,_foggy_road.jpg",
+        "credit": "[Tycho] talk , http://shansov.net, CC BY-SA 3.0"
+      },
+      {
+        "name": "Xuan Thuy National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Landscape_Xuan_Thuy_National_Park.JPG/500px-Landscape_Xuan_Thuy_National_Park.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Landscape_Xuan_Thuy_National_Park.JPG",
+        "credit": "Kristinvafranzi, CC BY-SA 3.0"
+      }
+    ],
+    "ski": [],
+    "beaches": [
+      {
+        "name": "Sam Son Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/B%C3%A3i_bi%E1%BB%83n_S%E1%BA%A7m_S%C6%A1n.JPG/500px-B%C3%A3i_bi%E1%BB%83n_S%E1%BA%A7m_S%C6%A1n.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:B%C3%A3i_bi%E1%BB%83n_S%E1%BA%A7m_S%C6%A1n.JPG",
+        "credit": "Nguyễn Thanh Quang, CC BY-SA 4.0"
+      }
+    ]
+  },
+  "ho-chi-minh-city": {
+    "city": {
+      "name": "Ho Chi Minh City",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ho_Chi_Minh_City_Skyline.jpg/500px-Ho_Chi_Minh_City_Skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline.jpg",
+      "credit": "Pimnl, CC0"
+    },
+    "unesco": [],
+    "parks": [
+      {
+        "name": "Cát Tiên National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Cat_Tien_National_Park%2C_Vietnam.jpg/500px-Cat_Tien_National_Park%2C_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Cat_Tien_National_Park,_Vietnam.jpg",
+        "credit": "Vyacheslav Argenberg, CC BY 2.0"
+      },
+      {
+        "name": "Tram Chim National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/%C4%90%E1%BB%93ng_c%E1%BB%8F_v%C3%A0_chim_n%C6%B0%E1%BB%9Bc.jpg/500px-%C4%90%E1%BB%93ng_c%E1%BB%8F_v%C3%A0_chim_n%C6%B0%E1%BB%9Bc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%93ng_c%E1%BB%8F_v%C3%A0_chim_n%C6%B0%E1%BB%9Bc.jpg",
+        "credit": "Quoilp at Vietnamese Wikipedia, CC BY-SA 3.0"
+      }
+    ],
+    "ski": [],
+    "beaches": []
+  },
+  "da-nang": {
+    "city": {
+      "name": "Da Nang",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Dragon_bridge_from_above.png/500px-Dragon_bridge_from_above.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Dragon_bridge_from_above.png",
+      "credit": "Cuong Tran, Public domain"
+    },
+    "unesco": [
+      {
+        "name": "Hội An",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/H%E1%BB%99i_An%2C_Ancient_Town%2C_2020-01_CN-06.jpg/500px-H%E1%BB%99i_An%2C_Ancient_Town%2C_2020-01_CN-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ancient_Town,_2020-01_CN-06.jpg",
+        "credit": "Steffen Schmitz (more photos), CC BY-SA 4.0"
+      },
+      {
+        "name": "My Son Sanctuary",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/M%E1%BB%B9_S%C6%A1n_Vietnam_Temple.jpg/500px-M%E1%BB%B9_S%C6%A1n_Vietnam_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:M%E1%BB%B9_S%C6%A1n_Vietnam_Temple.jpg",
+        "credit": "Andre Hospers, CC BY 4.0"
+      },
+      {
+        "name": "Hoi An Ancient Town",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/H%E1%BB%99i_An%2C_Ch%C3%B9a_C%E1%BA%A7u%2C_2020-01_CN-02.jpg/500px-H%E1%BB%99i_An%2C_Ch%C3%B9a_C%E1%BA%A7u%2C_2020-01_CN-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ch%C3%B9a_C%E1%BA%A7u,_2020-01_CN-02.jpg",
+        "credit": "Steffen Schmitz (more photos), CC BY-SA 4.0"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Bach Ma National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Bach_Ma_NP2.jpg/500px-Bach_Ma_NP2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Bach_Ma_NP2.jpg",
+        "credit": "Duncan Wright, CC BY-SA 3.0"
+      }
+    ],
+    "ski": [],
+    "beaches": [
+      {
+        "name": "My Khe Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/My_Khe_Beach%2C_Da_Nang%2C_Vietnam.jpg/500px-My_Khe_Beach%2C_Da_Nang%2C_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:My_Khe_Beach,_Da_Nang,_Vietnam.jpg",
+        "credit": ". Ray in Manila, CC BY 2.0"
+      },
+      {
+        "name": "Lang Co Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Lang_Co_beach_in_Hue%2C_Vietnam.jpg/500px-Lang_Co_beach_in_Hue%2C_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Lang_Co_beach_in_Hue,_Vietnam.jpg",
+        "credit": "No machine-readable author provided. Ruoudevn assumed (based on copyright claims)., Public domain"
+      }
+    ]
+  },
+  "siem-reap": {
+    "city": {
+      "name": "Siem Reap",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Street_scene%2C_Siem_Reap%2C_2018_%2812%29.jpg/500px-Street_scene%2C_Siem_Reap%2C_2018_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Street_scene,_Siem_Reap,_2018_(12).jpg",
+      "credit": "Bahnfrend, CC BY-SA 4.0"
+    },
+    "unesco": [
+      {
+        "name": "Preah Vihear Temple",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/03_Prasat_Preah_Vihear-nX-06478.jpg/500px-03_Prasat_Preah_Vihear-nX-06478.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:03_Prasat_Preah_Vihear-nX-06478.jpg",
+        "credit": "PsamatheM, CC BY-SA 4.0"
+      },
+      {
+        "name": "Koh Ker",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Prasat_Thom_1.jpg/500px-Prasat_Thom_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Prasat_Thom_1.jpg",
+        "credit": "Du Hangst from Osimo, Italia, CC BY 2.0"
+      },
+      {
+        "name": "Sambor Prei Kuk",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/600_CE_Ashram_Maha_Rishi_Hindu_temple%2C_N17_Kuk_Vihear_Prasat_Asram_Maha_Rusei%2C_Sambour_Kuk_Cambodia_01.jpg/500px-600_CE_Ashram_Maha_Rishi_Hindu_temple%2C_N17_Kuk_Vihear_Prasat_Asram_Maha_Rusei%2C_Sambour_Kuk_Cambodia_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:600_CE_Ashram_Maha_Rishi_Hindu_temple,_N17_Kuk_Vihear_Prasat_Asram_Maha_Rusei,_Sambour_Kuk_Cambodia_01.jpg",
+        "credit": "Ms Sarah Welch, CC0"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Phnom Kulen National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/PhnomKulen.jpg/500px-PhnomKulen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:PhnomKulen.jpg",
+        "credit": "Narith5, CC BY 2.0"
+      }
+    ],
+    "ski": [],
+    "beaches": []
+  },
+  "cebu": {
+    "city": {
+      "name": "Cebu",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Cebu_downtown%2C_capitol_view_from_Tops_Lookout_%28Cebu_City%3B_09-06-2022%29.jpg/500px-Cebu_downtown%2C_capitol_view_from_Tops_Lookout_%28Cebu_City%3B_09-06-2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Cebu_downtown,_capitol_view_from_Tops_Lookout_(Cebu_City;_09-06-2022).jpg",
+      "credit": "Patrickroque01, CC BY-SA 4.0"
+    },
+    "unesco": [],
+    "parks": [],
+    "ski": [],
+    "beaches": [
+      {
+        "name": "Alona Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Alona_Beach_Overview.jpg/500px-Alona_Beach_Overview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Alona_Beach_Overview.jpg",
+        "credit": "No machine-readable author provided. Magalhães assumed (based on copyright claims)., Public domain"
+      }
+    ]
+  },
+  "el-nido": {
+    "city": {
+      "name": "El Nido",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/El_Nido_Palawan_2.jpg/500px-El_Nido_Palawan_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:El_Nido_Palawan_2.jpg",
+      "credit": "Philippine Fly Boy, CC BY 2.0"
+    },
+    "unesco": [
+      {
+        "name": "Puerto Princesa Subterranean River National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Puerto_Princesa_Underground_River.jpg/500px-Puerto_Princesa_Underground_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Puerto_Princesa_Underground_River.jpg",
+        "credit": "Mike Gonzalez, CC BY-SA 3.0"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Puerto Princesa Subterranean River National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Puerto_Princesa_Underground_River.jpg/500px-Puerto_Princesa_Underground_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Puerto_Princesa_Underground_River.jpg",
+        "credit": "Mike Gonzalez, CC BY-SA 3.0"
+      }
+    ],
+    "ski": [],
+    "beaches": []
+  },
+  "luang-prabang": {
+    "city": {
+      "name": "Luang Prabang",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Luang_Prabang%2C_Laos._III.jpg/500px-Luang_Prabang%2C_Laos._III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Luang_Prabang,_Laos._III.jpg",
+      "credit": "Shelly Zohar, CC BY-SA 4.0"
+    },
+    "unesco": [
+      {
+        "name": "Luang Prabang",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Luang_Prabang%2C_Laos._III.jpg/500px-Luang_Prabang%2C_Laos._III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Luang_Prabang,_Laos._III.jpg",
+        "credit": "Shelly Zohar, CC BY-SA 4.0"
+      },
+      {
+        "name": "Plain of Jars",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/20171115_Plain_of_Jars_Laos_2540_DxO.jpg/500px-20171115_Plain_of_Jars_Laos_2540_DxO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:20171115_Plain_of_Jars_Laos_2540_DxO.jpg",
+        "credit": "Jakub Hałun, CC BY-SA 4.0"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Doi Phu Kha National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/2006_1004_nan_doi_phuka_03.jpg/500px-2006_1004_nan_doi_phuka_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:2006_1004_nan_doi_phuka_03.jpg",
+        "credit": "Takeaway, CC BY-SA 3.0"
+      },
+      {
+        "name": "Khun Nan National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AA%E0%B8%87%E0%B8%9A%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%A5%E0%B8%B6%E0%B8%81.JPG/500px-%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AA%E0%B8%87%E0%B8%9A%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%A5%E0%B8%B6%E0%B8%81.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AA%E0%B8%87%E0%B8%9A%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%A5%E0%B8%B6%E0%B8%81.JPG",
+        "credit": "Ranitar charitkul, CC BY-SA 3.0"
+      }
+    ],
+    "ski": [],
+    "beaches": []
+  },
+  "tokyo": {
+    "city": {
+      "name": "Tokyo",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Skyscrapers_of_Shinjuku_2009_January_%28revised%29.jpg/500px-Skyscrapers_of_Shinjuku_2009_January_%28revised%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Skyscrapers_of_Shinjuku_2009_January_(revised).jpg",
+      "credit": "Morio, CC BY-SA 3.0"
+    },
+    "unesco": [
+      {
+        "name": "Shrines and Temples of Nikkō",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Nikko_toshogu_shrine.jpg/500px-Nikko_toshogu_shrine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Nikko_toshogu_shrine.jpg",
+        "credit": "Koichi Sato, CC BY-SA 4.0"
+      },
+      {
+        "name": "The Tomioka Silk Mill and Related Industrial Heritage",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/%E5%AF%8C%E5%B2%A1%E8%A3%BD%E7%B3%B8%E5%A0%B4%E3%83%BB%E7%B9%B0%E7%B3%B8%E5%A0%B4.jpg/500px-%E5%AF%8C%E5%B2%A1%E8%A3%BD%E7%B3%B8%E5%A0%B4%E3%83%BB%E7%B9%B0%E7%B3%B8%E5%A0%B4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:%E5%AF%8C%E5%B2%A1%E8%A3%BD%E7%B3%B8%E5%A0%B4%E3%83%BB%E7%B9%B0%E7%B3%B8%E5%A0%B4.jpg",
+        "credit": "yellow bird woodstock from JAPAN, CC BY-SA 2.0"
+      },
+      {
+        "name": "Fujisan, sacred place and source of artistic inspiration",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/FujiSunriseKawaguchiko2025WP.jpg/500px-FujiSunriseKawaguchiko2025WP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:FujiSunriseKawaguchiko2025WP.jpg",
+        "credit": "Public domainPublic domainfalsefalse I, the copyright holder of this work, release this work into the public domain. This applies worldwide.In some countries this may not be legally possible; if so:I grant anyone the right to use this work for any purpose, without any conditions, unless such conditions are required by law., Public domain"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Fuji-Hakone-Izu National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Fujisan_from_Motohakone.jpg/500px-Fujisan_from_Motohakone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Fujisan_from_Motohakone.jpg",
+        "credit": "Unknown author, CC BY-SA 3.0"
+      },
+      {
+        "name": "Nikkō National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Lake_chuzenji_and_kegon_waterfall.jpg/500px-Lake_chuzenji_and_kegon_waterfall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Lake_chuzenji_and_kegon_waterfall.jpg",
+        "credit": "Uraomote yamaneko, CC BY-SA 3.0"
+      },
+      {
+        "name": "Chichibu Tama Kai National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Mt.Kobushigatake_and_Mt.Sanpou_from_Mt.Tokusa.jpg/500px-Mt.Kobushigatake_and_Mt.Sanpou_from_Mt.Tokusa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Mt.Kobushigatake_and_Mt.Sanpou_from_Mt.Tokusa.jpg",
+        "credit": "Σ64, CC BY-SA 3.0"
+      }
+    ],
+    "ski": [
+      {
+        "name": "Naeba Ski Resort",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/%E5%B9%B3%E6%A8%99%E5%B1%B1%E3%81%8B%E3%82%89%E8%A6%8B%E3%81%9F%E8%8B%97%E5%A0%B4%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%EF%BC%88%E5%B7%A6%E4%B8%8B%E3%81%AB%E8%8B%97%E5%A0%B4%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B9%EF%BC%89.jpg/500px-%E5%B9%B3%E6%A8%99%E5%B1%B1%E3%81%8B%E3%82%89%E8%A6%8B%E3%81%9F%E8%8B%97%E5%A0%B4%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%EF%BC%88%E5%B7%A6%E4%B8%8B%E3%81%AB%E8%8B%97%E5%A0%B4%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B9%EF%BC%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E6%A8%99%E5%B1%B1%E3%81%8B%E3%82%89%E8%A6%8B%E3%81%9F%E8%8B%97%E5%A0%B4%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%EF%BC%88%E5%B7%A6%E4%B8%8B%E3%81%AB%E8%8B%97%E5%A0%B4%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B9%EF%BC%89.jpg",
+        "credit": "Koda6029, CC BY-SA 4.0"
+      },
+      {
+        "name": "SSAWS",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/20030927_27_September_2003_SSAWS_Spring_Summer_Autumn_Winter_Snow_1_Funabashi_Chiba_Tokyo_Japan.jpg/500px-20030927_27_September_2003_SSAWS_Spring_Summer_Autumn_Winter_Snow_1_Funabashi_Chiba_Tokyo_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:20030927_27_September_2003_SSAWS_Spring_Summer_Autumn_Winter_Snow_1_Funabashi_Chiba_Tokyo_Japan.jpg",
+        "credit": "Morio, CC BY-SA 3.0"
+      },
+      {
+        "name": "Shirakabako Royal Hill",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/%E7%99%BD%E6%A8%BA%E6%B9%96%E3%83%AD%E3%82%A4%E3%83%A4%E3%83%AB%E3%83%92%E3%83%AB%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4.JPG/500px-%E7%99%BD%E6%A8%BA%E6%B9%96%E3%83%AD%E3%82%A4%E3%83%A4%E3%83%AB%E3%83%92%E3%83%AB%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E6%A8%BA%E6%B9%96%E3%83%AD%E3%82%A4%E3%83%A4%E3%83%AB%E3%83%92%E3%83%AB%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4.JPG",
+        "credit": "苗場山, CC BY-SA 4.0"
+      }
+    ],
+    "beaches": [
+      {
+        "name": "Yuigahama",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/230128_Yuigahama_Kamakura_Kanagawa_pref_Japan02s3.jpg/500px-230128_Yuigahama_Kamakura_Kanagawa_pref_Japan02s3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:230128_Yuigahama_Kamakura_Kanagawa_pref_Japan02s3.jpg",
+        "credit": "663highland, CC BY-SA 4.0"
+      },
+      {
+        "name": "Shichirigahama",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/230128_At_Shichirigahama_Kamakura_Kanagawa_pref_Japan02s3.jpg/500px-230128_At_Shichirigahama_Kamakura_Kanagawa_pref_Japan02s3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:230128_At_Shichirigahama_Kamakura_Kanagawa_pref_Japan02s3.jpg",
+        "credit": "663highland, CC BY-SA 4.0"
+      },
+      {
+        "name": "Kujūkuri Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/%E8%93%AE%E6%B2%BC%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92%E4%BB%98%E8%BF%91%EF%BC%88%E4%B9%9D%E5%8D%81%E4%B9%9D%E9%87%8C%E6%B5%9C%E3%80%81%E5%B1%B1%E6%AD%A6%E5%B8%82%EF%BC%89_-_panoramio.jpg/500px-%E8%93%AE%E6%B2%BC%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92%E4%BB%98%E8%BF%91%EF%BC%88%E4%B9%9D%E5%8D%81%E4%B9%9D%E9%87%8C%E6%B5%9C%E3%80%81%E5%B1%B1%E6%AD%A6%E5%B8%82%EF%BC%89_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:%E8%93%AE%E6%B2%BC%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92%E4%BB%98%E8%BF%91%EF%BC%88%E4%B9%9D%E5%8D%81%E4%B9%9D%E9%87%8C%E6%B5%9C%E3%80%81%E5%B1%B1%E6%AD%A6%E5%B8%82%EF%BC%89_-_panoramio.jpg",
+        "credit": "☆ブロッコリーマン☆, CC BY 3.0"
+      }
+    ]
+  },
+  "kyoto": {
+    "city": {
+      "name": "Kyoto",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Pedestrian_road_with_pavements%2C_paper_umbrellas_and_people_in_yukata%2C_Higashiyama-ku%2C_Kyoto%2C_Japan.jpg/500px-Pedestrian_road_with_pavements%2C_paper_umbrellas_and_people_in_yukata%2C_Higashiyama-ku%2C_Kyoto%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Pedestrian_road_with_pavements,_paper_umbrellas_and_people_in_yukata,_Higashiyama-ku,_Kyoto,_Japan.jpg",
+      "credit": "Basile Morin, CC BY-SA 4.0"
+    },
+    "unesco": [
+      {
+        "name": "Kyoto Prefecture",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/RX100VII_-_Amanohashidate_view_from_Kasamatsu_Park_-_Flickr_-_wkc.1.jpg/500px-RX100VII_-_Amanohashidate_view_from_Kasamatsu_Park_-_Flickr_-_wkc.1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:RX100VII_-_Amanohashidate_view_from_Kasamatsu_Park_-_Flickr_-_wkc.1.jpg",
+        "credit": "WKC from Hong Kong, CC BY-SA 2.0"
+      },
+      {
+        "name": "Himeji Castle",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Himeji_castle_in_may_2015.jpg/500px-Himeji_castle_in_may_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Himeji_castle_in_may_2015.jpg",
+        "credit": "Nikos Kitsakis, CC BY-SA 4.0"
+      },
+      {
+        "name": "Historic Monuments of Ancient Kyoto",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Kinkakuji_2004-09-21.jpg/500px-Kinkakuji_2004-09-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Kinkakuji_2004-09-21.jpg",
+        "credit": "Keith Pomakis, CC BY-SA 2.5"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Ise-Shima National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Toba_Mie_-_overview.jpg/500px-Toba_Mie_-_overview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Toba_Mie_-_overview.jpg",
+        "credit": "The original uploader was Michalkun at English Wikipedia., CC BY-SA 2.5"
+      },
+      {
+        "name": "Sanin Kaigan National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Tottori-Sakyu_Tottori_Japan.JPG/500px-Tottori-Sakyu_Tottori_Japan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Tottori-Sakyu_Tottori_Japan.JPG",
+        "credit": "Hashi photo, CC BY-SA 3.0"
+      },
+      {
+        "name": "Yoshino-Kumano National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/180428_Umikongo_Kushimoto_Wakayama_pref_Japan01bs.jpg/500px-180428_Umikongo_Kushimoto_Wakayama_pref_Japan01bs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:180428_Umikongo_Kushimoto_Wakayama_pref_Japan01bs.jpg",
+        "credit": "663highland, CC BY 2.5"
+      }
+    ],
+    "ski": [
+      {
+        "name": "Takasu Snow Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Takasu_Snow_Park_%282019-03-09%29.jpg/500px-Takasu_Snow_Park_%282019-03-09%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Takasu_Snow_Park_(2019-03-09).jpg",
+        "credit": "Alpsdake, CC BY-SA 4.0"
+      },
+      {
+        "name": "Ski Jam Katsuyama",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Ski_Jam_Katsuyama.jpg/500px-Ski_Jam_Katsuyama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Ski_Jam_Katsuyama.jpg",
+        "credit": "Ski Mania, Public domain"
+      },
+      {
+        "name": "Dynaland",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Dynaland_2.jpg/500px-Dynaland_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Dynaland_2.jpg",
+        "credit": "Ski Mania, Public domain"
+      }
+    ],
+    "beaches": [
+      {
+        "name": "Kotohiki Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Kotohiki_beach.jpg/500px-Kotohiki_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Kotohiki_beach.jpg",
+        "credit": "sdkfz183, CC BY-SA 3.0"
+      },
+      {
+        "name": "Shichirimi Beach",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Shichirimihama-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Shichirimihama-2.jpg",
+        "credit": "Yard, CC BY-SA 3.0"
+      },
+      {
+        "name": "Hamasaka Kenmin Sun　Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Hamasaka_Kenmin_Sun-beach02bs3872.jpg/500px-Hamasaka_Kenmin_Sun-beach02bs3872.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Hamasaka_Kenmin_Sun-beach02bs3872.jpg",
+        "credit": "663highland, CC BY 2.5"
+      }
+    ]
+  },
+  "okinawa": {
+    "city": {
+      "name": "Okinawa (Naha)",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Asahi-machi_Naha_Okinawa01s3s4410.jpg/500px-Asahi-machi_Naha_Okinawa01s3s4410.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Asahi-machi_Naha_Okinawa01s3s4410.jpg",
+      "credit": "663highland, CC BY 2.5"
+    },
+    "unesco": [
+      {
+        "name": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Naha_Shuri_Castle16s5s3200.jpg/500px-Naha_Shuri_Castle16s5s3200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Naha_Shuri_Castle16s5s3200.jpg",
+        "credit": "663highland, CC BY 2.5"
+      },
+      {
+        "name": "Yanbaru National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Daisekirinzan_at_Yanbaru_National_Park_Okinawa_2008.png/500px-Daisekirinzan_at_Yanbaru_National_Park_Okinawa_2008.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Daisekirinzan_at_Yanbaru_National_Park_Okinawa_2008.png",
+        "credit": "Ryan McBride, CC BY 2.0"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Kerama Shotō National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Akajima2.jpg/500px-Akajima2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Akajima2.jpg",
+        "credit": "Robdav69 (talk) 11:32, 8 November 2008 (UTC), CC BY-SA 3.0"
+      },
+      {
+        "name": "Yanbaru National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Daisekirinzan_at_Yanbaru_National_Park_Okinawa_2008.png/500px-Daisekirinzan_at_Yanbaru_National_Park_Okinawa_2008.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Daisekirinzan_at_Yanbaru_National_Park_Okinawa_2008.png",
+        "credit": "Ryan McBride, CC BY 2.0"
+      }
+    ],
+    "ski": [],
+    "beaches": [
+      {
+        "name": "Āra Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/2014-02-27_Ahra-Beach_%E3%82%A2%E3%83%BC%E3%83%A9%E6%B5%9C%EF%BC%88%E4%B9%85%E7%B1%B3%E5%B3%B6%EF%BC%89DSCF8387.JPG/500px-2014-02-27_Ahra-Beach_%E3%82%A2%E3%83%BC%E3%83%A9%E6%B5%9C%EF%BC%88%E4%B9%85%E7%B1%B3%E5%B3%B6%EF%BC%89DSCF8387.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:2014-02-27_Ahra-Beach_%E3%82%A2%E3%83%BC%E3%83%A9%E6%B5%9C%EF%BC%88%E4%B9%85%E7%B1%B3%E5%B3%B6%EF%BC%89DSCF8387.JPG",
+        "credit": "松岡明芳, CC BY-SA 4.0"
+      },
+      {
+        "name": "Hate-no-hama",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Hateno-Hama_beaches_Aerial_photograph.jpg/500px-Hateno-Hama_beaches_Aerial_photograph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Hateno-Hama_beaches_Aerial_photograph.jpg",
+        "credit": "国土交通省, Attribution"
+      }
+    ]
+  },
+  "seoul": {
+    "city": {
+      "name": "Seoul",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/%EB%8D%95%EC%88%98%EA%B6%81%EC%9D%98_%EA%B0%80%EC%9D%84.jpg/500px-%EB%8D%95%EC%88%98%EA%B6%81%EC%9D%98_%EA%B0%80%EC%9D%84.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:%EB%8D%95%EC%88%98%EA%B6%81%EC%9D%98_%EA%B0%80%EC%9D%84.jpg",
+      "credit": "라성민, CC BY-SA 3.0"
+    },
+    "unesco": [
+      {
+        "name": "Changdeokgung",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg/500px-%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_(2012).jpg",
+        "credit": "문화재청, KOGL Type 1"
+      },
+      {
+        "name": "Jongmyo",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Jongmyo-Jeongjeon.jpg/500px-Jongmyo-Jeongjeon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Jongmyo-Jeongjeon.jpg",
+        "credit": "João Trindade, CC BY 2.0"
+      },
+      {
+        "name": "Hwaseong Fortress",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Hwaseong_Fortress%2C_Suwon%2C_Gyeonggi-do%2C_Republic_of_Korea_%282%29.jpg/500px-Hwaseong_Fortress%2C_Suwon%2C_Gyeonggi-do%2C_Republic_of_Korea_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Hwaseong_Fortress,_Suwon,_Gyeonggi-do,_Republic_of_Korea_(2).jpg",
+        "credit": "Lance Vanlewen, CC BY-SA 4.0"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Seoraksan National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Seoraksan_National_Park_panorama_3.jpg/500px-Seoraksan_National_Park_panorama_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Seoraksan_National_Park_panorama_3.jpg",
+        "credit": "kallerna, CC BY-SA 4.0"
+      },
+      {
+        "name": "Bukhansan National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Bukhansan_National_Park_2006-03-28.JPG/500px-Bukhansan_National_Park_2006-03-28.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Bukhansan_National_Park_2006-03-28.JPG",
+        "credit": "No machine-readable author provided. Geomr~commonswiki assumed (based on copyright claims)., CC BY-SA 3.0"
+      },
+      {
+        "name": "Taeanhaean National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/TaeanHaean_National_Park%2C_Korea3.jpg/500px-TaeanHaean_National_Park%2C_Korea3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:TaeanHaean_National_Park,_Korea3.jpg",
+        "credit": "gary4now, CC BY 3.0"
+      }
+    ],
+    "ski": [
+      {
+        "name": "Yongpyong Resort",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Winter_2014_Candidate_City-_PyeongChang_Dragon_Valley_ski_resort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Winter_2014_Candidate_City-_PyeongChang_Dragon_Valley_ski_resort.jpg",
+        "credit": "ATR1992, CC BY-SA 3.0"
+      },
+      {
+        "name": "Pyeongchang Alpensia Resort",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Alpensia.jpg/500px-Alpensia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Alpensia.jpg",
+        "credit": "Albert Lee1, CC BY-SA 4.0"
+      },
+      {
+        "name": "Bokwang Phoenix Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/%ED%9C%98%EB%8B%89%EC%8A%A4%ED%8C%8C%ED%81%AC_58.jpg/500px-%ED%9C%98%EB%8B%89%EC%8A%A4%ED%8C%8C%ED%81%AC_58.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:%ED%9C%98%EB%8B%89%EC%8A%A4%ED%8C%8C%ED%81%AC_58.jpg",
+        "credit": "Jinho Jung from Seoul, South Korea, CC BY-SA 2.0"
+      }
+    ],
+    "beaches": [
+      {
+        "name": "Daecheon Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Daecheon_Beach%2C_Korea.jpg/500px-Daecheon_Beach%2C_Korea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Daecheon_Beach,_Korea.jpg",
+        "credit": "Ken Eckert, CC BY-SA 4.0"
+      }
+    ]
+  },
+  "busan": {
+    "city": {
+      "name": "Busan",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Korea-Busan-Busan_Tower-01.jpg/500px-Korea-Busan-Busan_Tower-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Korea-Busan-Busan_Tower-01.jpg",
+      "credit": "by lwy, CC BY 2.0"
+    },
+    "unesco": [
+      {
+        "name": "Gyeongju Historic Areas",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/%D0%9F%D0%BE%D1%8F%D1%81_%D0%BF%D0%B0%D1%80%D0%BA%D0%B0_%D0%A2%D1%83%D0%BC%D1%83%D0%BB%D0%B8.jpg/500px-%D0%9F%D0%BE%D1%8F%D1%81_%D0%BF%D0%B0%D1%80%D0%BA%D0%B0_%D0%A2%D1%83%D0%BC%D1%83%D0%BB%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D1%8F%D1%81_%D0%BF%D0%B0%D1%80%D0%BA%D0%B0_%D0%A2%D1%83%D0%BC%D1%83%D0%BB%D0%B8.jpg",
+        "credit": "Sung Soo KIM, CC BY-SA 3.0"
+      },
+      {
+        "name": "Gaya Tumuli",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Gaya_helmets.JPG/500px-Gaya_helmets.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Gaya_helmets.JPG",
+        "credit": "Azukiajuma, CC BY 3.0"
+      },
+      {
+        "name": "Sacred Island of Okinoshima and Associated Sites in the Munakata Region",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e1/World_Heritage_Okitsumiya%2C_Okinoshima.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:World_Heritage_Okitsumiya,_Okinoshima.jpg",
+        "credit": "Indiana jo, CC BY-SA 4.0"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Jirisan National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Korea-Mountain-Jirisan-15.jpg/500px-Korea-Mountain-Jirisan-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Korea-Mountain-Jirisan-15.jpg",
+        "credit": "by eimoberg, CC BY 2.0"
+      },
+      {
+        "name": "Gayasan National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/GayaSanghwangbong.jpg/500px-GayaSanghwangbong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:GayaSanghwangbong.jpg",
+        "credit": "Straitgate at English Wikipedia, CC BY-SA 3.0"
+      },
+      {
+        "name": "Gyeongju National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Anapji_Pond-Gyeongju-Korea-2006-07.jpg/500px-Anapji_Pond-Gyeongju-Korea-2006-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Anapji_Pond-Gyeongju-Korea-2006-07.jpg",
+        "credit": "riNux from Taipei, Taiwan, CC BY-SA 2.0"
+      }
+    ],
+    "ski": [
+      {
+        "name": "Muju Resort",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/%EB%8D%95%EC%9C%A0%EC%82%B0_%EC%84%A4%EC%B2%9C%EB%B4%89.jpg/500px-%EB%8D%95%EC%9C%A0%EC%82%B0_%EC%84%A4%EC%B2%9C%EB%B4%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:%EB%8D%95%EC%9C%A0%EC%82%B0_%EC%84%A4%EC%B2%9C%EB%B4%89.jpg",
+        "credit": "Mg shin, CC BY-SA 4.0"
+      }
+    ],
+    "beaches": [
+      {
+        "name": "Haeundae Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Haeundae_Beach_in_Busan.jpg/500px-Haeundae_Beach_in_Busan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Haeundae_Beach_in_Busan.jpg",
+        "credit": "StephNurnberg, CC BY 2.0"
+      },
+      {
+        "name": "Gwangalli Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Gwangalli_Beach.jpg/500px-Gwangalli_Beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Gwangalli_Beach.jpg",
+        "credit": "Chelsea Hicks, CC BY 2.0"
+      },
+      {
+        "name": "Songdo Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Busan_-_Songdo_beach.jpg/500px-Busan_-_Songdo_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Busan_-_Songdo_beach.jpg",
+        "credit": "Michiel1972, CC BY-SA 3.0"
+      }
+    ]
+  },
+  "taipei": {
+    "city": {
+      "name": "Taipei",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/20260204_Taipei%2C_Taiwan_Skyline.jpg/500px-20260204_Taipei%2C_Taiwan_Skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:20260204_Taipei,_Taiwan_Skyline.jpg",
+      "credit": "Heeheemalu, CC BY-SA 4.0"
+    },
+    "unesco": [],
+    "parks": [
+      {
+        "name": "Taroko National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Eternal_Spring_Shrine_in_Taroko.JPG/500px-Eternal_Spring_Shrine_in_Taroko.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Eternal_Spring_Shrine_in_Taroko.JPG",
+        "credit": "Tommy.In, CC BY-SA 3.0"
+      },
+      {
+        "name": "Yangmingshan National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Yangmingshan_National_Park_-_Chien_Ying_Lee_-_01.jpg/500px-Yangmingshan_National_Park_-_Chien_Ying_Lee_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Yangmingshan_National_Park_-_Chien_Ying_Lee_-_01.jpg",
+        "credit": "H8010110, CC BY-SA 4.0"
+      },
+      {
+        "name": "Shei-Pa National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Hsuehshan_CueiChih_TheGreenJadePond.jpg/500px-Hsuehshan_CueiChih_TheGreenJadePond.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Hsuehshan_CueiChih_TheGreenJadePond.jpg",
+        "credit": "Peellden, CC BY-SA 3.0"
+      }
+    ],
+    "ski": [],
+    "beaches": [
+      {
+        "name": "Chihsingtan Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/2004.02.01.%E4%B8%83%E6%98%9F%E6%BD%AD_-_panoramio.jpg/500px-2004.02.01.%E4%B8%83%E6%98%9F%E6%BD%AD_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:2004.02.01.%E4%B8%83%E6%98%9F%E6%BD%AD_-_panoramio.jpg",
+        "credit": "MickeyDisney, CC BY-SA 3.0"
+      },
+      {
+        "name": "Yanliao Beach Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Sand_Sculpture_Festival_2011_Taiwan.jpg/500px-Sand_Sculpture_Festival_2011_Taiwan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Sand_Sculpture_Festival_2011_Taiwan.jpg",
+        "credit": "嘟嘟嘟* (\"Dududu\"), CC BY 2.0"
+      },
+      {
+        "name": "Chongde Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/View_along_Chongde_Beach.jpg/500px-View_along_Chongde_Beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:View_along_Chongde_Beach.jpg",
+        "credit": "Tzuhsun Hsu, CC BY-SA 2.0"
+      }
+    ]
+  },
+  "hong-kong": {
+    "city": {
+      "name": "Hong Kong",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Hong_Kong_from_Victoria_Peak1.jpg/500px-Hong_Kong_from_Victoria_Peak1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_from_Victoria_Peak1.jpg",
+      "credit": "Mustang Joe, CC0"
+    },
+    "unesco": [
+      {
+        "name": "Ruins of St. Paul's",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Cathedral_of_Saint_Paul_in_Macau%2C_2023_%2804%29.jpg/500px-Cathedral_of_Saint_Paul_in_Macau%2C_2023_%2804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Saint_Paul_in_Macau,_2023_(04).jpg",
+        "credit": "Bahnfrend, CC BY-SA 4.0"
+      },
+      {
+        "name": "Historic Centre of Macau",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Ruinas_de_Sao_Paulo.jpg/500px-Ruinas_de_Sao_Paulo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Ruinas_de_Sao_Paulo.jpg",
+        "credit": "Unknown author, Public domain"
+      },
+      {
+        "name": "A-Ma Temple",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Templo_de_A-M%C3%A1.JPG/500px-Templo_de_A-M%C3%A1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Templo_de_A-M%C3%A1.JPG",
+        "credit": "Unknown author, Public domain"
+      }
+    ],
+    "parks": [],
+    "ski": [],
+    "beaches": [
+      {
+        "name": "Castle Peak Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/HK_%E5%B1%AF%E9%96%80_Tuen_Mun_%E9%9D%92%E5%B1%B1%E5%85%AC%E8%B7%AF_Peak_Castle_Road_%E9%9D%92%E5%B1%B1%E7%81%A3%E6%AE%B5_Peak_Castle_Bay_%E9%9D%92%E5%B1%B1%E7%81%A3%E6%B3%B3%E7%81%98_Castle_Peak_Beach_Nov_2019_SS2_05.jpg/500px-HK_%E5%B1%AF%E9%96%80_Tuen_Mun_%E9%9D%92%E5%B1%B1%E5%85%AC%E8%B7%AF_Peak_Castle_Road_%E9%9D%92%E5%B1%B1%E7%81%A3%E6%AE%B5_Peak_Castle_Bay_%E9%9D%92%E5%B1%B1%E7%81%A3%E6%B3%B3%E7%81%98_Castle_Peak_Beach_Nov_2019_SS2_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:HK_%E5%B1%AF%E9%96%80_Tuen_Mun_%E9%9D%92%E5%B1%B1%E5%85%AC%E8%B7%AF_Peak_Castle_Road_%E9%9D%92%E5%B1%B1%E7%81%A3%E6%AE%B5_Peak_Castle_Bay_%E9%9D%92%E5%B1%B1%E7%81%A3%E6%B3%B3%E7%81%98_Castle_Peak_Beach_Nov_2019_SS2_05.jpg",
+        "credit": "Jsimcum Goa, CC BY-SA 4.0"
+      },
+      {
+        "name": "Cheoc Van Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Cheoc_Van_Beach_12-03-2024%2812%29.jpg/500px-Cheoc_Van_Beach_12-03-2024%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Cheoc_Van_Beach_12-03-2024(12).jpg",
+        "credit": "LN9267, CC BY-SA 4.0"
+      },
+      {
+        "name": "Tai Po Lung Mei Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Lung_Mei_Beach%402021-09-22_02.jpg/500px-Lung_Mei_Beach%402021-09-22_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Lung_Mei_Beach@2021-09-22_02.jpg",
+        "credit": "Sun8908, CC BY-SA 3.0"
+      }
+    ]
+  },
+  "shanghai": {
+    "city": {
+      "name": "Shanghai",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/%E4%B8%8A%E6%B5%B7%C2%B7%E4%B8%8A%E6%B5%B7%E5%B8%82%C2%B7%EF%BC%88%E4%BF%AF%E6%8B%8D%EF%BC%89.jpg/500px-%E4%B8%8A%E6%B5%B7%C2%B7%E4%B8%8A%E6%B5%B7%E5%B8%82%C2%B7%EF%BC%88%E4%BF%AF%E6%8B%8D%EF%BC%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%C2%B7%E4%B8%8A%E6%B5%B7%E5%B8%82%C2%B7%EF%BC%88%E4%BF%AF%E6%8B%8D%EF%BC%89.jpg",
+      "credit": "Legolas1024, CC BY-SA 4.0"
+    },
+    "unesco": [
+      {
+        "name": "Classical Gardens of Suzhou",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/20090905_Suzhou_Lion_Grove_Garden_4520.jpg/500px-20090905_Suzhou_Lion_Grove_Garden_4520.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:20090905_Suzhou_Lion_Grove_Garden_4520.jpg",
+        "credit": "Jakub Hałun, CC BY-SA 4.0"
+      },
+      {
+        "name": "Humble Administrator's Garden",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Flying_Rainbow_Bridge_%286399173931%29.jpg/500px-Flying_Rainbow_Bridge_%286399173931%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Flying_Rainbow_Bridge_(6399173931).jpg",
+        "credit": "kevinmcgill from Den Bosch, Netherlands, CC BY-SA 2.0"
+      }
+    ],
+    "parks": [],
+    "ski": [],
+    "beaches": []
+  },
+  "beijing": {
+    "city": {
+      "name": "Beijing",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Skyline_of_Beijing_CBD_with_B-5906_approaching_%2820211016171955%29.jpg/500px-Skyline_of_Beijing_CBD_with_B-5906_approaching_%2820211016171955%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955).jpg",
+      "credit": "N509FZ, CC BY-SA 4.0"
+    },
+    "unesco": [
+      {
+        "name": "Temple of Heaven",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Temple_of_Heaven_20160323_01.jpg/500px-Temple_of_Heaven_20160323_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_20160323_01.jpg",
+        "credit": "Shujianyang, CC BY-SA 4.0"
+      },
+      {
+        "name": "Summer Palace",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Longevity_Hill_of_the_Summer_Palace.jpg/500px-Longevity_Hill_of_the_Summer_Palace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Longevity_Hill_of_the_Summer_Palace.jpg",
+        "credit": "xiquinhosilva, CC BY 2.0"
+      },
+      {
+        "name": "Zhoukoudian site",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Zhoukoudian_Entrance.JPG/500px-Zhoukoudian_Entrance.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Zhoukoudian_Entrance.JPG",
+        "credit": "Mutt, CC BY-SA 4.0"
+      }
+    ],
+    "parks": [],
+    "ski": [
+      {
+        "name": "Genting Snow Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Snowboard_cross_finish_area_edit.jpg/500px-Snowboard_cross_finish_area_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Snowboard_cross_finish_area_edit.jpg",
+        "credit": "Kate McLoughlin, CC BY-SA 3.0"
+      },
+      {
+        "name": "Nanshan Ski Village",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Nanshan_Ski_Village_20-JAN-2008.JPG/500px-Nanshan_Ski_Village_20-JAN-2008.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Nanshan_Ski_Village_20-JAN-2008.JPG",
+        "credit": "San Andreas, CC BY-SA 4.0"
+      }
+    ],
+    "beaches": []
+  },
+  "chengdu": {
+    "city": {
+      "name": "Chengdu",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg/500px-%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg",
+      "credit": "FISU, CC BY 3.0"
+    },
+    "unesco": [
+      {
+        "name": "Sichuan Giant Panda Sanctuaries",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Chengdu-pandas-d10.jpg/500px-Chengdu-pandas-d10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Chengdu-pandas-d10.jpg",
+        "credit": "Colegota, CC BY-SA 2.5 es"
+      },
+      {
+        "name": "Qingchengshan-Dujiangyan National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%E9%9D%92%E5%9F%8E%E5%B1%B1.jpg/500px-%E9%9D%92%E5%9F%8E%E5%B1%B1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%9F%8E%E5%B1%B1.jpg",
+        "credit": "Charlie fong, Public domain"
+      },
+      {
+        "name": "Mount Emei Scenic Area, including Leshan Giant Buddha Scenic Area",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Leshan_Buddha_Statue_View.JPG/500px-Leshan_Buddha_Statue_View.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Leshan_Buddha_Statue_View.JPG",
+        "credit": "Ariel Steiner, CC BY-SA 2.5"
+      }
+    ],
+    "parks": [],
+    "ski": [],
+    "beaches": []
+  },
+  "delhi": {
+    "city": {
+      "name": "Delhi",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/India_Gate_Legendary_Saga_Of_Supreme_Sacrifice.jpg/500px-India_Gate_Legendary_Saga_Of_Supreme_Sacrifice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:India_Gate_Legendary_Saga_Of_Supreme_Sacrifice.jpg",
+      "credit": "Navonildutta4, CC BY-SA 4.0"
+    },
+    "unesco": [
+      {
+        "name": "Red Fort",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Red_Fort%2C_Delhi_by_alexfurr.jpg/500px-Red_Fort%2C_Delhi_by_alexfurr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Red_Fort,_Delhi_by_alexfurr.jpg",
+        "credit": "Alex Furr, Attribution"
+      },
+      {
+        "name": "Qutb Minar",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Madrasa_and_tomb_of_Alauddin_Khalji_2.jpg/500px-Madrasa_and_tomb_of_Alauddin_Khalji_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Madrasa_and_tomb_of_Alauddin_Khalji_2.jpg",
+        "credit": "Akbarzoda, CC BY-SA 4.0"
+      },
+      {
+        "name": "Humayun's Tomb",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Humayun_Tomb_UNESCO_world_heritage_site.jpg/500px-Humayun_Tomb_UNESCO_world_heritage_site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Humayun_Tomb_UNESCO_world_heritage_site.jpg",
+        "credit": "Anshrastogi1, CC0"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Sultanpur National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Sultanpur_Bird_Sanctuary%2C_Haryana..JPG/500px-Sultanpur_Bird_Sanctuary%2C_Haryana..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Sultanpur_Bird_Sanctuary,_Haryana..JPG",
+        "credit": "Ekabhishek, CC BY-SA 3.0"
+      }
+    ],
+    "ski": [],
+    "beaches": []
+  },
+  "kathmandu": {
+    "city": {
+      "name": "Kathmandu",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Kathmandu_Avion_01.JPG/500px-Kathmandu_Avion_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Kathmandu_Avion_01.JPG",
+      "credit": "Royonx, CC0"
+    },
+    "unesco": [
+      {
+        "name": "Kathmandu Valley",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Kathmandu_Valley_krish.jpg/500px-Kathmandu_Valley_krish.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Kathmandu_Valley_krish.jpg",
+        "credit": "Krish Dulal, CC BY-SA 3.0"
+      },
+      {
+        "name": "Chitwan National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Chitwan_swamp.jpg/500px-Chitwan_swamp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Chitwan_swamp.jpg",
+        "credit": "Vadim Tolbatov, CC BY-SA 4.0"
+      },
+      {
+        "name": "Sagarmatha National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Everest%2C_Nuptse%2C_Khumbu_Glacier%2C_Nepal%2C_Himalayas.jpg/500px-Everest%2C_Nuptse%2C_Khumbu_Glacier%2C_Nepal%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Everest,_Nuptse,_Khumbu_Glacier,_Nepal,_Himalayas.jpg",
+        "credit": "Vyacheslav Argenberg, CC BY 4.0"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Chitwan National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Chitwan_swamp.jpg/500px-Chitwan_swamp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Chitwan_swamp.jpg",
+        "credit": "Vadim Tolbatov, CC BY-SA 4.0"
+      },
+      {
+        "name": "Sagarmatha National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Everest%2C_Nuptse%2C_Khumbu_Glacier%2C_Nepal%2C_Himalayas.jpg/500px-Everest%2C_Nuptse%2C_Khumbu_Glacier%2C_Nepal%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Everest,_Nuptse,_Khumbu_Glacier,_Nepal,_Himalayas.jpg",
+        "credit": "Vyacheslav Argenberg, CC BY 4.0"
+      },
+      {
+        "name": "Langtang National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Starry_night_in_Langtang_National_Park.jpg/500px-Starry_night_in_Langtang_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Starry_night_in_Langtang_National_Park.jpg",
+        "credit": "Q-lieb-in, CC BY-SA 4.0"
+      }
+    ],
+    "ski": [],
+    "beaches": []
+  },
+  "kandy": {
+    "city": {
+      "name": "Kandy",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/SL_Kandy_asv2020-01_img10_Arthurs_Seat_view.jpg/500px-SL_Kandy_asv2020-01_img10_Arthurs_Seat_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:SL_Kandy_asv2020-01_img10_Arthurs_Seat_view.jpg",
+      "credit": "A.Savin, FAL"
+    },
+    "unesco": [
+      {
+        "name": "Kandy",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/SL_Kandy_asv2020-01_img10_Arthurs_Seat_view.jpg/500px-SL_Kandy_asv2020-01_img10_Arthurs_Seat_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:SL_Kandy_asv2020-01_img10_Arthurs_Seat_view.jpg",
+        "credit": "A.Savin, FAL"
+      },
+      {
+        "name": "Anuradhapura",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/SL_Anuradhapura_asv2020-01_img11_Ruwanwelisaya_Stupa.jpg/500px-SL_Anuradhapura_asv2020-01_img11_Ruwanwelisaya_Stupa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:SL_Anuradhapura_asv2020-01_img11_Ruwanwelisaya_Stupa.jpg",
+        "credit": "A.Savin, FAL"
+      },
+      {
+        "name": "Sigiriya",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Beauty_of_Sigiriya_by_Binuka.jpg/500px-Beauty_of_Sigiriya_by_Binuka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Beauty_of_Sigiriya_by_Binuka.jpg",
+        "credit": "Binuka poojan, CC BY-SA 4.0"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Yala National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Yala_Beach.jpg/500px-Yala_Beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Yala_Beach.jpg",
+        "credit": "Ranmith Welikala, CC BY-SA 4.0"
+      },
+      {
+        "name": "Bundala National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/SL_Bundala_NP_asv2020-01_img05.jpg/500px-SL_Bundala_NP_asv2020-01_img05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:SL_Bundala_NP_asv2020-01_img05.jpg",
+        "credit": "A.Savin, FAL"
+      },
+      {
+        "name": "Horton Plains National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/SL_Horton_Plains_NP_asv2020-01_img08.jpg/500px-SL_Horton_Plains_NP_asv2020-01_img08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:SL_Horton_Plains_NP_asv2020-01_img08.jpg",
+        "credit": "A.Savin, FAL"
+      }
+    ],
+    "ski": [],
+    "beaches": [
+      {
+        "name": "Kadalanchiya",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Stay_along.jpg/500px-Stay_along.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Stay_along.jpg",
+        "credit": "Vadivel Jeyashanth, CC BY-SA 4.0"
+      },
+      {
+        "name": "Pasarchenal",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Arugam_Waves_%28238816201%29.jpeg/500px-Arugam_Waves_%28238816201%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Arugam_Waves_(238816201).jpeg",
+        "credit": "Etienne Boulanger, CC BY 3.0"
+      },
+      {
+        "name": "Hikkaduwa Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Hikkaduwa_beach_beauty.jpg/500px-Hikkaduwa_beach_beauty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Hikkaduwa_beach_beauty.jpg",
+        "credit": "Dinusha Chathuranga, CC BY-SA 4.0"
+      }
+    ]
+  },
+  "male": {
+    "city": {
+      "name": "Malé",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Male-total.jpg/500px-Male-total.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Male-total.jpg",
+      "credit": "Shahee Ilyas, CC BY-SA 3.0"
+    },
+    "unesco": [],
+    "parks": [],
+    "ski": [],
+    "beaches": []
+  },
+  "perth": {
+    "city": {
+      "name": "Perth",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Elizabeth_Quay_February_2016_%28cropped%29.jpg/500px-Elizabeth_Quay_February_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_Quay_February_2016_(cropped).jpg",
+      "credit": "Samuel Wiki, CC BY 4.0"
+    },
+    "unesco": [],
+    "parks": [
+      {
+        "name": "Avon Valley National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Eastern_Railway_Avon_Valley.jpg/500px-Eastern_Railway_Avon_Valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Eastern_Railway_Avon_Valley.jpg",
+        "credit": "Nachoman-au, CC BY-SA 3.0"
+      },
+      {
+        "name": "Beelu National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Beelu_National_Park_sign_2008.jpg/500px-Beelu_National_Park_sign_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Beelu_National_Park_sign_2008.jpg",
+        "credit": "User:JarrahTree, CC BY 2.5 au"
+      },
+      {
+        "name": "Serpentine National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Serpentine_falls_gnangarra.jpg/500px-Serpentine_falls_gnangarra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Serpentine_falls_gnangarra.jpg",
+        "credit": "Gnangarra, CC BY 2.5 au"
+      }
+    ],
+    "ski": [],
+    "beaches": [
+      {
+        "name": "Bathers Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Fremantle_Bathers_Beach.jpg/500px-Fremantle_Bathers_Beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Fremantle_Bathers_Beach.jpg",
+        "credit": "Madeleine Holland, CC BY 2.0"
+      },
+      {
+        "name": "Preston Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Preston_Beach_welcome_sign_1_%28E37%40WTW2013%29.JPG/500px-Preston_Beach_welcome_sign_1_%28E37%40WTW2013%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Preston_Beach_welcome_sign_1_(E37@WTW2013).JPG",
+        "credit": "Evad37, CC0"
+      },
+      {
+        "name": "Cottesloe Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/AUS_Perth%2C_Cottesloe%2C_Cottesloe_Beach_025.jpg/500px-AUS_Perth%2C_Cottesloe%2C_Cottesloe_Beach_025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:AUS_Perth,_Cottesloe,_Cottesloe_Beach_025.jpg",
+        "credit": "-wuppertaler, CC BY 4.0"
+      }
+    ]
+  },
+  "sapporo": {
+    "city": {
+      "name": "Sapporo",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/%E6%9C%AD%E5%B9%8C%E3%82%BF%E3%83%AF%E3%83%BC%E9%9B%BB%E6%B3%A2%E5%A1%94%E5%B1%95%E6%9C%9B%E5%8F%B0%E3%81%8B%E3%82%89%E6%9C%AD%E5%B9%8C%E9%A7%85%E6%96%B9%E9%9D%A2_-_panoramio.jpg/500px-%E6%9C%AD%E5%B9%8C%E3%82%BF%E3%83%AF%E3%83%BC%E9%9B%BB%E6%B3%A2%E5%A1%94%E5%B1%95%E6%9C%9B%E5%8F%B0%E3%81%8B%E3%82%89%E6%9C%AD%E5%B9%8C%E9%A7%85%E6%96%B9%E9%9D%A2_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%9C%AD%E5%B9%8C%E3%82%BF%E3%83%AF%E3%83%BC%E9%9B%BB%E6%B3%A2%E5%A1%94%E5%B1%95%E6%9C%9B%E5%8F%B0%E3%81%8B%E3%82%89%E6%9C%AD%E5%B9%8C%E9%A7%85%E6%96%B9%E9%9D%A2_-_panoramio.jpg",
+      "credit": "Hideki Uchida (セラ), CC BY-SA 3.0"
+    },
+    "unesco": [],
+    "parks": [
+      {
+        "name": "Daisetsuzan National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/140724_Asahi-dake_and_Sugatami-no-ike_Hokkaido_Japan01bs3.jpg/500px-140724_Asahi-dake_and_Sugatami-no-ike_Hokkaido_Japan01bs3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:140724_Asahi-dake_and_Sugatami-no-ike_Hokkaido_Japan01bs3.jpg",
+        "credit": "663highland, CC BY 2.5"
+      },
+      {
+        "name": "Shikotsu-Tōya National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Laketoya_01.jpg/500px-Laketoya_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Laketoya_01.jpg",
+        "credit": "NipponiaNippon, CC BY-SA 3.0"
+      }
+    ],
+    "ski": [
+      {
+        "name": "Furano Ski Resort",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Furano_Snow_Resort_view2.JPG/500px-Furano_Snow_Resort_view2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Furano_Snow_Resort_view2.JPG",
+        "credit": "wakimasa, Public domain"
+      },
+      {
+        "name": "Rusutsu Resort",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Rusutsu_WestMt%28200703%29.jpg/500px-Rusutsu_WestMt%28200703%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Rusutsu_WestMt(200703).jpg",
+        "credit": "E-190, CC BY-SA 3.0"
+      },
+      {
+        "name": "Sapporo Teine",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Mt._Teine_in_Sapporo_taken_in_March_2009.jpg/500px-Mt._Teine_in_Sapporo_taken_in_March_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Mt._Teine_in_Sapporo_taken_in_March_2009.jpg",
+        "credit": "Nikm, Public domain"
+      }
+    ],
+    "beaches": [
+      {
+        "name": "Masuichi Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Masuichi-hama_02.jpg/500px-Masuichi-hama_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Masuichi-hama_02.jpg",
+        "credit": "acidlemon from Sapporo, Japan, CC BY-SA 2.0"
+      }
+    ]
+  },
+  "sydney": {
+    "city": {
+      "name": "Sydney",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/00_3178_Sydney%2C_Australia.jpg/500px-00_3178_Sydney%2C_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:00_3178_Sydney,_Australia.jpg",
+      "credit": "W. Bulach, CC BY-SA 4.0"
+    },
+    "unesco": [
+      {
+        "name": "Sydney Opera House",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Sydney_Opera_House_Sails.jpg/500px-Sydney_Opera_House_Sails.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_Sails.jpg",
+        "credit": "No machine-readable author provided. Roybb95~commonswiki assumed (based on copyright claims)., CC BY-SA 3.0"
+      },
+      {
+        "name": "Australian Convict Sites",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/PortArthurPenitentiary.jpg/500px-PortArthurPenitentiary.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:PortArthurPenitentiary.jpg",
+        "credit": "Martybugs at en.wikipedia, CC BY-SA 3.0"
+      },
+      {
+        "name": "Greater Blue Mountains Area",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Jamison_Valley%2C_Blue_Mountains%2C_Australia_-_Nov_2008.jpg/500px-Jamison_Valley%2C_Blue_Mountains%2C_Australia_-_Nov_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Jamison_Valley,_Blue_Mountains,_Australia_-_Nov_2008.jpg",
+        "credit": "Diliff, CC BY-SA 3.0"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Royal National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/WattamollaLiss.jpg/500px-WattamollaLiss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:WattamollaLiss.jpg",
+        "credit": "No machine-readable author provided. Kdliss assumed (based on copyright claims)., CC BY-SA 3.0"
+      },
+      {
+        "name": "Blue Mountains National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Rainforest%2CbluemountainsNSW.jpg/500px-Rainforest%2CbluemountainsNSW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Rainforest,bluemountainsNSW.jpg",
+        "credit": "Adam.J.W.C., CC BY-SA 3.0"
+      },
+      {
+        "name": "Ku-ring-gai Chase National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Cowan_Creek_Ku-ring-gai_Chase_National_Park.jpg/500px-Cowan_Creek_Ku-ring-gai_Chase_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Cowan_Creek_Ku-ring-gai_Chase_National_Park.jpg",
+        "credit": "The original uploader was XLerate at English Wikipedia., CC BY-SA 3.0"
+      }
+    ],
+    "ski": [],
+    "beaches": [
+      {
+        "name": "Manly Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Manly_Beach%2C_Manly_from_The_Powerhouse_Museum.jpg/500px-Manly_Beach%2C_Manly_from_The_Powerhouse_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Manly_Beach,_Manly_from_The_Powerhouse_Museum.jpg",
+        "credit": "Unknown authorUnknown author, Public domain"
+      },
+      {
+        "name": "Cronulla Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/South_Cronulla_Beach.JPG/500px-South_Cronulla_Beach.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:South_Cronulla_Beach.JPG",
+        "credit": "J Bar, CC BY-SA 3.0"
+      },
+      {
+        "name": "Shelly Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Looking_over_Shelly_Beach_and_Cabbage_Tree_Bay_in_Sydney.jpg/500px-Looking_over_Shelly_Beach_and_Cabbage_Tree_Bay_in_Sydney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Looking_over_Shelly_Beach_and_Cabbage_Tree_Bay_in_Sydney.jpg",
+        "credit": "Hardlinerr, CC BY-SA 4.0"
+      }
+    ]
+  },
+  "melbourne": {
+    "city": {
+      "name": "Melbourne",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Melbourne_CBD_and_Ceremonial_Avenue_%28in_2024%29_as_seen_from_the_rooftop_of_Shrine_of_Remembrance.jpg/500px-Melbourne_CBD_and_Ceremonial_Avenue_%28in_2024%29_as_seen_from_the_rooftop_of_Shrine_of_Remembrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Melbourne_CBD_and_Ceremonial_Avenue_(in_2024)_as_seen_from_the_rooftop_of_Shrine_of_Remembrance.jpg",
+      "credit": "Shkuru Afshar, CC BY-SA 4.0"
+    },
+    "unesco": [
+      {
+        "name": "Royal Exhibition Building and Carlton Gardens",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Aerial_Photo_of_Royal_Exhibition_Building%2C_Melbourne.jpg/500px-Aerial_Photo_of_Royal_Exhibition_Building%2C_Melbourne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Aerial_Photo_of_Royal_Exhibition_Building,_Melbourne.jpg",
+        "credit": "Andrew Lukaris, CC BY-SA 2.0"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Brisbane Ranges National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Corcorax_melanorhamphos_-Brisbane_Ranges_National_Park-8.jpg/500px-Corcorax_melanorhamphos_-Brisbane_Ranges_National_Park-8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Corcorax_melanorhamphos_-Brisbane_Ranges_National_Park-8.jpg",
+        "credit": "Lip Kee Yap from Singapore, Republic of Singapore, CC BY-SA 2.0"
+      },
+      {
+        "name": "Churchill National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Churchill-channel.jpg/500px-Churchill-channel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Churchill-channel.jpg",
+        "credit": "Tony f, CC BY-SA 4.0"
+      },
+      {
+        "name": "Baw Baw National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Baw-baw-view-gippsland.jpg/500px-Baw-baw-view-gippsland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Baw-baw-view-gippsland.jpg",
+        "credit": "Alex Cohen, CC BY-SA 3.0"
+      }
+    ],
+    "ski": [],
+    "beaches": [
+      {
+        "name": "Torquay Surf Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Australia_-_Torquay_%28Victoria%29_-_Surfers_Beach.jpg/500px-Australia_-_Torquay_%28Victoria%29_-_Surfers_Beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Australia_-_Torquay_(Victoria)_-_Surfers_Beach.jpg",
+        "credit": "Genet (Diskussion), CC BY-SA 4.0"
+      },
+      {
+        "name": "Jan Juc Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Jan_Juc_Beach1.jpg/500px-Jan_Juc_Beach1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Jan_Juc_Beach1.jpg",
+        "credit": "Russellstreet, CC BY-SA 2.0"
+      },
+      {
+        "name": "Eastern Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/View_from_Geelong_ferris_wheel.jpg/500px-View_from_Geelong_ferris_wheel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:View_from_Geelong_ferris_wheel.jpg",
+        "credit": "Mart Moppel, CC BY-SA 2.0"
+      }
+    ]
+  },
+  "dubai": {
+    "city": {
+      "name": "Dubai",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Dubai_Skyline_mit_Burj_Khalifa_%28cropped%29.jpg/500px-Dubai_Skyline_mit_Burj_Khalifa_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Dubai_Skyline_mit_Burj_Khalifa_(cropped).jpg",
+      "credit": "Tim Reckmann from Hamm, Deutschland, CC BY-SA 3.0"
+    },
+    "unesco": [
+      {
+        "name": "Jabal Al Fayah",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Jebel_Faya.jpg/500px-Jebel_Faya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Jebel_Faya.jpg",
+        "credit": "Alexandermcnabb, CC BY-SA 4.0"
+      },
+      {
+        "name": "Wadi Wurayah",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Wadi_Wurayah_-_Lower_course%2C_just_before_the_dam_-_1.jpg/500px-Wadi_Wurayah_-_Lower_course%2C_just_before_the_dam_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Wadi_Wurayah_-_Lower_course,_just_before_the_dam_-_1.jpg",
+        "credit": "IbrahimKumar, CC BY-SA 4.0"
+      },
+      {
+        "name": "Cultural Sites of Al Ain (Hafit, Hili, Bidaa Bint Saud and Oases Areas)",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Beehive_Tombs_Jebel_Hafeet_District_1.jpg/500px-Beehive_Tombs_Jebel_Hafeet_District_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Beehive_Tombs_Jebel_Hafeet_District_1.jpg",
+        "credit": "Michael Peter Glenister, CC BY-SA 4.0"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Sharjah National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Sharjah_National_Park.jpg/500px-Sharjah_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Sharjah_National_Park.jpg",
+        "credit": "The original uploader was Jaiprakashsingh at English Wikipedia., CC BY-SA 3.0"
+      },
+      {
+        "name": "Mangrove National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Abu_Dhabi%27s_Serene_Mangroves.jpg/500px-Abu_Dhabi%27s_Serene_Mangroves.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Abu_Dhabi%27s_Serene_Mangroves.jpg",
+        "credit": "SpongistBuffoonist, CC BY-SA 4.0"
+      }
+    ],
+    "ski": [],
+    "beaches": []
+  },
+  "queenstown": {
+    "city": {
+      "name": "Queenstown",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Queenstown_from_Bob%27s_Peak.jpg/500px-Queenstown_from_Bob%27s_Peak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Queenstown_from_Bob%27s_Peak.jpg",
+      "credit": "Lawrence Murray from Perth, Australia, CC BY 2.0"
+    },
+    "unesco": [
+      {
+        "name": "Te Wahipounamu",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/MilfordSound.jpg/500px-MilfordSound.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:MilfordSound.jpg",
+        "credit": "Wikikiwiman at English Wikipedia, Public domain"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Fiordland National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/On_Lake_Te_Anau.jpg/500px-On_Lake_Te_Anau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:On_Lake_Te_Anau.jpg",
+        "credit": "Unknown author, CC BY 2.5"
+      },
+      {
+        "name": "Mount Aspiring National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Matukituki_valley.jpg/500px-Matukituki_valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Matukituki_valley.jpg",
+        "credit": "en:user:Psychoticfish, Public domain"
+      }
+    ],
+    "ski": [
+      {
+        "name": "Cardrona Alpine Resort",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Cardrona01_gobeirne.jpg/500px-Cardrona01_gobeirne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Cardrona01_gobeirne.jpg",
+        "credit": "Photograph by Greg O'Beirne, CC BY-SA 3.0"
+      },
+      {
+        "name": "Treble Cone",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Treble_Cone_skifield_New_Zealand_base_facilities.jpg/500px-Treble_Cone_skifield_New_Zealand_base_facilities.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Treble_Cone_skifield_New_Zealand_base_facilities.jpg",
+        "credit": "Leigh Blackall from Dunedin, New Zealand, CC BY 2.0"
+      },
+      {
+        "name": "Snow Farm",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Snowfarm.jpg/500px-Snowfarm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Snowfarm.jpg",
+        "credit": "User:Maelgwn, Public domain"
+      }
+    ],
+    "beaches": [
+      {
+        "name": "Frazers Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Frasers_Beach_Walk.jpg/500px-Frasers_Beach_Walk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Frasers_Beach_Walk.jpg",
+        "credit": "Motorau Aaron Nicholson, Public domain"
+      }
+    ]
+  },
+  "london": {
+    "city": {
+      "name": "London",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/London_Skyline_%28125508655%29.jpeg/500px-London_Skyline_%28125508655%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:London_Skyline_(125508655).jpeg",
+      "credit": "Ilya Grigorik, CC BY-SA 3.0"
+    },
+    "unesco": [
+      {
+        "name": "Stonehenge",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Stonehenge_Total.jpg/500px-Stonehenge_Total.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Stonehenge_Total.jpg",
+        "credit": "Stefan Kühn, CC BY-SA 3.0"
+      },
+      {
+        "name": "Tower of London",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Tower_of_London_viewed_from_the_River_Thames.jpg/500px-Tower_of_London_viewed_from_the_River_Thames.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Tower_of_London_viewed_from_the_River_Thames.jpg",
+        "credit": "Bob Collowan, CC BY-SA 3.0"
+      },
+      {
+        "name": "Blenheim Palace",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Blenheim_Palace_6-2008_4.jpg/500px-Blenheim_Palace_6-2008_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Blenheim_Palace_6-2008_4.jpg",
+        "credit": "Jvhertum, Public domain"
+      }
+    ],
+    "parks": [
+      {
+        "name": "New Forest",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/New_Forest_heath_and_horses.JPG/500px-New_Forest_heath_and_horses.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:New_Forest_heath_and_horses.JPG",
+        "credit": "Troxx, CC BY 2.5"
+      },
+      {
+        "name": "South Downs National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Devils_Dyke.jpg/500px-Devils_Dyke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Devils_Dyke.jpg",
+        "credit": "The original uploader was Escowles at English Wikipedia., CC SA 1.0"
+      },
+      {
+        "name": "New Forest National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Beaulieu_river_at_longwater_lawn.jpg/500px-Beaulieu_river_at_longwater_lawn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Beaulieu_river_at_longwater_lawn.jpg",
+        "credit": "Jim Champion, CC BY-SA 3.0"
+      }
+    ],
+    "ski": [],
+    "beaches": [
+      {
+        "name": "Camber Sands",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Camber_Sands_at_Low_Tide.jpg/500px-Camber_Sands_at_Low_Tide.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Camber_Sands_at_Low_Tide.jpg",
+        "credit": "Segaboyno2010, Public domain"
+      },
+      {
+        "name": "Calshot Beach",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Beach_Huts%2C_Calshot_-_geograph.org.uk_-_7099404.jpg/500px-Beach_Huts%2C_Calshot_-_geograph.org.uk_-_7099404.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Beach_Huts,_Calshot_-_geograph.org.uk_-_7099404.jpg",
+        "credit": "Des Blenkinsopp, CC BY-SA 2.0"
+      },
+      {
+        "name": "Cran Poulet",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Cap_Gris-Nez_-_Cran_Poulet_appel%C3%A9_aussi_cran_de_la_Rouge_Casaque_%284%29.jpg/500px-Cap_Gris-Nez_-_Cran_Poulet_appel%C3%A9_aussi_cran_de_la_Rouge_Casaque_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Cap_Gris-Nez_-_Cran_Poulet_appel%C3%A9_aussi_cran_de_la_Rouge_Casaque_(4).jpg",
+        "credit": "Pierre André Leclercq, CC BY-SA 4.0"
+      }
+    ]
+  },
+  "paris": {
+    "city": {
+      "name": "Paris",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/500px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_ao%C3%BBt_2014_(2).jpg",
+      "credit": "Yann Caradec from Paris, France, CC BY-SA 2.0"
+    },
+    "unesco": [
+      {
+        "name": "Palace of Versailles",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_083.jpg/500px-Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_083.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_083.jpg",
+        "credit": "ToucanWings, CC BY-SA 3.0"
+      },
+      {
+        "name": "Notre-Dame de Chartres",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Westfassade_Chartres.jpg/500px-Westfassade_Chartres.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Westfassade_Chartres.jpg",
+        "credit": "BT, Public domain"
+      },
+      {
+        "name": "Notre-Dame d'Amiens",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/0_Amiens_-_Cath%C3%A9drale_Notre-Dame_%281%29.JPG/500px-0_Amiens_-_Cath%C3%A9drale_Notre-Dame_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:0_Amiens_-_Cath%C3%A9drale_Notre-Dame_(1).JPG",
+        "credit": "Jean-Pol GRANDMONT, CC BY 3.0"
+      }
+    ],
+    "parks": [],
+    "ski": [],
+    "beaches": []
+  },
+  "rome": {
+    "city": {
+      "name": "Rome",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Rome_Skyline_%288012016319%29.jpg/500px-Rome_Skyline_%288012016319%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Rome_Skyline_(8012016319).jpg",
+      "credit": "Bert Kaufmann from Roermond, Netherlands, CC BY-SA 2.0"
+    },
+    "unesco": [
+      {
+        "name": "Vatican City",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/0_Basilique_Saint-Pierre_-_Rome_%281%29.JPG/500px-0_Basilique_Saint-Pierre_-_Rome_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:0_Basilique_Saint-Pierre_-_Rome_(1).JPG",
+        "credit": "Jean-Pol GRANDMONT, CC BY-SA 3.0"
+      },
+      {
+        "name": "Appian Way",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Appian_Way.jpg/500px-Appian_Way.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Appian_Way.jpg",
+        "credit": "Livioandronico2013, CC BY-SA 4.0"
+      },
+      {
+        "name": "Hadrian's Villa",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Villa_adriana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Villa_adriana.jpg",
+        "credit": "Zh0rz at Dutch Wikipedia, CC BY-SA 3.0"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Abruzzo, Lazio and Molise National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Monti_Della_Laga.jpg/500px-Monti_Della_Laga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Monti_Della_Laga.jpg",
+        "credit": "MatthewGITV, CC BY-SA 4.0"
+      },
+      {
+        "name": "Gran Sasso e Monti della Laga National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Gransasso_dal_cefalone.jpg/500px-Gransasso_dal_cefalone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Gransasso_dal_cefalone.jpg",
+        "credit": "Idéfix at Dutch Wikipedia, CC BY-SA 3.0"
+      },
+      {
+        "name": "Maiella National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Majella001.jpg/500px-Majella001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Majella001.jpg",
+        "credit": "No machine-readable author provided. Idéfix~commonswiki assumed (based on copyright claims)., CC BY-SA 3.0"
+      }
+    ],
+    "ski": [
+      {
+        "name": "Passolanciano-Maielletta",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Blockhaus_Parco_nazionale_della_Majella_2010-by-RaBoe-51.jpg/500px-Blockhaus_Parco_nazionale_della_Majella_2010-by-RaBoe-51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Blockhaus_Parco_nazionale_della_Majella_2010-by-RaBoe-51.jpg",
+        "credit": "© Ra Boe / Wikipedia Create the proper attribution for your usage by clicking on this button! This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Germany license.Attribution: Ra Boe / Wikipedia You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/3.0/de/deed.enCC BY-SA 3.0 deCreative Commons Attribution-Share Alike 3.0 detruetrue Internet: Titel Foto: Ra Boe / Wikipedia, Original; Lizenz: CC by-sa 3.0 Print: Titel Foto: Ra Boe / Wikipedia, Lizenz: CC by-sa 3.0 I have published this image as author Ra Boe under the \"CC-BY-SA-3.0\" in Wikipedia. This means that free, commercial usage outside of Wikipedia is permitted under the following licence terms: Online media: The author \" RaBoe/Wikipedia \" is named A weblink to the original image is provided: //commons.wikimedia.org/wiki/File:Blockhaus_Parco_nazionale_della_Majella_2010-by-RaBoe-51.jpg A copy of, or the Uniform Resource Identifier (https://creativecommons.org/licenses/by-sa/3.0/de/legalcode) for, this License with every copy Print media: The author \" RaBoe/Wikipedia\" is named A copy of, or the Uniform Resource Identifier (https://creativecommons.org/licenses/by-sa/3.0/de/legalcode) for, this License with every copy Please send me a specimen copy or the URL of the website where the image is used. Please write an email to raboe001-at-web.de, if you need the image in a higher resolution need my postal address for sending a specimen copy have further questions about the terms of the licence PS: In case of refusal of the above terms the author reserves the right to take legal action. This license and the rights granted hereunder will terminate automatically upon any breach by you of the terms of this license. In this case the author reserves to demand declaration to cease and desist, and compensation (according to the MFM fee references currently in force). Any of the above conditions can be waived if you get permission from the copyright holder. Foto selbst aufgenommen mit Nikon-D50: Objektiv Tamron 18 - 250 mmvon Wikipedia-User: Ra Boe This photo was taken with an Nikon-D50:, Objective Tamron 18 - 250 mm by Wikipedia user: Ra Boe, CC BY-SA 3.0 de"
+      },
+      {
+        "name": "Tre Nevi",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Velino_piani_di_pezza.JPG/500px-Velino_piani_di_pezza.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Velino_piani_di_pezza.JPG",
+        "credit": "Unknown author, Public domain"
+      },
+      {
+        "name": "Monte Magnola",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ovindoli_monte_Magnola.jpg/500px-Ovindoli_monte_Magnola.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Ovindoli_monte_Magnola.jpg",
+        "credit": "Marica Massaro, CC BY-SA 4.0"
+      }
+    ],
+    "beaches": [
+      {
+        "name": "Capocotta",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Spiaggia_di_Capocotta_-_panoramio.jpg/500px-Spiaggia_di_Capocotta_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Spiaggia_di_Capocotta_-_panoramio.jpg",
+        "credit": "Angela Stefanoni, CC BY 3.0"
+      },
+      {
+        "name": "Spiaggia di Ostia",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Lido_di_ostia_beach_lungomare_toscanelli.jpg/500px-Lido_di_ostia_beach_lungomare_toscanelli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Lido_di_ostia_beach_lungomare_toscanelli.jpg",
+        "credit": "Panek, CC BY-SA 4.0"
+      },
+      {
+        "name": "Vindicio",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Vindicio_-_panoramio.jpg/500px-Vindicio_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Vindicio_-_panoramio.jpg",
+        "credit": "brunobarbato, CC BY 3.0"
+      }
+    ]
+  },
+  "barcelona": {
+    "city": {
+      "name": "Barcelona",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Aerial_view_of_La_Sagrada_Familia%2C_Barcelona%2C_Spain_%2851227006134%29.jpg/500px-Aerial_view_of_La_Sagrada_Familia%2C_Barcelona%2C_Spain_%2851227006134%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_La_Sagrada_Familia,_Barcelona,_Spain_(51227006134).jpg",
+      "credit": "dronepicr, CC BY 2.0"
+    },
+    "unesco": [
+      {
+        "name": "Basilica and Expiatory Church of the Holy Family",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/SF_maig_2026.jpg/500px-SF_maig_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:SF_maig_2026.jpg",
+        "credit": "Canaan, CC BY-SA 4.0"
+      },
+      {
+        "name": "Poblet Monastery",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Monestir_de_Poblet.JPG/500px-Monestir_de_Poblet.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Monestir_de_Poblet.JPG",
+        "credit": "Sergi Esteve (sel_commons), CC BY-SA 3.0"
+      },
+      {
+        "name": "Madriu-Perafita-Claror Valley",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Perafita.jpg/500px-Perafita.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Perafita.jpg",
+        "credit": "Joan Simon, CC BY-SA 3.0"
+      }
+    ],
+    "parks": [],
+    "ski": [
+      {
+        "name": "La Molina",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Molina_La2.JPG/500px-Molina_La2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Molina_La2.JPG",
+        "credit": "Antonio De Lorenzo, CC BY 2.5"
+      },
+      {
+        "name": "Ax 3 Domaines",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Bonascre_Saquet_East.JPG/500px-Bonascre_Saquet_East.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Bonascre_Saquet_East.JPG",
+        "credit": "Sébastien D'ARCO, CC BY-SA 2.5"
+      },
+      {
+        "name": "Masella",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Coma_Oriola.JPG/500px-Coma_Oriola.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Coma_Oriola.JPG",
+        "credit": "No machine-readable author provided. Ensopegador~commonswiki assumed (based on copyright claims)., CC BY-SA 3.0"
+      }
+    ],
+    "beaches": [
+      {
+        "name": "Platja de la Mar Bella",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Platja_de_la_Mar_Bella_%28Barcelona%29_01.JPG/500px-Platja_de_la_Mar_Bella_%28Barcelona%29_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Platja_de_la_Mar_Bella_(Barcelona)_01.JPG",
+        "credit": "Jordiferrer, CC BY-SA 3.0"
+      },
+      {
+        "name": "Playa de Bogatell",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Barcelona%27s_lifeguard.jpg/500px-Barcelona%27s_lifeguard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Barcelona%27s_lifeguard.jpg",
+        "credit": "Maria Moreno from Figueres, Girona, CC BY 2.0"
+      },
+      {
+        "name": "Platja de la Nova Icària",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Platja_de_la_Nova_Ic%C3%A0ria_01.JPG/500px-Platja_de_la_Nova_Ic%C3%A0ria_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Platja_de_la_Nova_Ic%C3%A0ria_01.JPG",
+        "credit": "Jordiferrer, CC BY-SA 3.0"
+      }
+    ]
+  },
+  "interlaken": {
+    "city": {
+      "name": "Interlaken",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Unterseen_from_above_140622.jpg/500px-Unterseen_from_above_140622.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Unterseen_from_above_140622.jpg",
+      "credit": "Bob Tan, CC BY-SA 4.0"
+    },
+    "unesco": [
+      {
+        "name": "prehistoric pile dwellings around the Alps",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Pfahlbauten_Unteruhldingen_2005_05.jpg/500px-Pfahlbauten_Unteruhldingen_2005_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Pfahlbauten_Unteruhldingen_2005_05.jpg",
+        "credit": "Gerhard Schauber, Public domain"
+      },
+      {
+        "name": "Reichenau Island",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/InselReichenau_20090709_MartinSteiger_CCBYSA_001.jpg/500px-InselReichenau_20090709_MartinSteiger_CCBYSA_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:InselReichenau_20090709_MartinSteiger_CCBYSA_001.jpg",
+        "credit": "Martin Steiger, CC BY-SA 4.0"
+      },
+      {
+        "name": "Monte San Giorgio",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lake_Lugano.jpg/500px-Lake_Lugano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Lake_Lugano.jpg",
+        "credit": "Roland Zumbühl, CC BY-SA 3.0"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Gran Paradiso National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Nivoletto.jpg/500px-Nivoletto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Nivoletto.jpg",
+        "credit": "Barbaresco, CC BY-SA 2.5"
+      },
+      {
+        "name": "Val Grande National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Laurasca.jpg/500px-Laurasca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Laurasca.jpg",
+        "credit": "Mara Piraglia, CC BY-SA 4.0"
+      }
+    ],
+    "ski": [
+      {
+        "name": "La Thuile",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/View_of_La_Thuile_%286%29.jpg/500px-View_of_La_Thuile_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:View_of_La_Thuile_(6).jpg",
+        "credit": "Krzysztof Golik, CC BY-SA 4.0"
+      },
+      {
+        "name": "Megève",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Vue_de_Meg%C3%A8ve_depuis_Rochebrune.jpg/500px-Vue_de_Meg%C3%A8ve_depuis_Rochebrune.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Vue_de_Meg%C3%A8ve_depuis_Rochebrune.jpg",
+        "credit": "Tabl-trai, CC BY-SA 3.0"
+      },
+      {
+        "name": "La Clusaz",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/La_Clusaz_%28ao%C3%BBt_2026%29.JPG/500px-La_Clusaz_%28ao%C3%BBt_2026%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:La_Clusaz_(ao%C3%BBt_2026).JPG",
+        "credit": "Florian Pépellin, CC BY-SA 4.0"
+      }
+    ],
+    "beaches": [
+      {
+        "name": "Genève-Plage",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Gen%C3%A8ve-Plage%2C_Spectacle_au_plongeoir%2C_juin_1934.jpg/500px-Gen%C3%A8ve-Plage%2C_Spectacle_au_plongeoir%2C_juin_1934.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Gen%C3%A8ve-Plage,_Spectacle_au_plongeoir,_juin_1934.jpg",
+        "credit": "Frank-Henri Jullien, Public domain"
+      },
+      {
+        "name": "beach of Abbadia Lariana",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Abbadia_Lariana%2C_Lake_Como%2C_Lombardy%2C_Italy_-_panoramio_%281%29.jpg/500px-Abbadia_Lariana%2C_Lake_Como%2C_Lombardy%2C_Italy_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Abbadia_Lariana,_Lake_Como,_Lombardy,_Italy_-_panoramio_(1).jpg",
+        "credit": "Николай Максимович, CC BY 3.0"
+      }
+    ]
+  },
+  "istanbul": {
+    "city": {
+      "name": "Istanbul",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Istanbul_Montage_2016.png/500px-Istanbul_Montage_2016.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Istanbul_Montage_2016.png",
+      "credit": "AlexTref871, Piotr Matyja, Alexxx1979, Moyan Brenn, Far-gh, İhsan Deniz Kılıçoğlu, Carlos Delgado, CC BY-SA 4.0"
+    },
+    "unesco": [
+      {
+        "name": "Historic Areas of Istanbul",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Istanbul2010.jpg/500px-Istanbul2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Istanbul2010.jpg",
+        "credit": "please put the following link as a backlink in your article: Istanbul Tipps - Picture by Selda Yildiz and Erol Gülsen ., CC BY-SA 3.0 de"
+      },
+      {
+        "name": "Bursa and Cumalıkızık: the Birth of the Ottoman Empire",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Bursa_Orhan_Gazi_Mosque.jpg/500px-Bursa_Orhan_Gazi_Mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Bursa_Orhan_Gazi_Mosque.jpg",
+        "credit": "Adbar, CC BY-SA 3.0"
+      }
+    ],
+    "parks": [
+      {
+        "name": "İğneada Swamp National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/%C4%B0%C4%9FneadaFloodplainForestsNP_%2815%29.JPG/500px-%C4%B0%C4%9FneadaFloodplainForestsNP_%2815%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:%C4%B0%C4%9FneadaFloodplainForestsNP_(15).JPG",
+        "credit": "CeeGee, CC BY-SA 4.0"
+      },
+      {
+        "name": "Bird Paradise National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Manyas4.JPG/500px-Manyas4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Manyas4.JPG",
+        "credit": "Unknown author, Public domain"
+      },
+      {
+        "name": "Uludağ National Park",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Above_the_forest.jpg/500px-Above_the_forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Above_the_forest.jpg",
+        "credit": "Perseusfs, CC BY-SA 4.0"
+      }
+    ],
+    "ski": [
+      {
+        "name": "Kartepe Ski Center",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Kartepe_kayak_Merkezi_%281%29_02.jpg/500px-Kartepe_kayak_Merkezi_%281%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Kartepe_kayak_Merkezi_(1)_02.jpg",
+        "credit": "Kocaeligönüllüsü, CC BY-SA 4.0"
+      }
+    ],
+    "beaches": []
+  }
+}
