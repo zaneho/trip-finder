@@ -1,0 +1,207 @@
+{
+  "country_code": "MY",
+  "country_name": "Malaysia",
+  "region": "Asia-Pacific",
+  "total_holidays": 27,
+  "filter": {
+    "year": "2027",
+    "month": null,
+    "type": "all"
+  },
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "New Year's Day",
+      "day_of_week": "Friday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-01-05",
+      "name": "Israk and Mikraj (KDH, NSN, PLS, TRG)",
+      "day_of_week": "Tuesday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-01-22",
+      "name": "Thaipusam",
+      "day_of_week": "Friday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-02-01",
+      "name": "Federal Territory Day (KUL, LBN, PJY)",
+      "day_of_week": "Monday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-02-06",
+      "name": "Chinese New Year (Day 1)",
+      "day_of_week": "Saturday",
+      "is_weekend": true,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-02-07",
+      "name": "Chinese New Year (Day 2)",
+      "day_of_week": "Sunday",
+      "is_weekend": true,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-02-08",
+      "name": "Chinese New Year (Replacement Holiday)",
+      "day_of_week": "Monday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-02-24",
+      "name": "Nuzul Al-Quran",
+      "day_of_week": "Wednesday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-03-10",
+      "name": "Hari Raya Aidilfitri Day 1 (Tentative)",
+      "day_of_week": "Wednesday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-03-11",
+      "name": "Hari Raya Aidilfitri Day 2 (Tentative)",
+      "day_of_week": "Thursday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Good Friday (Sabah & Sarawak)",
+      "day_of_week": "Friday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Labour Day",
+      "day_of_week": "Saturday",
+      "is_weekend": true,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Hari Raya Haji (Tentative)",
+      "day_of_week": "Monday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-05-18",
+      "name": "Hari Raya Haji Day 2 (KDH, KTN, PLS, TRG)",
+      "day_of_week": "Tuesday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-05-20",
+      "name": "Wesak Day",
+      "day_of_week": "Thursday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-05-30",
+      "name": "Pesta Kaamatan / Harvest Festival (Sabah & Labuan)",
+      "day_of_week": "Sunday",
+      "is_weekend": true,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-05-31",
+      "name": "Pesta Kaamatan Day 2 (Sabah & Labuan)",
+      "day_of_week": "Monday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-06-01",
+      "name": "Hari Gawai (Sarawak)",
+      "day_of_week": "Tuesday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-06-02",
+      "name": "Hari Gawai Day 2 (Sarawak)",
+      "day_of_week": "Wednesday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-06-06",
+      "name": "Awal Muharram (Maal Hijrah)",
+      "day_of_week": "Sunday",
+      "is_weekend": true,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-06-07",
+      "name": "Agong's Birthday / Awal Muharram Replacement",
+      "day_of_week": "Monday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Maulidur Rasul (Prophet's Birthday)",
+      "day_of_week": "Sunday",
+      "is_weekend": true,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-08-16",
+      "name": "Maulidur Rasul (Replacement Holiday)",
+      "day_of_week": "Monday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-08-31",
+      "name": "Merdeka Day (National Day)",
+      "day_of_week": "Tuesday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-09-16",
+      "name": "Malaysia Day",
+      "day_of_week": "Thursday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-10-28",
+      "name": "Deepavali",
+      "day_of_week": "Thursday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Christmas Day",
+      "day_of_week": "Saturday",
+      "is_weekend": true,
+      "type": "Public / Statutory Holiday"
+    }
+  ],
+  "attribution": {
+    "source": "HolidayExplore Workplace Chronometry API",
+    "url": "https://holidayexplore.com/my/",
+    "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  }
+}

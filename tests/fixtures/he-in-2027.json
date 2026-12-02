@@ -1,0 +1,165 @@
+{
+  "country_code": "IN",
+  "country_name": "India",
+  "region": "Asia-Pacific",
+  "total_holidays": 21,
+  "filter": {
+    "year": "2027",
+    "month": null,
+    "type": "all"
+  },
+  "holidays": [
+    {
+      "date": "2027-01-26",
+      "name": "Republic Day",
+      "day_of_week": "Tuesday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-03-06",
+      "name": "Maha Shivratri",
+      "day_of_week": "Saturday",
+      "is_weekend": true,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-03-10",
+      "name": "Id-ul-Fitr (Ramzan Id - Tentative)",
+      "day_of_week": "Wednesday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-03-22",
+      "name": "Holi (Dhuleti)",
+      "day_of_week": "Monday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-03-26",
+      "name": "Good Friday",
+      "day_of_week": "Friday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-04-01",
+      "name": "Banks' Annual Closing of Accounts",
+      "day_of_week": "Thursday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-04-14",
+      "name": "Dr. B.R. Ambedkar Jayanti",
+      "day_of_week": "Wednesday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-04-15",
+      "name": "Rama Navami",
+      "day_of_week": "Thursday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-04-19",
+      "name": "Mahavir Jayanti",
+      "day_of_week": "Monday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "Maharashtra Day / May Day",
+      "day_of_week": "Saturday",
+      "is_weekend": true,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-05-17",
+      "name": "Bakrid / Eid al-Adha (Tentative)",
+      "day_of_week": "Monday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-05-20",
+      "name": "Buddha Purnima",
+      "day_of_week": "Thursday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-06-16",
+      "name": "Muharram / Ashura (Tentative)",
+      "day_of_week": "Wednesday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-08-15",
+      "name": "Independence Day",
+      "day_of_week": "Sunday",
+      "is_weekend": true,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-08-16",
+      "name": "Milad-un-Nabi / Id-e-Milad (Tentative)",
+      "day_of_week": "Monday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-08-25",
+      "name": "Janmashtami",
+      "day_of_week": "Wednesday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-10-02",
+      "name": "Mahatma Gandhi Jayanti",
+      "day_of_week": "Saturday",
+      "is_weekend": true,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-10-10",
+      "name": "Dussehra (Vijaya Dashami)",
+      "day_of_week": "Sunday",
+      "is_weekend": true,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-10-29",
+      "name": "Diwali (Deepavali / Lakshmi Puja)",
+      "day_of_week": "Friday",
+      "is_weekend": false,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-11-14",
+      "name": "Guru Nanak Jayanti",
+      "day_of_week": "Sunday",
+      "is_weekend": true,
+      "type": "Public / Statutory Holiday"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Christmas Day",
+      "day_of_week": "Saturday",
+      "is_weekend": true,
+      "type": "Public / Statutory Holiday"
+    }
+  ],
+  "attribution": {
+    "source": "HolidayExplore Workplace Chronometry API",
+    "url": "https://holidayexplore.com/in/",
+    "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  }
+}

@@ -1,0 +1,125 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import {
+  holidaySource, relabelSingapore, filterNager, filterHolidayExplore, fetchHolidays,
+} from '../src/holidays.js';
+
+const load = (f) => JSON.parse(readFileSync(new URL(`./fixtures/${f}`, import.meta.url), 'utf8'));
+const nagerES = load('nager-es-2027.json');
+const heMY = load('he-my-2027.json');
+
+const memoryStorage = () => {
+  const m = new Map();
+  return { getItem: (k) => (m.has(k) ? m.get(k) : null), setItem: (k, v) => m.set(k, String(v)) };
+};
+const okResponse = (body) => ({ ok: true, status: 200, json: async () => body });
+
+test('Nager: Barcelona keeps national and Catalan public holidays only', () => {
+  const out = filterNager(nagerES, { id: 'barcelona', region: 'ES-CT' });
+  assert.ok(out.some((h) => h.date === '2027-09-11'), 'Diada is kept');
+  assert.ok(!out.some((h) => h.name === 'Day of Aragón'), 'Aragon holiday dropped');
+  const allowed = new Set(nagerES.filter((h) => h.types.includes('Public') && (h.global || h.counties?.includes('ES-CT'))).map((h) => h.date + h.name));
+  assert.ok(out.every((h) => allowed.has(h.date + h.name)));
+});
+
+test('Nager: Madrid region does not get Catalan holidays', () => {
+  const out = filterNager(nagerES, { id: 'madrid', region: 'ES-MD' });
+  assert.ok(!out.some((h) => h.date === '2027-09-11'));
+  assert.ok(out.some((h) => h.date === '2027-01-01'));
+});
+
+test('Nager: non-Public types are dropped', () => {
+  const raw = [
+    { date: '2027-01-01', name: 'A', global: true, counties: null, types: ['Public'] },
+    { date: '2027-01-02', name: 'B', global: true, counties: null, types: ['Bank'] },
+    { date: '2027-01-03', name: 'C', global: true, counties: null, types: ['Observance'] },
+  ];
+  assert.deepEqual(filterNager(raw, { id: 'x' }), [{ date: '2027-01-01', name: 'A' }]);
+});
+
+test('HolidayExplore: Malaysia filtered to allow-list', () => {
+  const out = filterHolidayExplore(heMY, { id: 'kl', country: 'MY', holidayAllow: ["New Year's Day"] });
+  assert.deepEqual(out, [{ date: '2027-01-01', name: "New Year's Day" }]);
+});
+
+test('HolidayExplore: allow-list ignores "Tentative" markers', () => {
+  const out = filterHolidayExplore(heMY, { id: 'kl', country: 'MY', holidayAllow: ['Hari Raya Haji'] });
+  assert.deepEqual(out, [{ date: '2027-05-17', name: 'Hari Raya Haji (Tentative)' }]);
+});
+
+test('HolidayExplore: Thailand keeps every holiday', () => {
+  const raw = { holidays: [{ date: '2027-04-13', name: 'Songkran Festival (Day 1)' }, { date: '2027-01-01', name: "New Year's Day" }] };
+  assert.equal(filterHolidayExplore(raw, { id: 'bangkok', country: 'TH' }).length, 2);
+});
+
+test('Singapore relabel', () => {
+  const out = relabelSingapore([{ date: '2027-02-08', name: 'Chinese New Year' }, { date: '2027-01-01', name: "New Year's Day" }]);
+  assert.equal(out[0].name, 'Chinese New Year (in lieu)');
+  assert.equal(out[1].name, "New Year's Day");
+});
+
+test('source routing', () => {
+  assert.equal(holidaySource('TH'), 'holidayexplore');
+  assert.equal(holidaySource('MY'), 'holidayexplore');
+  assert.equal(holidaySource('IN'), 'local');
+  assert.equal(holidaySource('TW'), 'local');
+  assert.equal(holidaySource('JP'), 'nager');
+});
+
+test('fetchHolidays calls the right URL and filters', async () => {
+  let url;
+  const fetchFn = async (u) => { url = u; return okResponse(nagerES); };
+  const out = await fetchHolidays('ES', { id: 'barcelona', country: 'ES', region: 'ES-CT' }, { fetchFn, storage: memoryStorage() });
+  assert.equal(url, 'https://date.nager.at/api/v3/PublicHolidays/2027/ES');
+  assert.ok(out.some((h) => h.date === '2027-09-11'));
+});
+
+test('fetchHolidays with no place returns the unfiltered Nager list', async () => {
+  const raw = [{ date: '2027-01-01', name: 'A', global: true, counties: null, types: ['Public'] }];
+  const out = await fetchHolidays('SG', null, { fetchFn: async () => okResponse(raw), storage: memoryStorage() });
+  assert.deepEqual(out, [{ date: '2027-01-01', name: 'A' }]);
+});
+
+test('fetchHolidays loads Taiwan from the local file', async () => {
+  let url;
+  const fetchFn = async (u) => { url = u; return okResponse([{ date: '2027-01-01', name: 'Founding Day' }]); };
+  const out = await fetchHolidays('TW', { id: 'taipei', country: 'TW' }, { fetchFn, storage: memoryStorage() });
+  assert.equal(url, './data/holidays-tw-2027.json');
+  assert.equal(out.length, 1);
+});
+
+test('fetchHolidays rejects on timeout', async () => {
+  const fetchFn = (u, { signal }) => new Promise((_, reject) => signal.addEventListener('abort', () => reject(new Error('aborted'))));
+  await assert.rejects(fetchHolidays('JP', { id: 'tokyo', country: 'JP' }, { fetchFn, storage: memoryStorage(), timeoutMs: 50 }));
+});
+
+test('fetchHolidays rejects on HTTP 500', async () => {
+  const fetchFn = async () => ({ ok: false, status: 500, json: async () => ({}) });
+  await assert.rejects(fetchHolidays('JP', { id: 'tokyo', country: 'JP' }, { fetchFn, storage: memoryStorage() }));
+});
+
+test('fetchHolidays works when storage throws', async () => {
+  const storage = { getItem: () => { throw new Error('denied'); }, setItem: () => { throw new Error('denied'); } };
+  const raw = [{ date: '2027-01-01', name: 'A', global: true, counties: null, types: ['Public'] }];
+  const out = await fetchHolidays('JP', { id: 'tokyo', country: 'JP' }, { fetchFn: async () => okResponse(raw), storage });
+  assert.equal(out.length, 1);
+});
+
+test('fetchHolidays uses the cache on the second call', async () => {
+  let calls = 0;
+  const raw = [{ date: '2027-01-01', name: 'A', global: true, counties: null, types: ['Public'] }];
+  const fetchFn = async () => { calls++; return okResponse(raw); };
+  const storage = memoryStorage();
+  await fetchHolidays('JP', { id: 'tokyo', country: 'JP' }, { fetchFn, storage });
+  const again = await fetchHolidays('JP', { id: 'tokyo', country: 'JP' }, { fetchFn, storage });
+  assert.equal(calls, 1);
+  assert.equal(again.length, 1);
+});
+
+test('fetchHolidays loads India from the local file', async () => {
+  let url;
+  const fetchFn = async (u) => { url = u; return okResponse([{ date: '2027-03-23', name: 'Holi' }]); };
+  await fetchHolidays('IN', { id: 'delhi', country: 'IN' }, { fetchFn, storage: memoryStorage() });
+  assert.equal(url, './data/holidays-in-2027.json');
+});
