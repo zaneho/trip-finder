@@ -113,7 +113,14 @@ export async function fetchHolidays(country, place, { year = thisYear(), fetchFn
     const raw = await getJson(sourceUrl(country, year), fetchFn, timeoutMs);
     checkShape(country, raw);
     list = applyFilter(country, raw, place);
-    if (list.length < minCount) throw new Error(`Only ${list.length} holidays for ${country}, expected at least ${minCount}`);
+    // A filter (e.g. a Malaysia allow-list) that removes everything means its names no
+    // longer match the source, which is "no data", not "no holidays".
+    if (list.length === 0) throw noData(`Holiday filter for ${place?.id ?? country} matched nothing`);
+    if (list.length < minCount) {
+      const err = new Error(`Only ${list.length} holidays for ${country}, expected at least ${minCount}`);
+      err.code = 'INCOMPLETE';
+      throw err;
+    }
   } catch (err) {
     if (!fallback || !err.noData) throw err;
     // Estimates are not cached, so the next search asks the real source again.

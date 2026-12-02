@@ -246,3 +246,19 @@ test('estimated (fallback) holidays are not cached; the next call tries the real
   const second = await fetchHolidays('LK', { id: 'kandy', country: 'LK' }, { year: 2027, fetchFn, storage });
   assert.deepEqual(second, [{ date: '2027-02-04', name: 'Independence Day' }]);
 });
+
+test('an allow-list that removes every holiday counts as no data and falls back', async () => {
+  const urls = [];
+  const fetchFn = async (u) => { urls.push(u); return u.includes('caldays') ? okResponse(caldaysLK) : okResponse(heMY); };
+  const out = await fetchHolidays('MY', { id: 'kuala-lumpur', country: 'MY', holidayAllow: ['A name HolidayExplore no longer uses'] }, { year: 2027, fetchFn, storage: memoryStorage() });
+  assert.ok(urls.some((u) => u.includes('caldays')));
+  assert.ok(out.length > 0 && out.every((h) => h.estimatedFrom));
+});
+
+test('an incomplete list is reported with code INCOMPLETE', async () => {
+  const raw = [{ date: '2028-01-01', name: 'A', global: true, counties: null, types: ['Public'] }];
+  await assert.rejects(
+    fetchHolidays('SG', null, { year: 2028, fetchFn: async () => okResponse(raw), storage: memoryStorage(), minCount: 10, fallback: false }),
+    (err) => err.code === 'INCOMPLETE',
+  );
+});

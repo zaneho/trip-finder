@@ -12,6 +12,11 @@ function parseISO(iso) {
   return new Date(Date.UTC(y, m - 1, d));
 }
 
+function isWeekend(iso) {
+  const dow = parseISO(iso).getUTCDay();
+  return dow === 0 || dow === 6;
+}
+
 export function addDays(iso, n) {
   return toISO(new Date(parseISO(iso).getTime() + n * DAY_MS));
 }
@@ -49,7 +54,8 @@ export function listDateRanges({ year, month, tripDays, maxLeave, daysOff, today
       const d = addDays(start, i);
       const off = daysOff.get(d);
       if (off === undefined) leaveDays++;
-      else if (off !== 'Weekend' && !holidaysUsed.includes(off)) holidaysUsed.push(off);
+      // A holiday only "saves" leave when it falls on a weekday.
+      else if (off !== 'Weekend' && !isWeekend(d) && !holidaysUsed.includes(off)) holidaysUsed.push(off);
     }
     if (leaveDays <= maxLeave) out.push({ start, end, leaveDays, holidaysUsed });
   }

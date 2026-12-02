@@ -3,6 +3,7 @@ import { SINGAPORE, distanceKm, minTripDays } from './src/geo.js';
 import { fetchHolidays, relabelSingapore } from './src/holidays.js';
 import { rankTrips, describeTrip, noResultsMessage, noMatchMessage } from './src/score.js';
 import { pickHighlights } from './src/highlights.js';
+import { parseSearch } from './src/input.js';
 
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const form = document.getElementById('search');
@@ -14,20 +15,39 @@ const loadJson = (path) => fetch(path).then((r) => {
   if (!r.ok) throw new Error(`Couldn't load ${path}`);
   return r.json();
 });
-const dataReady = Promise.all(['data/places.json', 'data/climate.json', 'data/interests.json', 'data/highlights.json'].map(loadJson));
+// Bundled data, loaded once. If a load fails, the next search (or Retry) tries again.
+let dataPromise = null;
+function loadData() {
+  dataPromise ??= Promise.all(['data/places.json', 'data/climate.json', 'data/interests.json', 'data/highlights.json'].map(loadJson))
+    .catch((err) => { dataPromise = null; throw err; });
+  return dataPromise;
+}
+loadData().catch(() => {}); // start early; errors surface on search
+
+const localToday = () => {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+};
 
 // Year choices roll forward with the calendar: this year and next. In December the
-// default is next year, since most of this year has gone.
-const now = new Date();
-const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
-const thisYear = now.getFullYear();
+// default is next year, since most of this year has gone. Refreshed on each search,
+// so a tab left open over New Year moves on too.
 const yearSelect = document.getElementById('year');
-for (const y of [thisYear, thisYear + 1]) yearSelect.append(new Option(String(y), String(y)));
-yearSelect.value = String(now.getMonth() === 11 ? thisYear + 1 : thisYear);
 const badge = document.getElementById('year-badge');
 const showYear = () => { badge.textContent = yearSelect.value; };
+let optionsFor = null;
+function refreshYears() {
+  const now = new Date();
+  const thisYear = now.getFullYear();
+  if (optionsFor === thisYear) return;
+  const previous = Number(yearSelect.value);
+  yearSelect.replaceChildren(...[thisYear, thisYear + 1].map((y) => new Option(String(y), String(y))));
+  yearSelect.value = String(previous >= thisYear && previous <= thisYear + 1 ? previous : now.getMonth() === 11 ? thisYear + 1 : thisYear);
+  optionsFor = thisYear;
+  showYear();
+}
 yearSelect.addEventListener('change', showYear);
-showYear();
+refreshYears();
 fetch('data/meta.json').then((r) => (r.ok ? r.json() : null)).then((m) => {
   if (m?.climateYears) document.getElementById('climate-years').textContent = m.climateYears;
 }).catch(() => {});
@@ -47,15 +67,7 @@ function formatRange(start, end) {
 
 function readForm() {
   const f = new FormData(form);
-  const interests = f.getAll('interest');
-  const year = Number(f.get('year'));
-  const month = f.get('month') ? Number(f.get('month')) : null;
-  const tripDays = Number(f.get('tripDays'));
-  const maxLeave = Number(f.get('maxLeave'));
-  if (interests.length === 0) return { error: 'Pick at least one interest.' };
-  if (!Number.isInteger(tripDays) || tripDays < 2 || tripDays > 21) return { error: 'Trip length must be 2 to 21 days.' };
-  if (!Number.isInteger(maxLeave) || maxLeave < 0 || maxLeave > 15) return { error: 'Max leave must be 0 to 15 days.' };
-  return { year, interests, month, tripDays, maxLeave };
+  return parseSearch({ interests: f.getAll('interest'), year: f.get('year'), month: f.get('month'), tripDays: f.get('tripDays'), maxLeave: f.get('maxLeave') });
 }
 
 function showMessage(text, retry) {
@@ -105,6 +117,8 @@ function renderTrips(trips, interests, highlightsById) {
 }
 
 async function search() {
+  refreshYears();
+  const today = localToday();
   const input = readForm();
   formError.hidden = !input.error;
   if (input.error) { formError.textContent = input.error; return; }
@@ -113,7 +127,7 @@ async function search() {
   button.textContent = 'Finding trips…';
   showMessage('Checking public holidays and weather…');
   try {
-    const [places, climateById, countsById, highlightsById] = await dataReady;
+    const [places, climateById, countsById, highlightsById] = await loadData();
 
     const { year } = input;
     const sgOptions = { year, minCount: 10, fallback: false };
@@ -126,7 +140,7 @@ async function search() {
     if (sgThis.status === 'rejected') {
       // "Only N holidays" means the year exists but isn't fully announced (moving
       // holidays like Hari Raya and Deepavali are missing), which retrying won't fix.
-      const notAnnounced = /^Only \d+ holidays/.test(sgThis.reason?.message ?? '');
+      const notAnnounced = sgThis.reason?.code === 'INCOMPLETE';
       if (notAnnounced) {
         showMessage(`Singapore's ${year} public holidays haven't all been announced yet, so leave days can't be counted. They're usually published in the middle of ${year - 1}.`);
       } else {

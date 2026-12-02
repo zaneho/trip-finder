@@ -64,8 +64,12 @@ export function rankTrips({ places, ranges, interests, tripDays, climateById, co
     if (minTripDays(distanceKm(SINGAPORE, place)) > tripDays) continue;
     const holidays = holidaysByPlace[place.id];
     const holidaysUnknown = holidays == null;
-    const holidaysEstimatedFrom = holidaysUnknown ? null : holidays.find((h) => h.estimatedFrom)?.estimatedFrom ?? null;
+    // Which calendar years of this place's holidays are estimates, and from which year.
+    const estimatedYears = new Map();
+    for (const h of holidaysUnknown ? [] : holidays) if (h.estimatedFrom) estimatedYears.set(h.date.slice(0, 4), h.estimatedFrom);
     for (const r of ranges) {
+      // Only note an estimate when the trip falls in (or runs into) an estimated year.
+      const holidaysEstimatedFrom = estimatedYears.get(r.start.slice(0, 4)) ?? estimatedYears.get(r.end.slice(0, 4)) ?? null;
       const m = tripMonth(r.start, tripDays) - 1;
       const climate = climateById[place.id][m];
       const snowClimate = climateById[`${place.id}@ski`]?.[m] ?? climate;
@@ -134,7 +138,10 @@ export function noResultsMessage({ year, month, tripDays, maxLeave, today = null
   if (tripDays < 3) return 'Every place on the list needs a trip of at least 3 days. Try 3 days.';
   const when = month == null ? String(year) : MONTHS[month - 1];
   const need = maxLeave === 0 ? '0 leave days' : `${plural(maxLeave, 'leave day')} or fewer`;
-  const tryMore = plural(maxLeave + 1, 'leave day');
-  const tryShorter = tripDays > 2 ? ` or ${tripDays - 1} days` : '';
-  return `No ${tripDays}-day trips in ${when} need ${need}. Try ${tryMore}${tryShorter}.`;
+  // Only suggest changes the form allows and that can help (max 15 leave days; trips of 3+ days).
+  const tries = [];
+  if (maxLeave < 15) tries.push(plural(maxLeave + 1, 'leave day'));
+  if (tripDays - 1 >= 3) tries.push(`${tripDays - 1} days`);
+  const suggestion = tries.length ? tries.join(' or ') : 'another month';
+  return `No ${tripDays}-day trips in ${when} need ${need}. Try ${suggestion}.`;
 }

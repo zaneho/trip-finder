@@ -34,7 +34,7 @@ test('5 days from Good Friday needs 2 leave days', () => {
 test('Chinese New Year 6–8 Feb needs 0 leave days', () => {
   const r = find(ranges({ month: 2, tripDays: 3 }), '2027-02-06');
   assert.equal(r.leaveDays, 0);
-  assert.deepEqual(r.holidaysUsed, ['Chinese New Year', 'Chinese New Year (in lieu)']);
+  assert.deepEqual(r.holidaysUsed, ['Chinese New Year (in lieu)']); // 6–7 Feb fall on the weekend and save no leave
 });
 
 test('Hari Raya Haji weekend 15–17 May needs 0 leave days', () => {
@@ -79,15 +79,23 @@ test('no trip starts before today', () => {
 });
 
 test('trips may run into next year when next year is allowed', () => {
-  const both = buildDaysOff([...sg, { date: '2028-01-01', name: "New Year's Day" }], [2027, 2028]);
+  // 1 Jan 2028 is a Saturday; 4 Jan 2028 (Tuesday) is a made-up weekday holiday.
+  const both = buildDaysOff([...sg, { date: '2028-01-01', name: "New Year's Day" }, { date: '2028-01-04', name: 'Test Holiday' }], [2027, 2028]);
   const rs = listDateRanges({ year: 2027, month: 12, tripDays: 10, maxLeave: 15, daysOff: both, lastEnd: '2028-12-31' });
   const r = rs.find((x) => x.start === '2027-12-31');
   assert.equal(r.end, '2028-01-09');
-  assert.ok(r.holidaysUsed.includes("New Year's Day"));
+  assert.equal(r.leaveDays, 5); // Fri 31 Dec, Mon 3, Wed 5, Thu 6, Fri 7 Jan
+  assert.deepEqual(r.holidaysUsed, ['Test Holiday']);
 });
 
 test('buildDaysOff covers weekends of every year given', () => {
   const both = buildDaysOff([], [2027, 2028]);
   assert.equal(both.get('2028-01-01'), 'Weekend'); // Saturday
   assert.equal(both.get('2027-01-02'), 'Weekend');
+});
+
+test('a holiday on a weekend is not listed as used', () => {
+  // Christmas 2027 is a Saturday with no day off in lieu.
+  const r = find(ranges({ month: 12, tripDays: 3 }), '2027-12-24');
+  assert.deepEqual(r.holidaysUsed, []);
 });

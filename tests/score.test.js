@@ -208,3 +208,27 @@ test('noResultsMessage says when the chosen month or year has already passed', (
   assert.equal(noResultsMessage({ year: 2026, month: null, tripDays: 30, maxLeave: 2, today: '2026-12-31' }).startsWith('No 30-day trips'), true);
   assert.equal(noResultsMessage({ year: 2026, month: 12, tripDays: 4, maxLeave: 0, today: '2026-12-02' }), 'No 4-day trips in December need 0 leave days. Try 1 leave day or 3 days.');
 });
+
+// --- minor review fixes --------------------------------------------------------
+
+test('estimate note only when the trip touches a year whose holidays are estimated', () => {
+  const kandy = P('kandy', 'LK', 7.29, 80.64);
+  const holidays = [
+    { date: '2026-12-25', name: 'Christmas Day' },
+    { date: '2027-01-14', name: 'Tamil Thai Pongal Day', estimatedFrom: 2026 },
+  ];
+  const opts = { ...base, places: [kandy], tripDays: 4, climateById: { kandy: year() }, countsById: { kandy: { unesco: 8, parks: 21, ski: 0, beaches: 15 } }, holidaysByPlace: { kandy: holidays } };
+  const [inside] = rankTrips({ ...opts, ranges: [range('2026-12-10', '2026-12-13', 2)] });
+  assert.equal(inside.holidaysEstimatedFrom, null);
+  const [crossing] = rankTrips({ ...opts, ranges: [range('2026-12-30', '2027-01-02', 2)] });
+  assert.equal(crossing.holidaysEstimatedFrom, 2026);
+});
+
+test('no-results hint never suggests a trip under 3 days', () => {
+  assert.equal(noResultsMessage({ year: 2027, month: 4, tripDays: 3, maxLeave: 0 }), 'No 3-day trips in April need 0 leave days. Try 1 leave day.');
+});
+
+test('no-results hint never suggests more than 15 leave days', () => {
+  assert.equal(noResultsMessage({ year: 2027, month: 4, tripDays: 21, maxLeave: 15 }), 'No 21-day trips in April need 15 leave days or fewer. Try 20 days.');
+  assert.equal(noResultsMessage({ year: 2027, month: 4, tripDays: 3, maxLeave: 15 }), 'No 3-day trips in April need 15 leave days or fewer. Try another month.');
+});
