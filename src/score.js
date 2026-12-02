@@ -1,0 +1,122 @@
+// Scoring and ranking of (place, date range) pairs, and the words on each card.
+
+import { SINGAPORE, distanceKm, minTripDays } from './geo.js';
+import { addDays } from './dates.js';
+
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const CLASH_PENALTY = 15;
+const TOP_N = 5;
+
+const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
+const shortDate = (iso) => `${Number(iso.slice(8, 10))} ${MONTHS[Number(iso.slice(5, 7)) - 1].slice(0, 3)}`;
+
+function countryName(code) {
+  try { return new Intl.DisplayNames(['en'], { type: 'region' }).of(code) ?? code; } catch { return code; }
+}
+
+export function tripMonth(start, tripDays) {
+  const counts = new Map();
+  for (let i = 0; i < tripDays; i++) {
+    const m = Number(addDays(start, i).slice(5, 7));
+    counts.set(m, (counts.get(m) ?? 0) + 1);
+  }
+  const startMonth = Number(start.slice(5, 7));
+  let best = startMonth;
+  for (const [m, n] of counts) if (n > counts.get(best)) best = m;
+  return best;
+}
+
+export function weatherComfort(c) {
+  const outside = c.tmax < 18 ? 18 - c.tmax : c.tmax > 30 ? c.tmax - 30 : 0;
+  return Math.round(Math.max(0, 100 - 5 * outside - 5 * Math.max(0, c.rainyDays - 9)));
+}
+
+export function scaleCounts(countsById) {
+  const keys = [...new Set(Object.values(countsById).flatMap(Object.keys))];
+  const max = Object.fromEntries(keys.map((k) => [k, Math.max(0, ...Object.values(countsById).map((c) => c[k] ?? 0))]));
+  return Object.fromEntries(Object.entries(countsById).map(([id, c]) => [id, Object.fromEntries(keys.map((k) => [
+    k, max[k] === 0 ? 0 : Math.round((100 * Math.log(1 + (c[k] ?? 0))) / Math.log(1 + max[k])),
+  ]))]));
+}
+
+const passesSnow = (c) => c.tmax <= 5 && c.snowDays >= 1;
+const passesBeach = (c) => c.tmax >= 26 && c.rainyDays < 10;
+
+export function interestMatch({ interests, scaled, climate, snowClimate = climate, destHolidaysInRange }) {
+  const parts = {};
+  for (const i of interests) {
+    if (i === 'history') parts.history = scaled.unesco ?? 0;
+    else if (i === 'nature') parts.nature = scaled.parks ?? 0;
+    else if (i === 'snow') parts.snow = passesSnow(snowClimate) ? scaled.ski ?? 0 : 0;
+    else if (i === 'beaches') parts.beaches = passesBeach(climate) ? scaled.beaches ?? 0 : 0;
+    else if (i === 'festivals') parts.festivals = destHolidaysInRange === 0 ? 0 : destHolidaysInRange === 1 ? 60 : 100;
+  }
+  const values = Object.values(parts);
+  const score = values.length ? Math.round(values.reduce((a, b) => a + b, 0) / values.length) : 0;
+  return { score, parts };
+}
+
+export function rankTrips({ places, ranges, interests, tripDays, climateById, countsById, holidaysByPlace }) {
+  const scaledById = scaleCounts(countsById);
+  const festivals = interests.includes('festivals');
+  const candidates = [];
+  for (const place of places) {
+    if (minTripDays(distanceKm(SINGAPORE, place)) > tripDays) continue;
+    const holidays = holidaysByPlace[place.id];
+    const holidaysUnknown = holidays == null;
+    for (const r of ranges) {
+      const m = tripMonth(r.start, tripDays) - 1;
+      const climate = climateById[place.id][m];
+      const snowClimate = climateById[`${place.id}@ski`]?.[m] ?? climate;
+      const clashes = holidaysUnknown ? [] : holidays.filter((h) => h.date >= r.start && h.date <= r.end);
+      const match = interestMatch({ interests, scaled: scaledById[place.id], climate, snowClimate, destHolidaysInRange: clashes.length });
+      const interest = festivals || clashes.length === 0 ? match.score : Math.max(0, match.score - CLASH_PENALTY);
+      candidates.push({
+        place, ...r, interest, parts: match.parts, weather: weatherComfort(climate),
+        clashes, holidaysUnknown, climate, snowClimate, counts: countsById[place.id], month: m + 1,
+      });
+    }
+  }
+  candidates.sort((a, b) => a.leaveDays - b.leaveDays || b.interest - a.interest || b.weather - a.weather
+    || (a.start < b.start ? -1 : a.start > b.start ? 1 : 0));
+  const seen = new Set();
+  const top = [];
+  for (const t of candidates) {
+    if (seen.has(t.place.id)) continue;
+    seen.add(t.place.id);
+    top.push(t);
+    if (top.length === TOP_N) break;
+  }
+  return top;
+}
+
+export function describeTrip(trip, interests) {
+  const { climate: c, snowClimate: s, counts, clashes } = trip;
+  const monthName = MONTHS[trip.month - 1];
+  const lines = [`${Math.round(c.tmax)}° high, ${Math.round(c.tmin)}° low · ${plural(Math.round(c.rainyDays), 'rainy day')} in ${monthName}`];
+  if (interests.includes('history')) lines.push(`${plural(counts.unesco, 'UNESCO site')} within 150 km`);
+  if (interests.includes('nature')) lines.push(`${plural(counts.parks, 'national park')} within 150 km`);
+  if (interests.includes('snow')) {
+    if (counts.ski === 0) lines.push('No ski resorts within 150 km');
+    else if (passesSnow(s)) lines.push(`${plural(counts.ski, 'ski resort')} nearby · ${plural(Math.round(s.snowDays), 'snow day')} in ${monthName}${trip.place.skiPoint ? ` at ${trip.place.skiPoint.name}` : ''}`);
+    else lines.push(`Ski resorts nearby, but no snow in ${monthName}`);
+  }
+  if (interests.includes('beaches')) {
+    if (counts.beaches === 0) lines.push('No beaches listed within 150 km');
+    else if (passesBeach(c)) lines.push(`${plural(counts.beaches, 'beach', 'beaches')} within 150 km, warm and dry`);
+    else lines.push(`Beaches nearby, but too cool or wet in ${monthName}`);
+  }
+  const list = clashes.map((h) => `${h.name} (${shortDate(h.date)})`).join(', ');
+  if (trip.holidaysUnknown) lines.push(`Couldn't check local holidays for ${countryName(trip.place.country)}`);
+  else if (interests.includes('festivals')) lines.push(clashes.length ? `Local holidays: ${list}` : 'No local holidays during these dates');
+  else if (clashes.length) lines.push(`Overlaps local holidays: ${list}`);
+  return lines;
+}
+
+export function noResultsMessage({ month, tripDays, maxLeave }) {
+  const when = month == null ? '2027' : MONTHS[month - 1];
+  const need = maxLeave === 0 ? '0 leave days' : `${plural(maxLeave, 'leave day')} or fewer`;
+  const tryMore = plural(maxLeave + 1, 'leave day');
+  const tryShorter = tripDays > 2 ? ` or ${tripDays - 1} days` : '';
+  return `No ${tripDays}-day trips in ${when} need ${need}. Try ${tryMore}${tryShorter}.`;
+}
