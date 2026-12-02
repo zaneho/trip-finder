@@ -83,7 +83,7 @@ async function search() {
 
     let sg;
     try {
-      sg = relabelSingapore(await fetchHolidays('SG', null));
+      sg = relabelSingapore(await fetchHolidays('SG', null, { minCount: 10 }));
     } catch {
       showMessage("Couldn't load Singapore public holidays, so leave days can't be counted.", search);
       return;

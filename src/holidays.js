@@ -54,7 +54,14 @@ function defaultStorage() {
   try { return globalThis.sessionStorage ?? null; } catch { return null; }
 }
 
-export async function fetchHolidays(country, place, { fetchFn = globalThis.fetch, storage = defaultStorage(), timeoutMs = 5000 } = {}) {
+// A "successful" response with no holidays in it is treated as a failure, never cached:
+// an empty Singapore list would silently make every leave count wrong.
+function checkShape(country, raw) {
+  const list = holidaySource(country) === 'holidayexplore' ? raw?.holidays : raw;
+  if (!Array.isArray(list) || list.length === 0) throw new Error(`No holiday data for ${country}`);
+}
+
+export async function fetchHolidays(country, place, { fetchFn = globalThis.fetch, storage = defaultStorage(), timeoutMs = 5000, minCount = 0 } = {}) {
   const key = `holidays:${YEAR}:${country}:${place?.id ?? 'all'}`;
   try {
     const hit = storage?.getItem(key);
@@ -72,7 +79,9 @@ export async function fetchHolidays(country, place, { fetchFn = globalThis.fetch
     clearTimeout(timer);
   }
 
+  checkShape(country, raw);
   const list = applyFilter(country, raw, place);
+  if (list.length < minCount) throw new Error(`Only ${list.length} holidays for ${country}, expected at least ${minCount}`);
   try { storage?.setItem(key, JSON.stringify(list)); } catch { /* ignore */ }
   return list;
 }

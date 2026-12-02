@@ -124,3 +124,22 @@ test('fetchHolidays loads India from the local file', async () => {
   await fetchHolidays('IN', { id: 'delhi', country: 'IN' }, { fetchFn, storage: memoryStorage() });
   assert.equal(url, './data/holidays-in-2027.json');
 });
+
+test('fetchHolidays rejects an empty 200 response and does not cache it', async () => {
+  const storage = memoryStorage();
+  let body = [];
+  const fetchFn = async () => okResponse(body);
+  await assert.rejects(fetchHolidays('SG', null, { fetchFn, storage }));
+  body = [{ date: '2027-01-01', name: 'A', global: true, counties: null, types: ['Public'] }];
+  assert.equal((await fetchHolidays('SG', null, { fetchFn, storage })).length, 1);
+});
+
+test('fetchHolidays rejects a HolidayExplore error body', async () => {
+  const fetchFn = async () => okResponse({ error: 'Country not recognized' });
+  await assert.rejects(fetchHolidays('MY', { id: 'kuala-lumpur', country: 'MY', holidayAllow: [] }, { fetchFn, storage: memoryStorage() }));
+});
+
+test('fetchHolidays enforces minCount', async () => {
+  const raw = [{ date: '2027-01-01', name: 'A', global: true, counties: null, types: ['Public'] }];
+  await assert.rejects(fetchHolidays('SG', null, { fetchFn: async () => okResponse(raw), storage: memoryStorage(), minCount: 10 }));
+});

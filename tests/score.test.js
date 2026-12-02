@@ -148,5 +148,8 @@ test('describeTrip shows a clash warning', () => {
 test('noResultsMessage names the limit', () => {
   assert.equal(noResultsMessage({ month: 4, tripDays: 5, maxLeave: 0 }), 'No 5-day trips in April need 0 leave days. Try 1 leave day or 4 days.');
   assert.equal(noResultsMessage({ month: null, tripDays: 9, maxLeave: 2 }), 'No 9-day trips in 2027 need 2 leave days or fewer. Try 3 leave days or 8 days.');
-  assert.equal(noResultsMessage({ month: 4, tripDays: 2, maxLeave: 0 }), 'No 2-day trips in April need 0 leave days. Try 1 leave day.');
+});
+
+test('noResultsMessage for trips shorter than any place allows', () => {
+  assert.equal(noResultsMessage({ month: 4, tripDays: 2, maxLeave: 0 }), 'Every place on the list needs a trip of at least 3 days. Try 3 days.');
 });

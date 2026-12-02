@@ -114,6 +114,7 @@ export function describeTrip(trip, interests) {
 }
 
 export function noResultsMessage({ month, tripDays, maxLeave }) {
+  if (tripDays < 3) return 'Every place on the list needs a trip of at least 3 days. Try 3 days.';
   const when = month == null ? '2027' : MONTHS[month - 1];
   const need = maxLeave === 0 ? '0 leave days' : `${plural(maxLeave, 'leave day')} or fewer`;
   const tryMore = plural(maxLeave + 1, 'leave day');
