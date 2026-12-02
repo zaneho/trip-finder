@@ -31,9 +31,6 @@ const CATEGORIES = {
   parks: '?item wdt:P31/wdt:P279* wd:Q46169 .',
   ski: '?item wdt:P31 wd:Q130003 .',
   beaches: '?item wdt:P31 wd:Q40080 .',
-  themeparks: 'VALUES ?cls { wd:Q194195 wd:Q2416723 wd:Q740326 } ?item wdt:P31 ?cls .',
-  museums: 'VALUES ?cls { wd:Q33506 wd:Q207694 } ?item wdt:P31 ?cls .',
-  hotsprings: 'VALUES ?cls { wd:Q177380 wd:Q655311 } ?item wdt:P31 ?cls .',
 };
 
 async function cityPhotos() {

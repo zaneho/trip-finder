@@ -1,10 +1,7 @@
 // Which photos to show on a trip card: the city first, then the best-known nearby
 // place for each chosen interest, taking turns between interests.
 
-const CATEGORY = {
-  history: 'unesco', nature: 'parks', snow: 'ski', beaches: 'beaches',
-  themeparks: 'themeparks', museums: 'museums', hotsprings: 'hotsprings',
-};
+const CATEGORY = { history: 'unesco', nature: 'parks', snow: 'ski', beaches: 'beaches' };
 const MAX_PHOTOS = 3;
 
 export function pickHighlights(highlights, interests, max = MAX_PHOTOS) {

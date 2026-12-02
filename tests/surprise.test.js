@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { PRESETS, pickSurprise } from '../src/surprise.js';
 import { parseSearch } from '../src/input.js';
 
-const KNOWN = ['beaches', 'snow', 'history', 'nature', 'festivals', 'food', 'themeparks', 'museums', 'diving', 'hotsprings', 'shopping', 'nightlife'];
+const KNOWN = ['beaches', 'snow', 'history', 'nature', 'festivals'];
 
 test('every preset is a valid search', () => {
   assert.ok(PRESETS.length >= 8);

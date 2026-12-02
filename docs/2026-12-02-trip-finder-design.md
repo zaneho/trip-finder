@@ -251,3 +251,7 @@ Information only, like safety: it never changes the ranking.
 - **Visa rules for Singapore passports:** "Can I enter?" (canienter.com, CC BY-NC 4.0). Its free live API allows only 5 checks a day, so `scripts/build-visa.mjs` downloads the dataset digest (`https://api.canienter.com/llms-full.txt`, one request) and saves Singapore's row to `data/visa.json` (revision recorded). Cards show visa-free (with days, and a red warning when the trip is longer than the allowed stay), visa on arrival, ETA, e-visa or visa required. Re-run the script to refresh.
 - **Getting there:** estimated direct flight time (distance / 800 km/h + 30 min, nearest half hour) and the time difference from Singapore on the trip's start date, using each place's IANA time zone (`tz` in `data/places.json`), so daylight saving is right.
 - ~~Add to calendar~~: built, then removed at the author's request (2 December 2026).
+
+## Update: extra interests tried and removed (2 December 2026)
+
+Seven more interests (food, theme parks, museums & art, diving, hot springs, shopping, nightlife) were built using Wikidata and OpenStreetMap counts, then removed at the author's request because the OpenStreetMap counts were too slow to collect. The app is back to the original five interests. Surprise me uses only those five.
