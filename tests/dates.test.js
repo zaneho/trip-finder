@@ -71,3 +71,23 @@ test('results sorted by leave then start', () => {
     assert.ok(a.leaveDays < b.leaveDays || (a.leaveDays === b.leaveDays && a.start < b.start));
   }
 });
+
+test('no trip starts before today', () => {
+  const rs = ranges({ month: 3, tripDays: 3, today: '2027-03-20' });
+  assert.ok(rs.length > 0);
+  assert.ok(rs.every((r) => r.start >= '2027-03-20'));
+});
+
+test('trips may run into next year when next year is allowed', () => {
+  const both = buildDaysOff([...sg, { date: '2028-01-01', name: "New Year's Day" }], [2027, 2028]);
+  const rs = listDateRanges({ year: 2027, month: 12, tripDays: 10, maxLeave: 15, daysOff: both, lastEnd: '2028-12-31' });
+  const r = rs.find((x) => x.start === '2027-12-31');
+  assert.equal(r.end, '2028-01-09');
+  assert.ok(r.holidaysUsed.includes("New Year's Day"));
+});
+
+test('buildDaysOff covers weekends of every year given', () => {
+  const both = buildDaysOff([], [2027, 2028]);
+  assert.equal(both.get('2028-01-01'), 'Weekend'); // Saturday
+  assert.equal(both.get('2027-01-02'), 'Weekend');
+});

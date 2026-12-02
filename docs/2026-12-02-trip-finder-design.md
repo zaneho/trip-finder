@@ -219,3 +219,13 @@ Project2/
 - Visual design, within the sketch above.
 - Wikidata property choices for "beach", "ski resort" and "protected area", provided they're spot-checked on 3 places.
 - Exact layout of the JSON files.
+
+## Update: any year (2 December 2026, at the author's request)
+
+The app is no longer fixed to 2027:
+- A **Year** picker offers this year and next year, worked out from today's date, so the choices roll forward each January. In December it defaults to next year.
+- Trips never start before today.
+- A trip may run past 31 December when next year's Singapore holidays are known (for example a Christmas trip into January). Otherwise trips end by 31 December.
+- Singapore holidays must be complete for the chosen year (at least 10). Nager lists only fixed-date holidays and Chinese New Year until MOM announces the rest (usually mid-year for the following year), so an unannounced year shows "haven't all been announced yet" instead of wrong leave counts.
+- Hand-entered files (Taiwan, India) apply only to their own year (`data/holidays-{cc}-{year}.json`). Other years use the caldays fallback, and cards say which year the estimate came from.
+- `scripts/build-data.mjs` averages the last 5 complete years when re-run, and records them in `data/meta.json` for the footer.

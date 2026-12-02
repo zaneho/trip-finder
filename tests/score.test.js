@@ -146,18 +146,18 @@ test('describeTrip shows a clash warning', () => {
 });
 
 test('noResultsMessage names the limit', () => {
-  assert.equal(noResultsMessage({ month: 4, tripDays: 5, maxLeave: 0 }), 'No 5-day trips in April need 0 leave days. Try 1 leave day or 4 days.');
-  assert.equal(noResultsMessage({ month: null, tripDays: 9, maxLeave: 2 }), 'No 9-day trips in 2027 need 2 leave days or fewer. Try 3 leave days or 8 days.');
+  assert.equal(noResultsMessage({ year: 2027, month: 4, tripDays: 5, maxLeave: 0 }), 'No 5-day trips in April need 0 leave days. Try 1 leave day or 4 days.');
+  assert.equal(noResultsMessage({ year: 2027, month: null, tripDays: 9, maxLeave: 2 }), 'No 9-day trips in 2027 need 2 leave days or fewer. Try 3 leave days or 8 days.');
 });
 
 test('noResultsMessage for trips shorter than any place allows', () => {
-  assert.equal(noResultsMessage({ month: 4, tripDays: 2, maxLeave: 0 }), 'Every place on the list needs a trip of at least 3 days. Try 3 days.');
+  assert.equal(noResultsMessage({ year: 2027, month: 4, tripDays: 2, maxLeave: 0 }), 'Every place on the list needs a trip of at least 3 days. Try 3 days.');
 });
 
 test('describeTrip says when local holidays are estimated from 2026', () => {
-  const holidays = [{ date: '2027-03-28', name: 'Some Poya', estimated: true }];
+  const holidays = [{ date: '2027-03-28', name: 'Some Poya', estimatedFrom: 2026 }];
   const [trip] = rankTrips({ ...base, places: [kyoto], ranges: [range('2027-03-26', '2027-03-29', 1)], holidaysByPlace: { kyoto: holidays } });
-  assert.equal(trip.holidaysEstimated, true);
+  assert.equal(trip.holidaysEstimatedFrom, 2026);
   const lines = describeTrip(trip, ['history']);
   assert.ok(lines.includes('Local holidays estimated from 2026 dates'));
   assert.ok(lines.includes('Overlaps local holidays: Some Poya (28 Mar)'));
@@ -189,6 +189,22 @@ test('rankTrips keeps a place that matches at least one of several interests', (
 });
 
 test('noMatchMessage names the interests and month', () => {
-  assert.equal(noMatchMessage({ interests: ['snow'], month: 8 }), 'Nothing on the list matches snow & skiing in August. Try another month or add more interests.');
-  assert.equal(noMatchMessage({ interests: ['history', 'nature'], month: null }), 'Nothing on the list matches history & heritage or nature & hiking in 2027. Try another month or add more interests.');
+  assert.equal(noMatchMessage({ year: 2027, interests: ['snow'], month: 8 }), 'Nothing on the list matches snow & skiing in August. Try another month or add more interests.');
+  assert.equal(noMatchMessage({ year: 2027, interests: ['history', 'nature'], month: null }), 'Nothing on the list matches history & heritage or nature & hiking in 2027. Try another month or add more interests.');
+});
+
+test('messages name the chosen year', () => {
+  assert.equal(noResultsMessage({ year: 2028, month: null, tripDays: 9, maxLeave: 0 }), 'No 9-day trips in 2028 need 0 leave days. Try 1 leave day or 8 days.');
+  assert.ok(noMatchMessage({ year: 2028, interests: ['snow'], month: null }).includes('in 2028'));
+});
+
+test('describeTrip names the year holidays were estimated from', () => {
+  const [trip] = rankTrips({ ...base, places: [kyoto], ranges: [range('2027-03-26', '2027-03-29', 1)], holidaysByPlace: { kyoto: [{ date: '2027-03-28', name: 'X', estimatedFrom: 2025 }] } });
+  assert.ok(describeTrip(trip, ['history']).includes('Local holidays estimated from 2025 dates'));
+});
+
+test('noResultsMessage says when the chosen month or year has already passed', () => {
+  assert.equal(noResultsMessage({ year: 2026, month: 11, tripDays: 4, maxLeave: 2, today: '2026-12-02' }), 'November 2026 has already passed. Pick a later month or next year.');
+  assert.equal(noResultsMessage({ year: 2026, month: null, tripDays: 30, maxLeave: 2, today: '2026-12-31' }).startsWith('No 30-day trips'), true);
+  assert.equal(noResultsMessage({ year: 2026, month: 12, tripDays: 4, maxLeave: 0, today: '2026-12-02' }), 'No 4-day trips in December need 0 leave days. Try 1 leave day or 3 days.');
 });

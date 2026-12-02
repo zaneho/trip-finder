@@ -64,7 +64,7 @@ export function rankTrips({ places, ranges, interests, tripDays, climateById, co
     if (minTripDays(distanceKm(SINGAPORE, place)) > tripDays) continue;
     const holidays = holidaysByPlace[place.id];
     const holidaysUnknown = holidays == null;
-    const holidaysEstimated = !holidaysUnknown && holidays.some((h) => h.estimated);
+    const holidaysEstimatedFrom = holidaysUnknown ? null : holidays.find((h) => h.estimatedFrom)?.estimatedFrom ?? null;
     for (const r of ranges) {
       const m = tripMonth(r.start, tripDays) - 1;
       const climate = climateById[place.id][m];
@@ -74,7 +74,7 @@ export function rankTrips({ places, ranges, interests, tripDays, climateById, co
       const interest = festivals || clashes.length === 0 ? match.score : Math.max(0, match.score - CLASH_PENALTY);
       candidates.push({
         place, ...r, interest, matchScore: match.score, parts: match.parts, weather: weatherComfort(climate),
-        clashes, holidaysUnknown, holidaysEstimated, climate, snowClimate, counts: countsById[place.id], month: m + 1,
+        clashes, holidaysUnknown, holidaysEstimatedFrom, climate, snowClimate, counts: countsById[place.id], month: m + 1,
       });
     }
   }
@@ -114,21 +114,25 @@ export function describeTrip(trip, interests) {
   if (trip.holidaysUnknown) lines.push(`Couldn't check local holidays for ${countryName(trip.place.country)}`);
   else if (interests.includes('festivals')) lines.push(clashes.length ? `Local holidays: ${list}` : 'No local holidays during these dates');
   else if (clashes.length) lines.push(`Overlaps local holidays: ${list}`);
-  if (trip.holidaysEstimated) lines.push('Local holidays estimated from 2026 dates');
+  if (trip.holidaysEstimatedFrom) lines.push(`Local holidays estimated from ${trip.holidaysEstimatedFrom} dates`);
   return lines;
 }
 
 const INTEREST_LABEL = { beaches: 'beaches', snow: 'snow & skiing', history: 'history & heritage', nature: 'nature & hiking', festivals: 'festivals' };
 
-export function noMatchMessage({ interests, month }) {
-  const when = month == null ? '2027' : MONTHS[month - 1];
+export function noMatchMessage({ year, interests, month }) {
+  const when = month == null ? String(year) : MONTHS[month - 1];
   const what = interests.map((i) => INTEREST_LABEL[i] ?? i).join(' or ');
   return `Nothing on the list matches ${what} in ${when}. Try another month or add more interests.`;
 }
 
-export function noResultsMessage({ month, tripDays, maxLeave }) {
+export function noResultsMessage({ year, month, tripDays, maxLeave, today = null }) {
+  if (today && month != null) {
+    const lastDay = addDays(`${month === 12 ? year + 1 : year}-${String(month === 12 ? 1 : month + 1).padStart(2, '0')}-01`, -1);
+    if (lastDay < today) return `${MONTHS[month - 1]} ${year} has already passed. Pick a later month or next year.`;
+  }
   if (tripDays < 3) return 'Every place on the list needs a trip of at least 3 days. Try 3 days.';
-  const when = month == null ? '2027' : MONTHS[month - 1];
+  const when = month == null ? String(year) : MONTHS[month - 1];
   const need = maxLeave === 0 ? '0 leave days' : `${plural(maxLeave, 'leave day')} or fewer`;
   const tryMore = plural(maxLeave + 1, 'leave day');
   const tryShorter = tripDays > 2 ? ` or ${tripDays - 1} days` : '';

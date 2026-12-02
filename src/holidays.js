@@ -1,7 +1,8 @@
-// Public holidays for 2027, fetched live from Nager.Date or HolidayExplore,
-// or loaded from a hand-entered file (Taiwan). Results are cached per session.
+// Public holidays for any year, fetched live from Nager.Date or HolidayExplore,
+// or loaded from a hand-entered file for that year (Taiwan, India). If none of those
+// has the year, caldays.com's latest year is used as a guide. Cached per session.
 
-const YEAR = 2027;
+const thisYear = () => new Date().getUTCFullYear();
 const HOLIDAYEXPLORE = new Set(['TH', 'MY', 'AE']);
 // Hand-entered from official calendars: Taiwan (DGPA) and India (DoPT gazetted list for Delhi).
 const LOCAL = new Set(['TW', 'IN']);
@@ -12,17 +13,17 @@ export function holidaySource(country) {
   return 'nager';
 }
 
-function sourceUrl(country) {
+function sourceUrl(country, year) {
   switch (holidaySource(country)) {
-    case 'holidayexplore': return `https://holidayexplore.com/api/v1/holidays?country=${country}&year=${YEAR}`;
-    case 'local': return `./data/holidays-${country.toLowerCase()}-${YEAR}.json`;
-    default: return `https://date.nager.at/api/v3/PublicHolidays/${YEAR}/${country}`;
+    case 'holidayexplore': return `https://holidayexplore.com/api/v1/holidays?country=${country}&year=${year}`;
+    case 'local': return `./data/holidays-${country.toLowerCase()}-${year}.json`;
+    default: return `https://date.nager.at/api/v3/PublicHolidays/${year}/${country}`;
   }
 }
 
-// Nager lists Monday 8 Feb as "Chinese New Year"; MOM's list makes it the day off in lieu.
+// Nager lists Monday 8 Feb 2027 as "Chinese New Year"; MOM's list makes it the day off in lieu.
 export function relabelSingapore(list) {
-  return list.map((h) => (h.date === `${YEAR}-02-08` ? { ...h, name: 'Chinese New Year (in lieu)' } : h));
+  return list.map((h) => (h.date === '2027-02-08' ? { ...h, name: 'Chinese New Year (in lieu)' } : h));
 }
 
 export function filterNager(raw, place) {
@@ -73,19 +74,24 @@ async function getJson(url, fetchFn, timeoutMs) {
   }
 }
 
-// Fallback: caldays.com publishes the current year for 195+ countries. When it only
-// has an earlier year, each holiday is moved to the same date in 2027 and marked
-// estimated (fixed-date holidays stay right; lunar and Islamic ones drift ~11 days a year).
-async function fetchPreviousYear(country, fetchFn, timeoutMs) {
+// Fallback: caldays.com publishes the current year for 195+ countries. When it has a
+// different year, each holiday is moved to the same date in the requested year and
+// marked with the year it came from (fixed-date holidays stay right; lunar and
+// Islamic ones drift about 11 days a year).
+async function fetchPreviousYear(country, year, fetchFn, timeoutMs) {
   const raw = await getJson(`https://caldays.com/api/holidays/${country.toLowerCase()}`, fetchFn, timeoutMs);
   if (!Array.isArray(raw?.holidays) || raw.holidays.length === 0) throw new Error(`No fallback holiday data for ${country}`);
-  return raw.holidays.map(({ date, name }) => (date.startsWith(`${YEAR}-`)
-    ? { date, name }
-    : { date: `${YEAR}${date.slice(4)}`, name, estimated: true }));
+  return raw.holidays
+    .filter(({ date }) => !date.endsWith('-02-29') || isLeap(year))
+    .map(({ date, name }) => (date.startsWith(`${year}-`)
+      ? { date, name }
+      : { date: `${year}${date.slice(4)}`, name, estimatedFrom: Number(date.slice(0, 4)) }));
 }
 
-export async function fetchHolidays(country, place, { fetchFn = globalThis.fetch, storage = defaultStorage(), timeoutMs = 5000, minCount = 0, fallback = true } = {}) {
-  const key = `holidays:${YEAR}:${country}:${place?.id ?? 'all'}`;
+const isLeap = (y) => (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0;
+
+export async function fetchHolidays(country, place, { year = thisYear(), fetchFn = globalThis.fetch, storage = defaultStorage(), timeoutMs = 5000, minCount = 0, fallback = true } = {}) {
+  const key = `holidays:v2:${year}:${country}:${place?.id ?? 'all'}`;
   try {
     const hit = storage?.getItem(key);
     if (hit) return JSON.parse(hit);
@@ -93,13 +99,13 @@ export async function fetchHolidays(country, place, { fetchFn = globalThis.fetch
 
   let list;
   try {
-    const raw = await getJson(sourceUrl(country), fetchFn, timeoutMs);
+    const raw = await getJson(sourceUrl(country, year), fetchFn, timeoutMs);
     checkShape(country, raw);
     list = applyFilter(country, raw, place);
     if (list.length < minCount) throw new Error(`Only ${list.length} holidays for ${country}, expected at least ${minCount}`);
   } catch (err) {
     if (!fallback) throw err;
-    list = await fetchPreviousYear(country, fetchFn, timeoutMs);
+    list = await fetchPreviousYear(country, year, fetchFn, timeoutMs);
   }
 
   try { storage?.setItem(key, JSON.stringify(list)); } catch { /* ignore */ }

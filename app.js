@@ -16,6 +16,22 @@ const loadJson = (path) => fetch(path).then((r) => {
 });
 const dataReady = Promise.all(['data/places.json', 'data/climate.json', 'data/interests.json', 'data/highlights.json'].map(loadJson));
 
+// Year choices roll forward with the calendar: this year and next. In December the
+// default is next year, since most of this year has gone.
+const now = new Date();
+const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+const thisYear = now.getFullYear();
+const yearSelect = document.getElementById('year');
+for (const y of [thisYear, thisYear + 1]) yearSelect.append(new Option(String(y), String(y)));
+yearSelect.value = String(now.getMonth() === 11 ? thisYear + 1 : thisYear);
+const badge = document.getElementById('year-badge');
+const showYear = () => { badge.textContent = yearSelect.value; };
+yearSelect.addEventListener('change', showYear);
+showYear();
+fetch('data/meta.json').then((r) => (r.ok ? r.json() : null)).then((m) => {
+  if (m?.climateYears) document.getElementById('climate-years').textContent = m.climateYears;
+}).catch(() => {});
+
 function el(tag, attrs = {}, ...children) {
   const node = document.createElement(tag);
   for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, v);
@@ -32,13 +48,14 @@ function formatRange(start, end) {
 function readForm() {
   const f = new FormData(form);
   const interests = f.getAll('interest');
+  const year = Number(f.get('year'));
   const month = f.get('month') ? Number(f.get('month')) : null;
   const tripDays = Number(f.get('tripDays'));
   const maxLeave = Number(f.get('maxLeave'));
   if (interests.length === 0) return { error: 'Pick at least one interest.' };
   if (!Number.isInteger(tripDays) || tripDays < 2 || tripDays > 21) return { error: 'Trip length must be 2 to 21 days.' };
   if (!Number.isInteger(maxLeave) || maxLeave < 0 || maxLeave > 15) return { error: 'Max leave must be 0 to 15 days.' };
-  return { interests, month, tripDays, maxLeave };
+  return { year, interests, month, tripDays, maxLeave };
 }
 
 function showMessage(text, retry) {
@@ -98,22 +115,50 @@ async function search() {
   try {
     const [places, climateById, countsById, highlightsById] = await dataReady;
 
-    let sg;
-    try {
-      sg = relabelSingapore(await fetchHolidays('SG', null, { minCount: 10, fallback: false }));
-    } catch {
-      showMessage("Couldn't load Singapore public holidays, so leave days can't be counted.", search);
+    const { year } = input;
+    const sgOptions = { year, minCount: 10, fallback: false };
+    // This year's Singapore holidays are required. Next year's let a trip run past
+    // 31 December; if they aren't published yet, trips must end by 31 December.
+    const [sgThis, sgNext] = await Promise.allSettled([
+      fetchHolidays('SG', null, sgOptions),
+      fetchHolidays('SG', null, { ...sgOptions, year: year + 1 }),
+    ]);
+    if (sgThis.status === 'rejected') {
+      // "Only N holidays" means the year exists but isn't fully announced (moving
+      // holidays like Hari Raya and Deepavali are missing), which retrying won't fix.
+      const notAnnounced = /^Only \d+ holidays/.test(sgThis.reason?.message ?? '');
+      if (notAnnounced) {
+        showMessage(`Singapore's ${year} public holidays haven't all been announced yet, so leave days can't be counted. They're usually published in the middle of ${year - 1}.`);
+      } else {
+        showMessage(`Couldn't load Singapore public holidays for ${year}, so leave days can't be counted.`, search);
+      }
       return;
     }
+    const nextKnown = sgNext.status === 'fulfilled';
+    const sg = relabelSingapore([...sgThis.value, ...(nextKnown ? sgNext.value : [])]);
 
-    const ranges = listDateRanges({ year: 2027, month: input.month, tripDays: input.tripDays, maxLeave: input.maxLeave, daysOff: buildDaysOff(sg, 2027) });
+    const ranges = listDateRanges({
+      year, month: input.month, tripDays: input.tripDays, maxLeave: input.maxLeave, today,
+      daysOff: buildDaysOff(sg, nextKnown ? [year, year + 1] : [year]),
+      lastEnd: nextKnown ? `${year + 1}-12-31` : `${year}-12-31`,
+    });
     const reachable = places.filter((p) => minTripDays(distanceKm(SINGAPORE, p)) <= input.tripDays);
     if (ranges.length === 0 || reachable.length === 0) {
-      showMessage(noResultsMessage(input));
+      showMessage(noResultsMessage({ ...input, today }));
       return;
     }
 
-    const settled = await Promise.allSettled(reachable.map((p) => fetchHolidays(p.country, p)));
+    // Destination holidays for the trip's year, plus next year's if any trip crosses into it.
+    const crossesYear = ranges.some((r) => r.end > `${year}-12-31`);
+    const holidaysFor = async (p) => {
+      const [main, next] = await Promise.allSettled([
+        fetchHolidays(p.country, p, { year }),
+        crossesYear ? fetchHolidays(p.country, p, { year: year + 1 }) : Promise.resolve([]),
+      ]);
+      if (main.status === 'rejected') return null;
+      return [...main.value, ...(next.status === 'fulfilled' ? next.value : [])];
+    };
+    const settled = await Promise.allSettled(reachable.map(holidaysFor));
     const holidaysByPlace = Object.fromEntries(reachable.map((p, i) => [p.id, settled[i].status === 'fulfilled' ? settled[i].value : null]));
 
     const trips = rankTrips({ places: reachable, ranges, interests: input.interests, tripDays: input.tripDays, climateById, countsById, holidaysByPlace });

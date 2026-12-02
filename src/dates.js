@@ -16,27 +16,33 @@ export function addDays(iso, n) {
   return toISO(new Date(parseISO(iso).getTime() + n * DAY_MS));
 }
 
-// Every Saturday and Sunday of the year ("Weekend") plus each public holiday (its name).
-export function buildDaysOff(sgHolidays, year) {
+// Every Saturday and Sunday of the given year(s) ("Weekend") plus each public holiday (its name).
+export function buildDaysOff(sgHolidays, years) {
+  const list = [years].flat();
   const daysOff = new Map();
-  for (let d = `${year}-01-01`; d.startsWith(String(year)); d = addDays(d, 1)) {
-    const dow = parseISO(d).getUTCDay();
-    if (dow === 0 || dow === 6) daysOff.set(d, 'Weekend');
+  for (const year of list) {
+    for (let d = `${year}-01-01`; d.startsWith(String(year)); d = addDays(d, 1)) {
+      const dow = parseISO(d).getUTCDay();
+      if (dow === 0 || dow === 6) daysOff.set(d, 'Weekend');
+    }
   }
   for (const h of sgHolidays) {
-    if (h.date.startsWith(String(year))) daysOff.set(h.date, h.name);
+    if (list.some((y) => h.date.startsWith(String(y)))) daysOff.set(h.date, h.name);
   }
   return daysOff;
 }
 
-export function listDateRanges({ year, month, tripDays, maxLeave, daysOff }) {
+// Trips start in the chosen year (and month), never before `today`, and end no later
+// than `lastEnd` (by default 31 Dec of the chosen year; next year's end when its
+// Singapore holidays are known, so a Christmas trip can run into January).
+export function listDateRanges({ year, month, tripDays, maxLeave, daysOff, today = null, lastEnd = `${year}-12-31` }) {
   const yearEnd = `${year}-12-31`;
   const prefix = month == null ? `${year}-` : `${year}-${String(month).padStart(2, '0')}-`;
   const out = [];
   for (let start = `${year}-01-01`; start <= yearEnd; start = addDays(start, 1)) {
-    if (!start.startsWith(prefix)) continue;
+    if (!start.startsWith(prefix) || (today && start < today)) continue;
     const end = addDays(start, tripDays - 1);
-    if (end > yearEnd) break;
+    if (end > lastEnd) break;
     let leaveDays = 0;
     const holidaysUsed = [];
     for (let i = 0; i < tripDays; i++) {
