@@ -1,0 +1,3110 @@
+{
+  "bangkok": [
+    {
+      "tmax": 31.9,
+      "tmin": 21.7,
+      "rainyDays": 1.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 32.7,
+      "tmin": 23.6,
+      "rainyDays": 7.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 33.6,
+      "tmin": 25.8,
+      "rainyDays": 9.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 34.3,
+      "tmin": 26.7,
+      "rainyDays": 13.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 33.2,
+      "tmin": 26.3,
+      "rainyDays": 22.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 32.9,
+      "tmin": 26,
+      "rainyDays": 23.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.5,
+      "tmin": 25.6,
+      "rainyDays": 28.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.9,
+      "tmin": 25.3,
+      "rainyDays": 26.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.9,
+      "tmin": 25,
+      "rainyDays": 28.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.1,
+      "tmin": 24.3,
+      "rainyDays": 21.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.2,
+      "tmin": 23.6,
+      "rainyDays": 12,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.6,
+      "tmin": 22.5,
+      "rainyDays": 3.2,
+      "snowDays": 0
+    }
+  ],
+  "chiang-mai": [
+    {
+      "tmax": 27.2,
+      "tmin": 16.4,
+      "rainyDays": 3.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30,
+      "tmin": 17.8,
+      "rainyDays": 2.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 34.1,
+      "tmin": 21,
+      "rainyDays": 2.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 35.3,
+      "tmin": 23.5,
+      "rainyDays": 7.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 33.2,
+      "tmin": 24.1,
+      "rainyDays": 22.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.5,
+      "tmin": 23.9,
+      "rainyDays": 27.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.2,
+      "tmin": 23.7,
+      "rainyDays": 28.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.9,
+      "tmin": 23.4,
+      "rainyDays": 30,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.6,
+      "tmin": 23.1,
+      "rainyDays": 26.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.5,
+      "tmin": 22,
+      "rainyDays": 18.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 28.7,
+      "tmin": 20,
+      "rainyDays": 10.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 27.5,
+      "tmin": 17.8,
+      "rainyDays": 3,
+      "snowDays": 0
+    }
+  ],
+  "phuket": [
+    {
+      "tmax": 30.3,
+      "tmin": 24.3,
+      "rainyDays": 11.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.7,
+      "tmin": 24.6,
+      "rainyDays": 8.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 32.4,
+      "tmin": 25.1,
+      "rainyDays": 13.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.8,
+      "tmin": 25.2,
+      "rainyDays": 19.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.7,
+      "tmin": 25.5,
+      "rainyDays": 26.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30,
+      "tmin": 25.3,
+      "rainyDays": 21.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.9,
+      "tmin": 25.2,
+      "rainyDays": 21.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.7,
+      "tmin": 24.8,
+      "rainyDays": 23.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.1,
+      "tmin": 24.6,
+      "rainyDays": 24,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.3,
+      "tmin": 24.2,
+      "rainyDays": 27.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 28.9,
+      "tmin": 24.2,
+      "rainyDays": 26.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.6,
+      "tmin": 24.2,
+      "rainyDays": 16.8,
+      "snowDays": 0
+    }
+  ],
+  "kuala-lumpur": [
+    {
+      "tmax": 30.3,
+      "tmin": 23.2,
+      "rainyDays": 23.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 32,
+      "tmin": 23.7,
+      "rainyDays": 19.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 32,
+      "tmin": 23.8,
+      "rainyDays": 25.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.5,
+      "tmin": 24,
+      "rainyDays": 28.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.6,
+      "tmin": 24.5,
+      "rainyDays": 24.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.6,
+      "tmin": 24.1,
+      "rainyDays": 21.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 32.2,
+      "tmin": 24.3,
+      "rainyDays": 16.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.2,
+      "tmin": 23.7,
+      "rainyDays": 26.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.1,
+      "tmin": 23.8,
+      "rainyDays": 24.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.1,
+      "tmin": 23.9,
+      "rainyDays": 22.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.6,
+      "tmin": 23.8,
+      "rainyDays": 28,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.4,
+      "tmin": 23.6,
+      "rainyDays": 26.8,
+      "snowDays": 0
+    }
+  ],
+  "penang": [
+    {
+      "tmax": 30.1,
+      "tmin": 24.1,
+      "rainyDays": 18.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.1,
+      "tmin": 24.3,
+      "rainyDays": 16.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.4,
+      "tmin": 24.7,
+      "rainyDays": 23.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.5,
+      "tmin": 25,
+      "rainyDays": 28.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.6,
+      "tmin": 25.6,
+      "rainyDays": 25.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.4,
+      "tmin": 25.3,
+      "rainyDays": 23.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.8,
+      "tmin": 25.5,
+      "rainyDays": 17.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.1,
+      "tmin": 24.9,
+      "rainyDays": 26.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.8,
+      "tmin": 24.8,
+      "rainyDays": 24.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.4,
+      "tmin": 24.5,
+      "rainyDays": 27.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.3,
+      "tmin": 24.5,
+      "rainyDays": 28.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.9,
+      "tmin": 24.3,
+      "rainyDays": 21.8,
+      "snowDays": 0
+    }
+  ],
+  "bali": [
+    {
+      "tmax": 29.3,
+      "tmin": 24.4,
+      "rainyDays": 27.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.5,
+      "tmin": 24.3,
+      "rainyDays": 25.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30,
+      "tmin": 24.4,
+      "rainyDays": 25.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.8,
+      "tmin": 24.2,
+      "rainyDays": 19.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.5,
+      "tmin": 24.5,
+      "rainyDays": 21.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 28.8,
+      "tmin": 23.9,
+      "rainyDays": 18.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 27.7,
+      "tmin": 23.4,
+      "rainyDays": 17.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 28.1,
+      "tmin": 22.8,
+      "rainyDays": 18.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 28.7,
+      "tmin": 23.2,
+      "rainyDays": 19.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.8,
+      "tmin": 23.5,
+      "rainyDays": 19.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.2,
+      "tmin": 24.2,
+      "rainyDays": 25.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.9,
+      "tmin": 24.4,
+      "rainyDays": 26,
+      "snowDays": 0
+    }
+  ],
+  "yogyakarta": [
+    {
+      "tmax": 29.4,
+      "tmin": 22.8,
+      "rainyDays": 28,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.8,
+      "tmin": 22.9,
+      "rainyDays": 26,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.2,
+      "tmin": 23,
+      "rainyDays": 28.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.4,
+      "tmin": 23,
+      "rainyDays": 25.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.8,
+      "tmin": 22.9,
+      "rainyDays": 20,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.6,
+      "tmin": 22.4,
+      "rainyDays": 19.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.2,
+      "tmin": 21,
+      "rainyDays": 11.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31,
+      "tmin": 21.2,
+      "rainyDays": 13.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.3,
+      "tmin": 21.9,
+      "rainyDays": 17.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.2,
+      "tmin": 22.7,
+      "rainyDays": 24.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.2,
+      "tmin": 23,
+      "rainyDays": 27.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.1,
+      "tmin": 23,
+      "rainyDays": 26.2,
+      "snowDays": 0
+    }
+  ],
+  "hanoi": [
+    {
+      "tmax": 21.4,
+      "tmin": 13.6,
+      "rainyDays": 7.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 22.2,
+      "tmin": 15.3,
+      "rainyDays": 11.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 26.2,
+      "tmin": 18.7,
+      "rainyDays": 10,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.8,
+      "tmin": 22,
+      "rainyDays": 12.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.4,
+      "tmin": 24.4,
+      "rainyDays": 18.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 33.1,
+      "tmin": 26.3,
+      "rainyDays": 19.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 33,
+      "tmin": 26.2,
+      "rainyDays": 21,
+      "snowDays": 0
+    },
+    {
+      "tmax": 32.1,
+      "tmin": 25.8,
+      "rainyDays": 24.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.9,
+      "tmin": 24.8,
+      "rainyDays": 21.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 28.5,
+      "tmin": 21.9,
+      "rainyDays": 11.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 26.5,
+      "tmin": 18.9,
+      "rainyDays": 7.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 22.1,
+      "tmin": 14.8,
+      "rainyDays": 5,
+      "snowDays": 0
+    }
+  ],
+  "ho-chi-minh-city": [
+    {
+      "tmax": 31.9,
+      "tmin": 22.7,
+      "rainyDays": 4.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 33.5,
+      "tmin": 23.5,
+      "rainyDays": 4.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 34.8,
+      "tmin": 24.5,
+      "rainyDays": 4.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 34.1,
+      "tmin": 25.7,
+      "rainyDays": 14.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 32.9,
+      "tmin": 25.9,
+      "rainyDays": 26.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.9,
+      "tmin": 25.3,
+      "rainyDays": 26,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.9,
+      "tmin": 25,
+      "rainyDays": 29.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.4,
+      "tmin": 24.9,
+      "rainyDays": 28.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.7,
+      "tmin": 24.6,
+      "rainyDays": 29.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.7,
+      "tmin": 24.3,
+      "rainyDays": 27.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.8,
+      "tmin": 23.9,
+      "rainyDays": 20,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.1,
+      "tmin": 23,
+      "rainyDays": 8.4,
+      "snowDays": 0
+    }
+  ],
+  "da-nang": [
+    {
+      "tmax": 23.4,
+      "tmin": 19.3,
+      "rainyDays": 19.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 24.5,
+      "tmin": 20.2,
+      "rainyDays": 14.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 26.9,
+      "tmin": 22.1,
+      "rainyDays": 12.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30,
+      "tmin": 24.4,
+      "rainyDays": 7.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.8,
+      "tmin": 26,
+      "rainyDays": 14.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 34.3,
+      "tmin": 27,
+      "rainyDays": 12.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 33.2,
+      "tmin": 26.5,
+      "rainyDays": 15.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 34.1,
+      "tmin": 26.7,
+      "rainyDays": 15,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.8,
+      "tmin": 25.4,
+      "rainyDays": 24,
+      "snowDays": 0
+    },
+    {
+      "tmax": 28.2,
+      "tmin": 24.1,
+      "rainyDays": 28,
+      "snowDays": 0
+    },
+    {
+      "tmax": 26.7,
+      "tmin": 22.9,
+      "rainyDays": 23,
+      "snowDays": 0
+    },
+    {
+      "tmax": 24.4,
+      "tmin": 21.1,
+      "rainyDays": 26.2,
+      "snowDays": 0
+    }
+  ],
+  "siem-reap": [
+    {
+      "tmax": 30.5,
+      "tmin": 20.3,
+      "rainyDays": 1.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 32.7,
+      "tmin": 22.5,
+      "rainyDays": 5,
+      "snowDays": 0
+    },
+    {
+      "tmax": 34.4,
+      "tmin": 24.5,
+      "rainyDays": 10,
+      "snowDays": 0
+    },
+    {
+      "tmax": 34.4,
+      "tmin": 25.4,
+      "rainyDays": 15.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 32.9,
+      "tmin": 25.5,
+      "rainyDays": 25,
+      "snowDays": 0
+    },
+    {
+      "tmax": 33.1,
+      "tmin": 25.5,
+      "rainyDays": 21.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.7,
+      "tmin": 25.1,
+      "rainyDays": 27.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 32.2,
+      "tmin": 25,
+      "rainyDays": 26.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.6,
+      "tmin": 24.3,
+      "rainyDays": 29.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.7,
+      "tmin": 23.6,
+      "rainyDays": 23.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.4,
+      "tmin": 22.7,
+      "rainyDays": 14,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30,
+      "tmin": 21.2,
+      "rainyDays": 4.4,
+      "snowDays": 0
+    }
+  ],
+  "cebu": [
+    {
+      "tmax": 29,
+      "tmin": 24.4,
+      "rainyDays": 22.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.2,
+      "tmin": 24.4,
+      "rainyDays": 19.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.1,
+      "tmin": 24.7,
+      "rainyDays": 19.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.3,
+      "tmin": 25.3,
+      "rainyDays": 19.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.2,
+      "tmin": 25.8,
+      "rainyDays": 25.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.4,
+      "tmin": 25.3,
+      "rainyDays": 26.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.1,
+      "tmin": 25.6,
+      "rainyDays": 27.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.4,
+      "tmin": 25.3,
+      "rainyDays": 27.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.2,
+      "tmin": 25.4,
+      "rainyDays": 26.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.1,
+      "tmin": 25,
+      "rainyDays": 29.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.1,
+      "tmin": 25,
+      "rainyDays": 27,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.5,
+      "tmin": 24.7,
+      "rainyDays": 26,
+      "snowDays": 0
+    }
+  ],
+  "el-nido": [
+    {
+      "tmax": 29.3,
+      "tmin": 25,
+      "rainyDays": 16.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.6,
+      "tmin": 25.1,
+      "rainyDays": 10.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.7,
+      "tmin": 25.4,
+      "rainyDays": 14.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.3,
+      "tmin": 26,
+      "rainyDays": 17.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.3,
+      "tmin": 26.2,
+      "rainyDays": 25,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.2,
+      "tmin": 25.7,
+      "rainyDays": 25,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.7,
+      "tmin": 25.6,
+      "rainyDays": 25.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.9,
+      "tmin": 25.5,
+      "rainyDays": 24,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.6,
+      "tmin": 25.3,
+      "rainyDays": 27.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.8,
+      "tmin": 25.2,
+      "rainyDays": 28,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.2,
+      "tmin": 25.4,
+      "rainyDays": 22.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.8,
+      "tmin": 25.4,
+      "rainyDays": 20,
+      "snowDays": 0
+    }
+  ],
+  "luang-prabang": [
+    {
+      "tmax": 27.7,
+      "tmin": 15.2,
+      "rainyDays": 4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.8,
+      "tmin": 17.2,
+      "rainyDays": 3.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 33.7,
+      "tmin": 20.3,
+      "rainyDays": 5.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 34.8,
+      "tmin": 22.4,
+      "rainyDays": 9.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 33.6,
+      "tmin": 23.9,
+      "rainyDays": 20.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 32.3,
+      "tmin": 24.4,
+      "rainyDays": 25.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.7,
+      "tmin": 24.2,
+      "rainyDays": 26.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.6,
+      "tmin": 23.7,
+      "rainyDays": 27.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.3,
+      "tmin": 23.5,
+      "rainyDays": 24.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.2,
+      "tmin": 21.9,
+      "rainyDays": 11.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.4,
+      "tmin": 19.5,
+      "rainyDays": 7,
+      "snowDays": 0
+    },
+    {
+      "tmax": 27.6,
+      "tmin": 16.5,
+      "rainyDays": 3,
+      "snowDays": 0
+    }
+  ],
+  "tokyo": [
+    {
+      "tmax": 9.4,
+      "tmin": -0.1,
+      "rainyDays": 4.6,
+      "snowDays": 1.6
+    },
+    {
+      "tmax": 10.9,
+      "tmin": 0.9,
+      "rainyDays": 6,
+      "snowDays": 3
+    },
+    {
+      "tmax": 15.4,
+      "tmin": 5.3,
+      "rainyDays": 12.2,
+      "snowDays": 2
+    },
+    {
+      "tmax": 19.6,
+      "tmin": 10.3,
+      "rainyDays": 12.2,
+      "snowDays": 0.2
+    },
+    {
+      "tmax": 22.9,
+      "tmin": 14.4,
+      "rainyDays": 14.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 27,
+      "tmin": 19.2,
+      "rainyDays": 14.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.9,
+      "tmin": 23.9,
+      "rainyDays": 14.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 32.6,
+      "tmin": 24.9,
+      "rainyDays": 14,
+      "snowDays": 0
+    },
+    {
+      "tmax": 28.8,
+      "tmin": 21.5,
+      "rainyDays": 13.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 22.1,
+      "tmin": 14.3,
+      "rainyDays": 12,
+      "snowDays": 0
+    },
+    {
+      "tmax": 17.4,
+      "tmin": 8.4,
+      "rainyDays": 7.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 11.8,
+      "tmin": 2.3,
+      "rainyDays": 6.2,
+      "snowDays": 0.8
+    }
+  ],
+  "kyoto": [
+    {
+      "tmax": 8.2,
+      "tmin": -1.2,
+      "rainyDays": 7.8,
+      "snowDays": 4.6
+    },
+    {
+      "tmax": 9.1,
+      "tmin": -0.3,
+      "rainyDays": 8,
+      "snowDays": 7.2
+    },
+    {
+      "tmax": 14.1,
+      "tmin": 3.4,
+      "rainyDays": 11.2,
+      "snowDays": 1.2
+    },
+    {
+      "tmax": 19.5,
+      "tmin": 8.5,
+      "rainyDays": 10.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 22.8,
+      "tmin": 12.6,
+      "rainyDays": 13,
+      "snowDays": 0
+    },
+    {
+      "tmax": 27,
+      "tmin": 17.9,
+      "rainyDays": 13.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.8,
+      "tmin": 23.2,
+      "rainyDays": 15.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 32.6,
+      "tmin": 24.2,
+      "rainyDays": 15.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.5,
+      "tmin": 21.3,
+      "rainyDays": 14.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 22.6,
+      "tmin": 13.6,
+      "rainyDays": 10.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 16.8,
+      "tmin": 7,
+      "rainyDays": 6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 10.7,
+      "tmin": 1.1,
+      "rainyDays": 6.6,
+      "snowDays": 2
+    }
+  ],
+  "okinawa": [
+    {
+      "tmax": 19.1,
+      "tmin": 15.3,
+      "rainyDays": 10,
+      "snowDays": 0
+    },
+    {
+      "tmax": 19.9,
+      "tmin": 15.9,
+      "rainyDays": 11.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 21.7,
+      "tmin": 17.5,
+      "rainyDays": 14.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 23.9,
+      "tmin": 19.6,
+      "rainyDays": 14,
+      "snowDays": 0
+    },
+    {
+      "tmax": 26,
+      "tmin": 22.1,
+      "rainyDays": 19.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 28.7,
+      "tmin": 25.1,
+      "rainyDays": 22.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.5,
+      "tmin": 26.8,
+      "rainyDays": 23.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.6,
+      "tmin": 26.7,
+      "rainyDays": 22.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.5,
+      "tmin": 26.2,
+      "rainyDays": 22.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 28.5,
+      "tmin": 24.3,
+      "rainyDays": 14.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 24.8,
+      "tmin": 20.9,
+      "rainyDays": 11.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 21.1,
+      "tmin": 17.2,
+      "rainyDays": 10.4,
+      "snowDays": 0
+    }
+  ],
+  "seoul": [
+    {
+      "tmax": 1.9,
+      "tmin": -7,
+      "rainyDays": 4.4,
+      "snowDays": 7.6
+    },
+    {
+      "tmax": 4.9,
+      "tmin": -5,
+      "rainyDays": 4.2,
+      "snowDays": 4.2
+    },
+    {
+      "tmax": 12.1,
+      "tmin": 0.5,
+      "rainyDays": 7.2,
+      "snowDays": 3.2
+    },
+    {
+      "tmax": 18.3,
+      "tmin": 6.9,
+      "rainyDays": 6.8,
+      "snowDays": 0.6
+    },
+    {
+      "tmax": 22.1,
+      "tmin": 11.5,
+      "rainyDays": 9,
+      "snowDays": 0
+    },
+    {
+      "tmax": 27,
+      "tmin": 17.9,
+      "rainyDays": 12.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30,
+      "tmin": 22.9,
+      "rainyDays": 18.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.5,
+      "tmin": 22.6,
+      "rainyDays": 18.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 26.1,
+      "tmin": 18.2,
+      "rainyDays": 10.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 18.8,
+      "tmin": 9.8,
+      "rainyDays": 8.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 11.9,
+      "tmin": 2.2,
+      "rainyDays": 5.8,
+      "snowDays": 1.2
+    },
+    {
+      "tmax": 2.9,
+      "tmin": -5.5,
+      "rainyDays": 4.6,
+      "snowDays": 4.8
+    }
+  ],
+  "busan": [
+    {
+      "tmax": 6.6,
+      "tmin": -3.6,
+      "rainyDays": 3.2,
+      "snowDays": 0.8
+    },
+    {
+      "tmax": 8.6,
+      "tmin": -1.3,
+      "rainyDays": 5.6,
+      "snowDays": 0.8
+    },
+    {
+      "tmax": 14.1,
+      "tmin": 3.6,
+      "rainyDays": 9,
+      "snowDays": 0.2
+    },
+    {
+      "tmax": 18.5,
+      "tmin": 8.6,
+      "rainyDays": 7.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 22.2,
+      "tmin": 12.6,
+      "rainyDays": 9.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 26,
+      "tmin": 18.3,
+      "rainyDays": 11.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.5,
+      "tmin": 23.1,
+      "rainyDays": 16.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.2,
+      "tmin": 23.6,
+      "rainyDays": 18.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 26.7,
+      "tmin": 20.1,
+      "rainyDays": 13.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 21.4,
+      "tmin": 12.6,
+      "rainyDays": 7.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 15.6,
+      "tmin": 5,
+      "rainyDays": 3.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 7.9,
+      "tmin": -2,
+      "rainyDays": 2.8,
+      "snowDays": 0.8
+    }
+  ],
+  "taipei": [
+    {
+      "tmax": 18.6,
+      "tmin": 12.6,
+      "rainyDays": 10,
+      "snowDays": 0
+    },
+    {
+      "tmax": 19.9,
+      "tmin": 13.7,
+      "rainyDays": 12.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 23,
+      "tmin": 15,
+      "rainyDays": 11.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 25.9,
+      "tmin": 18.4,
+      "rainyDays": 12.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 28.5,
+      "tmin": 21.3,
+      "rainyDays": 18,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.4,
+      "tmin": 24.1,
+      "rainyDays": 20.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 33.1,
+      "tmin": 25.3,
+      "rainyDays": 18.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 33.1,
+      "tmin": 25.2,
+      "rainyDays": 19.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.7,
+      "tmin": 24.3,
+      "rainyDays": 15.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 27.9,
+      "tmin": 22.3,
+      "rainyDays": 15.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 24.5,
+      "tmin": 18.9,
+      "rainyDays": 11.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 20,
+      "tmin": 14.7,
+      "rainyDays": 13.8,
+      "snowDays": 0
+    }
+  ],
+  "hong-kong": [
+    {
+      "tmax": 19,
+      "tmin": 12.7,
+      "rainyDays": 4.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 20.1,
+      "tmin": 13.9,
+      "rainyDays": 7.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 22.7,
+      "tmin": 17.3,
+      "rainyDays": 12.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 25.4,
+      "tmin": 20.6,
+      "rainyDays": 16.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 27.4,
+      "tmin": 23.4,
+      "rainyDays": 22.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29,
+      "tmin": 25.5,
+      "rainyDays": 28.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.5,
+      "tmin": 26.4,
+      "rainyDays": 25.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.8,
+      "tmin": 25.8,
+      "rainyDays": 27,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.9,
+      "tmin": 25.2,
+      "rainyDays": 21.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 27.7,
+      "tmin": 22.3,
+      "rainyDays": 11.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 24.6,
+      "tmin": 18.7,
+      "rainyDays": 7.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 20.6,
+      "tmin": 13.6,
+      "rainyDays": 3.8,
+      "snowDays": 0
+    }
+  ],
+  "shanghai": [
+    {
+      "tmax": 10,
+      "tmin": 1.1,
+      "rainyDays": 5.4,
+      "snowDays": 0.6
+    },
+    {
+      "tmax": 10.5,
+      "tmin": 2.9,
+      "rainyDays": 9.2,
+      "snowDays": 1
+    },
+    {
+      "tmax": 16.5,
+      "tmin": 7.3,
+      "rainyDays": 9.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 21.5,
+      "tmin": 11.9,
+      "rainyDays": 9.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 25.4,
+      "tmin": 16.2,
+      "rainyDays": 10.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 28.6,
+      "tmin": 21.2,
+      "rainyDays": 17.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 33,
+      "tmin": 26,
+      "rainyDays": 17.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 33.9,
+      "tmin": 26.1,
+      "rainyDays": 14.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.5,
+      "tmin": 22.9,
+      "rainyDays": 15.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 23.7,
+      "tmin": 16.8,
+      "rainyDays": 7.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 18.3,
+      "tmin": 10.1,
+      "rainyDays": 7.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 11.3,
+      "tmin": 3,
+      "rainyDays": 3.8,
+      "snowDays": 0.2
+    }
+  ],
+  "beijing": [
+    {
+      "tmax": 2.3,
+      "tmin": -6.7,
+      "rainyDays": 0.6,
+      "snowDays": 2.6
+    },
+    {
+      "tmax": 5.9,
+      "tmin": -4.8,
+      "rainyDays": 1.8,
+      "snowDays": 2
+    },
+    {
+      "tmax": 15,
+      "tmin": 1.7,
+      "rainyDays": 3.8,
+      "snowDays": 1.6
+    },
+    {
+      "tmax": 22.2,
+      "tmin": 8.9,
+      "rainyDays": 3.2,
+      "snowDays": 0.2
+    },
+    {
+      "tmax": 27.4,
+      "tmin": 14.3,
+      "rainyDays": 5.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 33,
+      "tmin": 20.6,
+      "rainyDays": 6.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 32,
+      "tmin": 23,
+      "rainyDays": 15.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.8,
+      "tmin": 21.6,
+      "rainyDays": 12.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 26.7,
+      "tmin": 16.9,
+      "rainyDays": 5.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 18.1,
+      "tmin": 8.1,
+      "rainyDays": 5.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 10.7,
+      "tmin": 1.1,
+      "rainyDays": 2.4,
+      "snowDays": 0.8
+    },
+    {
+      "tmax": 2.8,
+      "tmin": -5.6,
+      "rainyDays": 1.2,
+      "snowDays": 2
+    }
+  ],
+  "chengdu": [
+    {
+      "tmax": 10.9,
+      "tmin": 3.3,
+      "rainyDays": 5.2,
+      "snowDays": 2
+    },
+    {
+      "tmax": 12.9,
+      "tmin": 5.5,
+      "rainyDays": 8.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 19,
+      "tmin": 9.9,
+      "rainyDays": 12.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 23.7,
+      "tmin": 14.1,
+      "rainyDays": 14.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 27.3,
+      "tmin": 17.9,
+      "rainyDays": 14,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.5,
+      "tmin": 21.4,
+      "rainyDays": 11.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.5,
+      "tmin": 23.2,
+      "rainyDays": 17.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 32.1,
+      "tmin": 23.7,
+      "rainyDays": 16.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 27.7,
+      "tmin": 20.4,
+      "rainyDays": 16,
+      "snowDays": 0
+    },
+    {
+      "tmax": 21.2,
+      "tmin": 15.4,
+      "rainyDays": 16,
+      "snowDays": 0
+    },
+    {
+      "tmax": 16.6,
+      "tmin": 9.9,
+      "rainyDays": 5.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 11.5,
+      "tmin": 4.4,
+      "rainyDays": 4.4,
+      "snowDays": 0.2
+    }
+  ],
+  "delhi": [
+    {
+      "tmax": 18.6,
+      "tmin": 7.7,
+      "rainyDays": 4.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 24.2,
+      "tmin": 11.5,
+      "rainyDays": 2.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.5,
+      "tmin": 16.8,
+      "rainyDays": 2.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 37.1,
+      "tmin": 22.2,
+      "rainyDays": 1.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 38.4,
+      "tmin": 25.4,
+      "rainyDays": 5.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 38.2,
+      "tmin": 27.4,
+      "rainyDays": 9.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 33.9,
+      "tmin": 26.6,
+      "rainyDays": 22.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 32.8,
+      "tmin": 26.1,
+      "rainyDays": 17.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 32.7,
+      "tmin": 24.9,
+      "rainyDays": 14.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31.2,
+      "tmin": 20.3,
+      "rainyDays": 3.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 26.9,
+      "tmin": 14.6,
+      "rainyDays": 1.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 21.6,
+      "tmin": 9.9,
+      "rainyDays": 1.8,
+      "snowDays": 0
+    }
+  ],
+  "kathmandu": [
+    {
+      "tmax": 17.5,
+      "tmin": 5,
+      "rainyDays": 2.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 19,
+      "tmin": 6.1,
+      "rainyDays": 5,
+      "snowDays": 0
+    },
+    {
+      "tmax": 23.1,
+      "tmin": 10.9,
+      "rainyDays": 9.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 26.5,
+      "tmin": 14.4,
+      "rainyDays": 7.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 25.8,
+      "tmin": 16.1,
+      "rainyDays": 24.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 27.1,
+      "tmin": 19,
+      "rainyDays": 26,
+      "snowDays": 0
+    },
+    {
+      "tmax": 27,
+      "tmin": 20.2,
+      "rainyDays": 31,
+      "snowDays": 0
+    },
+    {
+      "tmax": 26.6,
+      "tmin": 19.7,
+      "rainyDays": 30.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 26.4,
+      "tmin": 18.5,
+      "rainyDays": 29.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 23.9,
+      "tmin": 14.8,
+      "rainyDays": 16,
+      "snowDays": 0
+    },
+    {
+      "tmax": 21,
+      "tmin": 9.7,
+      "rainyDays": 3.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 18.3,
+      "tmin": 6,
+      "rainyDays": 1.4,
+      "snowDays": 0
+    }
+  ],
+  "kandy": [
+    {
+      "tmax": 27.2,
+      "tmin": 19.9,
+      "rainyDays": 12.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.1,
+      "tmin": 19.8,
+      "rainyDays": 7.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.7,
+      "tmin": 20.3,
+      "rainyDays": 13.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.6,
+      "tmin": 20.8,
+      "rainyDays": 22.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 28.4,
+      "tmin": 21.8,
+      "rainyDays": 27.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 27.8,
+      "tmin": 21.5,
+      "rainyDays": 22.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 27.4,
+      "tmin": 21.6,
+      "rainyDays": 24.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 27.9,
+      "tmin": 21,
+      "rainyDays": 21.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 27.8,
+      "tmin": 20.9,
+      "rainyDays": 25.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 27.4,
+      "tmin": 20.4,
+      "rainyDays": 26.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 27,
+      "tmin": 20.1,
+      "rainyDays": 25.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 27.3,
+      "tmin": 20,
+      "rainyDays": 18.6,
+      "snowDays": 0
+    }
+  ],
+  "male": [
+    {
+      "tmax": 27.9,
+      "tmin": 26.3,
+      "rainyDays": 14.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 28.3,
+      "tmin": 26.8,
+      "rainyDays": 5.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 28.7,
+      "tmin": 26.8,
+      "rainyDays": 14,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.3,
+      "tmin": 27.2,
+      "rainyDays": 18,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.3,
+      "tmin": 27.1,
+      "rainyDays": 23,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.1,
+      "tmin": 27.4,
+      "rainyDays": 12,
+      "snowDays": 0
+    },
+    {
+      "tmax": 28.9,
+      "tmin": 26.8,
+      "rainyDays": 18.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 28.6,
+      "tmin": 26.7,
+      "rainyDays": 17,
+      "snowDays": 0
+    },
+    {
+      "tmax": 28.5,
+      "tmin": 26.5,
+      "rainyDays": 17.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 28.6,
+      "tmin": 26.6,
+      "rainyDays": 18.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 28.2,
+      "tmin": 26.3,
+      "rainyDays": 18.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 28.3,
+      "tmin": 26.3,
+      "rainyDays": 18.4,
+      "snowDays": 0
+    }
+  ],
+  "perth": [
+    {
+      "tmax": 31,
+      "tmin": 19.7,
+      "rainyDays": 0.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.8,
+      "tmin": 19.3,
+      "rainyDays": 1.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29,
+      "tmin": 18.3,
+      "rainyDays": 4.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 25.1,
+      "tmin": 15,
+      "rainyDays": 6.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 22.1,
+      "tmin": 12.8,
+      "rainyDays": 9.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 17.9,
+      "tmin": 10.4,
+      "rainyDays": 14.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 17.4,
+      "tmin": 10.4,
+      "rainyDays": 17.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 17.9,
+      "tmin": 10,
+      "rainyDays": 13.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 19.7,
+      "tmin": 11,
+      "rainyDays": 8.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 21.4,
+      "tmin": 11.9,
+      "rainyDays": 7.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 25.2,
+      "tmin": 14.8,
+      "rainyDays": 4.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29,
+      "tmin": 18,
+      "rainyDays": 1.8,
+      "snowDays": 0
+    }
+  ],
+  "sapporo": [
+    {
+      "tmax": -2.5,
+      "tmin": -10.7,
+      "rainyDays": 15.2,
+      "snowDays": 24.8
+    },
+    {
+      "tmax": -1.3,
+      "tmin": -9.4,
+      "rainyDays": 16.6,
+      "snowDays": 23.4
+    },
+    {
+      "tmax": 4.2,
+      "tmin": -5.1,
+      "rainyDays": 13.6,
+      "snowDays": 16.2
+    },
+    {
+      "tmax": 12.4,
+      "tmin": 2.2,
+      "rainyDays": 12,
+      "snowDays": 3.4
+    },
+    {
+      "tmax": 17.2,
+      "tmin": 7.5,
+      "rainyDays": 14.6,
+      "snowDays": 0.2
+    },
+    {
+      "tmax": 22,
+      "tmin": 12.9,
+      "rainyDays": 12.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 26.8,
+      "tmin": 18.6,
+      "rainyDays": 12.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 26.7,
+      "tmin": 19.2,
+      "rainyDays": 17,
+      "snowDays": 0
+    },
+    {
+      "tmax": 22.9,
+      "tmin": 13.8,
+      "rainyDays": 11.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 15.9,
+      "tmin": 6.3,
+      "rainyDays": 13,
+      "snowDays": 0.6
+    },
+    {
+      "tmax": 9.1,
+      "tmin": 0.2,
+      "rainyDays": 14.4,
+      "snowDays": 8.8
+    },
+    {
+      "tmax": 0.5,
+      "tmin": -7.5,
+      "rainyDays": 14.2,
+      "snowDays": 20.6
+    }
+  ],
+  "sydney": [
+    {
+      "tmax": 25.7,
+      "tmin": 18.8,
+      "rainyDays": 15.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 25.7,
+      "tmin": 18.8,
+      "rainyDays": 15.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 24.9,
+      "tmin": 17.9,
+      "rainyDays": 16.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 22.3,
+      "tmin": 14,
+      "rainyDays": 12,
+      "snowDays": 0
+    },
+    {
+      "tmax": 19.2,
+      "tmin": 11.2,
+      "rainyDays": 12,
+      "snowDays": 0
+    },
+    {
+      "tmax": 16.7,
+      "tmin": 7.9,
+      "rainyDays": 7.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 16.7,
+      "tmin": 8.2,
+      "rainyDays": 9,
+      "snowDays": 0
+    },
+    {
+      "tmax": 18.6,
+      "tmin": 9.2,
+      "rainyDays": 9,
+      "snowDays": 0
+    },
+    {
+      "tmax": 21.4,
+      "tmin": 10.7,
+      "rainyDays": 7.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 23.1,
+      "tmin": 13.1,
+      "rainyDays": 11.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 23.6,
+      "tmin": 15.4,
+      "rainyDays": 13.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 25.5,
+      "tmin": 17.2,
+      "rainyDays": 10.4,
+      "snowDays": 0
+    }
+  ],
+  "melbourne": [
+    {
+      "tmax": 26.2,
+      "tmin": 15.4,
+      "rainyDays": 8.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 25.7,
+      "tmin": 14.5,
+      "rainyDays": 6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 23.9,
+      "tmin": 13.8,
+      "rainyDays": 8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 20.2,
+      "tmin": 11.1,
+      "rainyDays": 9.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 16.4,
+      "tmin": 8.1,
+      "rainyDays": 10.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 13.6,
+      "tmin": 6.9,
+      "rainyDays": 12.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 13.2,
+      "tmin": 6.4,
+      "rainyDays": 13,
+      "snowDays": 0
+    },
+    {
+      "tmax": 15.2,
+      "tmin": 7.2,
+      "rainyDays": 10.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 17.2,
+      "tmin": 8.3,
+      "rainyDays": 12.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 19,
+      "tmin": 9.1,
+      "rainyDays": 14.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 20.6,
+      "tmin": 11.2,
+      "rainyDays": 13.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 23.9,
+      "tmin": 12.7,
+      "rainyDays": 8.8,
+      "snowDays": 0
+    }
+  ],
+  "dubai": [
+    {
+      "tmax": 24,
+      "tmin": 15.6,
+      "rainyDays": 2.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 25.1,
+      "tmin": 17.2,
+      "rainyDays": 1.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 28.9,
+      "tmin": 19.3,
+      "rainyDays": 0.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 32.4,
+      "tmin": 21.7,
+      "rainyDays": 0.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 36.4,
+      "tmin": 25.3,
+      "rainyDays": 0.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 39.4,
+      "tmin": 28.3,
+      "rainyDays": 0,
+      "snowDays": 0
+    },
+    {
+      "tmax": 40.6,
+      "tmin": 31.1,
+      "rainyDays": 0.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 41,
+      "tmin": 30.7,
+      "rainyDays": 0,
+      "snowDays": 0
+    },
+    {
+      "tmax": 38.8,
+      "tmin": 28.5,
+      "rainyDays": 0,
+      "snowDays": 0
+    },
+    {
+      "tmax": 35.1,
+      "tmin": 25.6,
+      "rainyDays": 0.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 31,
+      "tmin": 21.8,
+      "rainyDays": 0.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 26.7,
+      "tmin": 18.1,
+      "rainyDays": 1.6,
+      "snowDays": 0
+    }
+  ],
+  "queenstown": [
+    {
+      "tmax": 21.7,
+      "tmin": 12.2,
+      "rainyDays": 10.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 21.3,
+      "tmin": 12.2,
+      "rainyDays": 8.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 18.6,
+      "tmin": 10.3,
+      "rainyDays": 10.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 15.8,
+      "tmin": 8.1,
+      "rainyDays": 11.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 12,
+      "tmin": 5.6,
+      "rainyDays": 13,
+      "snowDays": 0
+    },
+    {
+      "tmax": 7.9,
+      "tmin": 2.9,
+      "rainyDays": 11.8,
+      "snowDays": 1
+    },
+    {
+      "tmax": 7.1,
+      "tmin": 1.7,
+      "rainyDays": 11.6,
+      "snowDays": 0.6
+    },
+    {
+      "tmax": 8.5,
+      "tmin": 1.9,
+      "rainyDays": 13,
+      "snowDays": 0.6
+    },
+    {
+      "tmax": 10.5,
+      "tmin": 3,
+      "rainyDays": 16.8,
+      "snowDays": 1
+    },
+    {
+      "tmax": 13.5,
+      "tmin": 4.8,
+      "rainyDays": 15.6,
+      "snowDays": 0.6
+    },
+    {
+      "tmax": 17.5,
+      "tmin": 7.9,
+      "rainyDays": 13.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 19.7,
+      "tmin": 10.6,
+      "rainyDays": 15.8,
+      "snowDays": 0
+    }
+  ],
+  "queenstown@ski": [
+    {
+      "tmax": 14.3,
+      "tmin": 3.6,
+      "rainyDays": 11.2,
+      "snowDays": 0.2
+    },
+    {
+      "tmax": 13.9,
+      "tmin": 3.3,
+      "rainyDays": 10,
+      "snowDays": 0.2
+    },
+    {
+      "tmax": 11.4,
+      "tmin": 1.1,
+      "rainyDays": 10.8,
+      "snowDays": 1.6
+    },
+    {
+      "tmax": 8.6,
+      "tmin": -1.4,
+      "rainyDays": 10.6,
+      "snowDays": 1.2
+    },
+    {
+      "tmax": 4.7,
+      "tmin": -4,
+      "rainyDays": 12.8,
+      "snowDays": 3.6
+    },
+    {
+      "tmax": 0.5,
+      "tmin": -6.5,
+      "rainyDays": 12,
+      "snowDays": 6.8
+    },
+    {
+      "tmax": -0.8,
+      "tmin": -8.2,
+      "rainyDays": 10.6,
+      "snowDays": 9.2
+    },
+    {
+      "tmax": 0.4,
+      "tmin": -7.8,
+      "rainyDays": 13.4,
+      "snowDays": 10.6
+    },
+    {
+      "tmax": 2.5,
+      "tmin": -6.7,
+      "rainyDays": 17.6,
+      "snowDays": 12.6
+    },
+    {
+      "tmax": 5.6,
+      "tmin": -4.5,
+      "rainyDays": 15.2,
+      "snowDays": 7.6
+    },
+    {
+      "tmax": 9.9,
+      "tmin": -0.6,
+      "rainyDays": 14.6,
+      "snowDays": 2
+    },
+    {
+      "tmax": 12.3,
+      "tmin": 2.4,
+      "rainyDays": 17.8,
+      "snowDays": 0.6
+    }
+  ],
+  "london": [
+    {
+      "tmax": 7.4,
+      "tmin": 1.4,
+      "rainyDays": 11.6,
+      "snowDays": 2.4
+    },
+    {
+      "tmax": 9.6,
+      "tmin": 3.3,
+      "rainyDays": 11.2,
+      "snowDays": 1
+    },
+    {
+      "tmax": 11.8,
+      "tmin": 4.1,
+      "rainyDays": 12.4,
+      "snowDays": 1.4
+    },
+    {
+      "tmax": 14.1,
+      "tmin": 4.8,
+      "rainyDays": 8.4,
+      "snowDays": 1.2
+    },
+    {
+      "tmax": 17.8,
+      "tmin": 8.6,
+      "rainyDays": 12.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 22,
+      "tmin": 12,
+      "rainyDays": 9,
+      "snowDays": 0
+    },
+    {
+      "tmax": 23,
+      "tmin": 14.1,
+      "rainyDays": 10.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 22.8,
+      "tmin": 13.8,
+      "rainyDays": 7,
+      "snowDays": 0
+    },
+    {
+      "tmax": 20.2,
+      "tmin": 12,
+      "rainyDays": 12.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 16.2,
+      "tmin": 9.4,
+      "rainyDays": 13.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 11.3,
+      "tmin": 5.6,
+      "rainyDays": 12,
+      "snowDays": 0.8
+    },
+    {
+      "tmax": 9.2,
+      "tmin": 4.4,
+      "rainyDays": 11.2,
+      "snowDays": 1.4
+    }
+  ],
+  "paris": [
+    {
+      "tmax": 7.2,
+      "tmin": 1.5,
+      "rainyDays": 12.8,
+      "snowDays": 3.4
+    },
+    {
+      "tmax": 10,
+      "tmin": 3,
+      "rainyDays": 9.4,
+      "snowDays": 1
+    },
+    {
+      "tmax": 13.1,
+      "tmin": 4,
+      "rainyDays": 13,
+      "snowDays": 0.8
+    },
+    {
+      "tmax": 15.6,
+      "tmin": 5.6,
+      "rainyDays": 10,
+      "snowDays": 1
+    },
+    {
+      "tmax": 19.5,
+      "tmin": 9.7,
+      "rainyDays": 13.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 24.4,
+      "tmin": 13.9,
+      "rainyDays": 12,
+      "snowDays": 0
+    },
+    {
+      "tmax": 25.1,
+      "tmin": 15.1,
+      "rainyDays": 11.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 25.3,
+      "tmin": 15.1,
+      "rainyDays": 9.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 21.7,
+      "tmin": 12.5,
+      "rainyDays": 11.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 17.7,
+      "tmin": 9.6,
+      "rainyDays": 13,
+      "snowDays": 0
+    },
+    {
+      "tmax": 11.3,
+      "tmin": 5.4,
+      "rainyDays": 11.8,
+      "snowDays": 1.8
+    },
+    {
+      "tmax": 8.7,
+      "tmin": 3.7,
+      "rainyDays": 12.6,
+      "snowDays": 2.4
+    }
+  ],
+  "rome": [
+    {
+      "tmax": 12.9,
+      "tmin": 4.5,
+      "rainyDays": 10.2,
+      "snowDays": 0.2
+    },
+    {
+      "tmax": 15,
+      "tmin": 5,
+      "rainyDays": 7,
+      "snowDays": 0.2
+    },
+    {
+      "tmax": 16.7,
+      "tmin": 6.6,
+      "rainyDays": 10,
+      "snowDays": 0
+    },
+    {
+      "tmax": 19.4,
+      "tmin": 8.6,
+      "rainyDays": 10.8,
+      "snowDays": 0.2
+    },
+    {
+      "tmax": 23.9,
+      "tmin": 13.3,
+      "rainyDays": 11.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.9,
+      "tmin": 18.6,
+      "rainyDays": 5.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 34,
+      "tmin": 21.6,
+      "rainyDays": 3.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 33,
+      "tmin": 21.3,
+      "rainyDays": 6.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 28,
+      "tmin": 17.4,
+      "rainyDays": 8.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 23.5,
+      "tmin": 13.6,
+      "rainyDays": 10,
+      "snowDays": 0
+    },
+    {
+      "tmax": 17.6,
+      "tmin": 8.9,
+      "rainyDays": 12.4,
+      "snowDays": 0.2
+    },
+    {
+      "tmax": 14,
+      "tmin": 5.7,
+      "rainyDays": 9.8,
+      "snowDays": 0
+    }
+  ],
+  "barcelona": [
+    {
+      "tmax": 14,
+      "tmin": 4.5,
+      "rainyDays": 3.6,
+      "snowDays": 0.2
+    },
+    {
+      "tmax": 15.3,
+      "tmin": 6.2,
+      "rainyDays": 6,
+      "snowDays": 0.6
+    },
+    {
+      "tmax": 16.1,
+      "tmin": 8.3,
+      "rainyDays": 9.8,
+      "snowDays": 0.2
+    },
+    {
+      "tmax": 18.2,
+      "tmin": 9.7,
+      "rainyDays": 7,
+      "snowDays": 0.2
+    },
+    {
+      "tmax": 21.5,
+      "tmin": 13.5,
+      "rainyDays": 9,
+      "snowDays": 0
+    },
+    {
+      "tmax": 26.9,
+      "tmin": 19.4,
+      "rainyDays": 6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 28.9,
+      "tmin": 21.3,
+      "rainyDays": 6.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.3,
+      "tmin": 21.6,
+      "rainyDays": 5.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 25.7,
+      "tmin": 18,
+      "rainyDays": 10.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 22.7,
+      "tmin": 15.1,
+      "rainyDays": 9,
+      "snowDays": 0
+    },
+    {
+      "tmax": 18.1,
+      "tmin": 9.7,
+      "rainyDays": 7.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 15.5,
+      "tmin": 6.1,
+      "rainyDays": 6.4,
+      "snowDays": 0
+    }
+  ],
+  "interlaken": [
+    {
+      "tmax": 6.4,
+      "tmin": 0.7,
+      "rainyDays": 16.4,
+      "snowDays": 6.4
+    },
+    {
+      "tmax": 9.6,
+      "tmin": 2.3,
+      "rainyDays": 10.8,
+      "snowDays": 1.8
+    },
+    {
+      "tmax": 12,
+      "tmin": 3.3,
+      "rainyDays": 13.2,
+      "snowDays": 1.2
+    },
+    {
+      "tmax": 14.1,
+      "tmin": 4.8,
+      "rainyDays": 15.4,
+      "snowDays": 1.2
+    },
+    {
+      "tmax": 17.8,
+      "tmin": 8.8,
+      "rainyDays": 21.6,
+      "snowDays": 0
+    },
+    {
+      "tmax": 24.1,
+      "tmin": 13.9,
+      "rainyDays": 15.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 24.4,
+      "tmin": 15.5,
+      "rainyDays": 18.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 24.8,
+      "tmin": 16,
+      "rainyDays": 13.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 20.6,
+      "tmin": 13.3,
+      "rainyDays": 15.4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 18.1,
+      "tmin": 10.2,
+      "rainyDays": 12.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 10.9,
+      "tmin": 4.8,
+      "rainyDays": 15.8,
+      "snowDays": 2.4
+    },
+    {
+      "tmax": 8.6,
+      "tmin": 2.5,
+      "rainyDays": 13.8,
+      "snowDays": 2.6
+    }
+  ],
+  "interlaken@ski": [
+    {
+      "tmax": -2.8,
+      "tmin": -10.1,
+      "rainyDays": 14.8,
+      "snowDays": 18.6
+    },
+    {
+      "tmax": 0,
+      "tmin": -8.7,
+      "rainyDays": 11.6,
+      "snowDays": 14.8
+    },
+    {
+      "tmax": 0.3,
+      "tmin": -7.8,
+      "rainyDays": 12.8,
+      "snowDays": 17.8
+    },
+    {
+      "tmax": 2,
+      "tmin": -6,
+      "rainyDays": 12.8,
+      "snowDays": 16.8
+    },
+    {
+      "tmax": 6.4,
+      "tmin": -1.5,
+      "rainyDays": 20.6,
+      "snowDays": 15.2
+    },
+    {
+      "tmax": 13.7,
+      "tmin": 4,
+      "rainyDays": 18.4,
+      "snowDays": 1
+    },
+    {
+      "tmax": 14.4,
+      "tmin": 5.2,
+      "rainyDays": 23.4,
+      "snowDays": 1.2
+    },
+    {
+      "tmax": 14.6,
+      "tmin": 5.1,
+      "rainyDays": 17.2,
+      "snowDays": 1.4
+    },
+    {
+      "tmax": 10.8,
+      "tmin": 1.7,
+      "rainyDays": 15.8,
+      "snowDays": 5.8
+    },
+    {
+      "tmax": 7.8,
+      "tmin": -0.8,
+      "rainyDays": 12.8,
+      "snowDays": 7.6
+    },
+    {
+      "tmax": 1,
+      "tmin": -7.3,
+      "rainyDays": 14,
+      "snowDays": 17.6
+    },
+    {
+      "tmax": -0.8,
+      "tmin": -8.5,
+      "rainyDays": 14.2,
+      "snowDays": 16
+    }
+  ],
+  "istanbul": [
+    {
+      "tmax": 10.5,
+      "tmin": 4.6,
+      "rainyDays": 11.8,
+      "snowDays": 4.4
+    },
+    {
+      "tmax": 10.1,
+      "tmin": 3.6,
+      "rainyDays": 10.2,
+      "snowDays": 4.6
+    },
+    {
+      "tmax": 12.4,
+      "tmin": 4.8,
+      "rainyDays": 13.4,
+      "snowDays": 3
+    },
+    {
+      "tmax": 16.8,
+      "tmin": 8.6,
+      "rainyDays": 10.2,
+      "snowDays": 0.2
+    },
+    {
+      "tmax": 21.4,
+      "tmin": 12.4,
+      "rainyDays": 8.8,
+      "snowDays": 0
+    },
+    {
+      "tmax": 26.7,
+      "tmin": 17.8,
+      "rainyDays": 6.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 30.2,
+      "tmin": 20.8,
+      "rainyDays": 4,
+      "snowDays": 0
+    },
+    {
+      "tmax": 29.9,
+      "tmin": 21.4,
+      "rainyDays": 4.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 25.5,
+      "tmin": 17.6,
+      "rainyDays": 7.2,
+      "snowDays": 0
+    },
+    {
+      "tmax": 20.1,
+      "tmin": 13.2,
+      "rainyDays": 7,
+      "snowDays": 0
+    },
+    {
+      "tmax": 16.8,
+      "tmin": 10.2,
+      "rainyDays": 9.4,
+      "snowDays": 0.4
+    },
+    {
+      "tmax": 12.4,
+      "tmin": 6.9,
+      "rainyDays": 13,
+      "snowDays": 0.4
+    }
+  ]
+}

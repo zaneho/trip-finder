@@ -32,11 +32,11 @@
   {"id": "sydney", "name": "Sydney", "country": "AU", "lat": -33.8678, "lon": 151.21, "wikidata": "Q3130", "region": "AU-NSW"},
   {"id": "melbourne", "name": "Melbourne", "country": "AU", "lat": -37.8142, "lon": 144.9631, "wikidata": "Q3141", "region": "AU-VIC"},
   {"id": "dubai", "name": "Dubai", "country": "AE", "lat": 25.2697, "lon": 55.3094, "wikidata": "Q612"},
-  {"id": "queenstown", "name": "Queenstown", "country": "NZ", "lat": -45.0311, "lon": 168.6625, "wikidata": "Q613602"},
+  {"id": "queenstown", "name": "Queenstown", "country": "NZ", "lat": -45.0311, "lon": 168.6625, "wikidata": "Q613602", "skiPoint": {"lat": -44.9206, "lon": 168.736, "name": "Coronet Peak"}},
   {"id": "london", "name": "London", "country": "GB", "lat": 51.5072, "lon": -0.1275, "wikidata": "Q84", "region": "GB-ENG"},
   {"id": "paris", "name": "Paris", "country": "FR", "lat": 48.8567, "lon": 2.3522, "wikidata": "Q90"},
   {"id": "rome", "name": "Rome", "country": "IT", "lat": 41.8931, "lon": 12.4828, "wikidata": "Q220"},
   {"id": "barcelona", "name": "Barcelona", "country": "ES", "lat": 41.3825, "lon": 2.1769, "wikidata": "Q1492", "region": "ES-CT"},
-  {"id": "interlaken", "name": "Interlaken", "country": "CH", "lat": 46.6872, "lon": 7.8649, "wikidata": "Q68103", "region": "CH-BE"},
+  {"id": "interlaken", "name": "Interlaken", "country": "CH", "lat": 46.6872, "lon": 7.8649, "wikidata": "Q68103", "region": "CH-BE", "skiPoint": {"lat": 46.659, "lon": 8.054, "name": "Grindelwald-First"}},
   {"id": "istanbul", "name": "Istanbul", "country": "TR", "lat": 41.01, "lon": 28.9603, "wikidata": "Q406"}
 ]

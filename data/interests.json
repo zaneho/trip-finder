@@ -1,0 +1,242 @@
+{
+  "bangkok": {
+    "unesco": 3,
+    "parks": 4,
+    "ski": 0,
+    "beaches": 67
+  },
+  "chiang-mai": {
+    "unesco": 0,
+    "parks": 30,
+    "ski": 0,
+    "beaches": 1
+  },
+  "phuket": {
+    "unesco": 0,
+    "parks": 13,
+    "ski": 0,
+    "beaches": 59
+  },
+  "kuala-lumpur": {
+    "unesco": 1,
+    "parks": 1,
+    "ski": 0,
+    "beaches": 13
+  },
+  "penang": {
+    "unesco": 1,
+    "parks": 6,
+    "ski": 0,
+    "beaches": 32
+  },
+  "bali": {
+    "unesco": 3,
+    "parks": 4,
+    "ski": 0,
+    "beaches": 45
+  },
+  "yogyakarta": {
+    "unesco": 4,
+    "parks": 2,
+    "ski": 0,
+    "beaches": 38
+  },
+  "hanoi": {
+    "unesco": 5,
+    "parks": 5,
+    "ski": 0,
+    "beaches": 2
+  },
+  "ho-chi-minh-city": {
+    "unesco": 0,
+    "parks": 3,
+    "ski": 0,
+    "beaches": 5
+  },
+  "da-nang": {
+    "unesco": 3,
+    "parks": 2,
+    "ski": 0,
+    "beaches": 5
+  },
+  "siem-reap": {
+    "unesco": 4,
+    "parks": 1,
+    "ski": 0,
+    "beaches": 0
+  },
+  "cebu": {
+    "unesco": 0,
+    "parks": 3,
+    "ski": 0,
+    "beaches": 3
+  },
+  "el-nido": {
+    "unesco": 1,
+    "parks": 2,
+    "ski": 0,
+    "beaches": 65
+  },
+  "luang-prabang": {
+    "unesco": 2,
+    "parks": 2,
+    "ski": 0,
+    "beaches": 0
+  },
+  "tokyo": {
+    "unesco": 4,
+    "parks": 6,
+    "ski": 56,
+    "beaches": 17
+  },
+  "kyoto": {
+    "unesco": 8,
+    "parks": 3,
+    "ski": 41,
+    "beaches": 11
+  },
+  "okinawa": {
+    "unesco": 2,
+    "parks": 2,
+    "ski": 0,
+    "beaches": 7
+  },
+  "seoul": {
+    "unesco": 8,
+    "parks": 9,
+    "ski": 6,
+    "beaches": 15
+  },
+  "busan": {
+    "unesco": 6,
+    "parks": 6,
+    "ski": 2,
+    "beaches": 9
+  },
+  "taipei": {
+    "unesco": 0,
+    "parks": 3,
+    "ski": 0,
+    "beaches": 22
+  },
+  "hong-kong": {
+    "unesco": 22,
+    "parks": 0,
+    "ski": 0,
+    "beaches": 7
+  },
+  "shanghai": {
+    "unesco": 2,
+    "parks": 0,
+    "ski": 0,
+    "beaches": 0
+  },
+  "beijing": {
+    "unesco": 5,
+    "parks": 2,
+    "ski": 3,
+    "beaches": 0
+  },
+  "chengdu": {
+    "unesco": 3,
+    "parks": 0,
+    "ski": 0,
+    "beaches": 0
+  },
+  "delhi": {
+    "unesco": 7,
+    "parks": 1,
+    "ski": 0,
+    "beaches": 0
+  },
+  "kathmandu": {
+    "unesco": 3,
+    "parks": 6,
+    "ski": 0,
+    "beaches": 0
+  },
+  "kandy": {
+    "unesco": 8,
+    "parks": 21,
+    "ski": 0,
+    "beaches": 15
+  },
+  "male": {
+    "unesco": 0,
+    "parks": 0,
+    "ski": 0,
+    "beaches": 0
+  },
+  "perth": {
+    "unesco": 0,
+    "parks": 20,
+    "ski": 0,
+    "beaches": 48
+  },
+  "sapporo": {
+    "unesco": 0,
+    "parks": 2,
+    "ski": 37,
+    "beaches": 1
+  },
+  "sydney": {
+    "unesco": 3,
+    "parks": 49,
+    "ski": 0,
+    "beaches": 281
+  },
+  "melbourne": {
+    "unesco": 1,
+    "parks": 21,
+    "ski": 2,
+    "beaches": 95
+  },
+  "dubai": {
+    "unesco": 3,
+    "parks": 2,
+    "ski": 0,
+    "beaches": 4
+  },
+  "queenstown": {
+    "unesco": 1,
+    "parks": 2,
+    "ski": 7,
+    "beaches": 16
+  },
+  "london": {
+    "unesco": 12,
+    "parks": 3,
+    "ski": 0,
+    "beaches": 20
+  },
+  "paris": {
+    "unesco": 51,
+    "parks": 1,
+    "ski": 0,
+    "beaches": 1
+  },
+  "rome": {
+    "unesco": 8,
+    "parks": 6,
+    "ski": 4,
+    "beaches": 61
+  },
+  "barcelona": {
+    "unesco": 7,
+    "parks": 0,
+    "ski": 29,
+    "beaches": 637
+  },
+  "interlaken": {
+    "unesco": 21,
+    "parks": 2,
+    "ski": 135,
+    "beaches": 22
+  },
+  "istanbul": {
+    "unesco": 2,
+    "parks": 3,
+    "ski": 1,
+    "beaches": 7
+  }
+}
