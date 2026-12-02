@@ -1,0 +1,95 @@
+{
+  "code": "np",
+  "country": "Nepal",
+  "countryLocal": "नेपाल",
+  "locale": "ne-NP",
+  "year": 2026,
+  "license": "CC BY 4.0",
+  "count": 21,
+  "holidays": [
+    {
+      "date": "2026-01-14",
+      "name": "Maghe Sankranti"
+    },
+    {
+      "date": "2026-01-30",
+      "name": "Martyrs Day"
+    },
+    {
+      "date": "2026-02-19",
+      "name": "Democracy Day"
+    },
+    {
+      "date": "2026-03-03",
+      "name": "Maha Shivaratri"
+    },
+    {
+      "date": "2026-03-04",
+      "name": "Ghyalpo Lhosar"
+    },
+    {
+      "date": "2026-03-14",
+      "name": "Holi"
+    },
+    {
+      "date": "2026-03-20",
+      "name": "Nepali New Year (Newari)"
+    },
+    {
+      "date": "2026-03-21",
+      "name": "Eid al-Fitr"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "Labour Day"
+    },
+    {
+      "date": "2026-05-26",
+      "name": "Buddha Jayanti"
+    },
+    {
+      "date": "2026-05-28",
+      "name": "Republic Day"
+    },
+    {
+      "date": "2026-08-15",
+      "name": "Constitution Day"
+    },
+    {
+      "date": "2026-09-05",
+      "name": "Krishna Janmashtami"
+    },
+    {
+      "date": "2026-09-17",
+      "name": "Indra Jatra"
+    },
+    {
+      "date": "2026-10-05",
+      "name": "Dashain (Vijaya Dashami)"
+    },
+    {
+      "date": "2026-10-06",
+      "name": "Dashain"
+    },
+    {
+      "date": "2026-10-07",
+      "name": "Dashain"
+    },
+    {
+      "date": "2026-10-24",
+      "name": "Tihar (Deepawali)"
+    },
+    {
+      "date": "2026-10-26",
+      "name": "Tihar (Bhai Tika)"
+    },
+    {
+      "date": "2026-11-15",
+      "name": "Chhath Puja"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Christmas Day"
+    }
+  ]
+}

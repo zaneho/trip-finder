@@ -56,7 +56,7 @@ function renderTrips(trips, interests) {
     const leave = t.leaveDays === 0 ? 'No leave needed' : `${t.leaveDays} leave day${t.leaveDays === 1 ? '' : 's'}`;
     const reasons = el('ul', { class: 'reasons' });
     for (const line of describeTrip(t, interests)) {
-      const warn = line.startsWith('Overlaps') || line.startsWith("Couldn't");
+      const warn = line.startsWith('Overlaps') || line.startsWith("Couldn't") || line.startsWith('Local holidays estimated');
       reasons.append(el('li', warn ? { class: 'warn' } : {}, line));
     }
     const meta = el('p', { class: 'meta' }, el('strong', {}, formatRange(t.start, t.end)), ` · ${leave}`);
@@ -83,7 +83,7 @@ async function search() {
 
     let sg;
     try {
-      sg = relabelSingapore(await fetchHolidays('SG', null, { minCount: 10 }));
+      sg = relabelSingapore(await fetchHolidays('SG', null, { minCount: 10, fallback: false }));
     } catch {
       showMessage("Couldn't load Singapore public holidays, so leave days can't be counted.", search);
       return;

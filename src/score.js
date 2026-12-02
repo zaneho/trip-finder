@@ -64,6 +64,7 @@ export function rankTrips({ places, ranges, interests, tripDays, climateById, co
     if (minTripDays(distanceKm(SINGAPORE, place)) > tripDays) continue;
     const holidays = holidaysByPlace[place.id];
     const holidaysUnknown = holidays == null;
+    const holidaysEstimated = !holidaysUnknown && holidays.some((h) => h.estimated);
     for (const r of ranges) {
       const m = tripMonth(r.start, tripDays) - 1;
       const climate = climateById[place.id][m];
@@ -73,7 +74,7 @@ export function rankTrips({ places, ranges, interests, tripDays, climateById, co
       const interest = festivals || clashes.length === 0 ? match.score : Math.max(0, match.score - CLASH_PENALTY);
       candidates.push({
         place, ...r, interest, parts: match.parts, weather: weatherComfort(climate),
-        clashes, holidaysUnknown, climate, snowClimate, counts: countsById[place.id], month: m + 1,
+        clashes, holidaysUnknown, holidaysEstimated, climate, snowClimate, counts: countsById[place.id], month: m + 1,
       });
     }
   }
@@ -110,6 +111,7 @@ export function describeTrip(trip, interests) {
   if (trip.holidaysUnknown) lines.push(`Couldn't check local holidays for ${countryName(trip.place.country)}`);
   else if (interests.includes('festivals')) lines.push(clashes.length ? `Local holidays: ${list}` : 'No local holidays during these dates');
   else if (clashes.length) lines.push(`Overlaps local holidays: ${list}`);
+  if (trip.holidaysEstimated) lines.push('Local holidays estimated from 2026 dates');
   return lines;
 }
 

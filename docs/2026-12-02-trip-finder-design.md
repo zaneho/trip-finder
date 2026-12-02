@@ -145,6 +145,8 @@ Each card shows the numbers behind every score, including a failed test ("Ski re
 - From Nager.Date: only holidays whose `types` include `Public`. Bank, Optional, School and Observance-only days are ignored. A holiday counts if it is national (`global: true`), or if its `counties` list includes the place's region code (for example `ES-CT` for Barcelona, `AU-NSW` for Sydney). Each place in `places.json` gets an optional `region` code for this.
 - From HolidayExplore: only holidays on the place's allow-list (Malaysia and India, see the places list).
 
+**Fallback when a destination's 2027 holidays can't be found** (added 2 December 2026 at the author's request): if the 2027 source fails or returns nothing, the app fetches `https://caldays.com/api/holidays/{cc}` (no key, CORS `*`, CC BY 4.0 with a visible link). caldays currently serves 2026 only, so each holiday is moved to the same date in 2027 and marked as an estimate, and the card says "Local holidays estimated from 2026 dates". Fixed-date holidays stay right; lunar and Islamic ones can be out by about 11 days. Singapore never falls back, because an estimated Singapore list would make leave counts wrong. This covers Laos, Nepal, Sri Lanka and the Maldives, which have no 2027 source (Laos and Maldives names come back in the local script).
+
 Ruled out during testing: REST Countries v3.1 (deprecated, returns an error), caldays (returns 2026 data only), the free-apis.github.io browser (its data host no longer exists).
 
 ## Places

@@ -143,3 +143,40 @@ test('fetchHolidays enforces minCount', async () => {
   const raw = [{ date: '2027-01-01', name: 'A', global: true, counties: null, types: ['Public'] }];
   await assert.rejects(fetchHolidays('SG', null, { fetchFn: async () => okResponse(raw), storage: memoryStorage(), minCount: 10 }));
 });
+
+// --- previous-year fallback (caldays) -----------------------------------------
+
+const caldaysLK = load('caldays-lk-2026.json');
+
+test('falls back to caldays 2026 dates when the 2027 source fails', async () => {
+  const urls = [];
+  const fetchFn = async (u) => {
+    urls.push(u);
+    if (u.includes('date.nager.at')) return { ok: true, status: 204, json: async () => { throw new SyntaxError('Unexpected end of JSON input'); } };
+    return okResponse(caldaysLK);
+  };
+  const out = await fetchHolidays('LK', { id: 'kandy', country: 'LK' }, { fetchFn, storage: memoryStorage() });
+  assert.deepEqual(urls, ['https://date.nager.at/api/v3/PublicHolidays/2027/LK', 'https://caldays.com/api/holidays/lk']);
+  assert.equal(out.length, 14);
+  assert.deepEqual(out[0], { date: '2027-01-14', name: 'Tamil Thai Pongal Day', estimated: true });
+  assert.ok(out.every((h) => h.date.startsWith('2027-') && h.estimated));
+});
+
+test('caldays data that is already for 2027 is not marked estimated', async () => {
+  const body = { year: 2027, holidays: [{ date: '2027-02-04', name: 'Independence Day' }] };
+  const fetchFn = async (u) => (u.includes('caldays') ? okResponse(body) : { ok: false, status: 404, json: async () => ({}) });
+  const out = await fetchHolidays('LK', { id: 'kandy', country: 'LK' }, { fetchFn, storage: memoryStorage() });
+  assert.deepEqual(out, [{ date: '2027-02-04', name: 'Independence Day' }]);
+});
+
+test('no fallback when fallback is turned off (Singapore)', async () => {
+  const urls = [];
+  const fetchFn = async (u) => { urls.push(u); return okResponse([]); };
+  await assert.rejects(fetchHolidays('SG', null, { fetchFn, storage: memoryStorage(), fallback: false }));
+  assert.ok(!urls.some((u) => u.includes('caldays')));
+});
+
+test('rejects when the fallback also fails', async () => {
+  const fetchFn = async () => ({ ok: false, status: 500, json: async () => ({}) });
+  await assert.rejects(fetchHolidays('LK', { id: 'kandy', country: 'LK' }, { fetchFn, storage: memoryStorage() }));
+});

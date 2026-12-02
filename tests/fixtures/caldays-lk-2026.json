@@ -1,0 +1,67 @@
+{
+  "code": "lk",
+  "country": "Sri Lanka",
+  "countryLocal": "ශ්‍රී ලංකා",
+  "locale": "si-LK",
+  "year": 2026,
+  "license": "CC BY 4.0",
+  "count": 14,
+  "holidays": [
+    {
+      "date": "2026-01-14",
+      "name": "Tamil Thai Pongal Day"
+    },
+    {
+      "date": "2026-02-03",
+      "name": "Duruthu Full Moon Poya"
+    },
+    {
+      "date": "2026-02-04",
+      "name": "Independence Day"
+    },
+    {
+      "date": "2026-03-04",
+      "name": "Navam Full Moon Poya"
+    },
+    {
+      "date": "2026-03-14",
+      "name": "Maha Sivarathri"
+    },
+    {
+      "date": "2026-04-03",
+      "name": "Medin Full Moon Poya"
+    },
+    {
+      "date": "2026-04-13",
+      "name": "Sinhala & Tamil New Year Eve"
+    },
+    {
+      "date": "2026-04-14",
+      "name": "Sinhala & Tamil New Year Day"
+    },
+    {
+      "date": "2026-05-01",
+      "name": "May Day"
+    },
+    {
+      "date": "2026-05-31",
+      "name": "Vesak Full Moon Poya"
+    },
+    {
+      "date": "2026-06-01",
+      "name": "Day Following Vesak"
+    },
+    {
+      "date": "2026-06-29",
+      "name": "Poson Full Moon Poya"
+    },
+    {
+      "date": "2026-08-28",
+      "name": "Esala Full Moon Poya"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Christmas Day"
+    }
+  ]
+}

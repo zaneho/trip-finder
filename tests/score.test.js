@@ -153,3 +153,17 @@ test('noResultsMessage names the limit', () => {
 test('noResultsMessage for trips shorter than any place allows', () => {
   assert.equal(noResultsMessage({ month: 4, tripDays: 2, maxLeave: 0 }), 'Every place on the list needs a trip of at least 3 days. Try 3 days.');
 });
+
+test('describeTrip says when local holidays are estimated from 2026', () => {
+  const holidays = [{ date: '2027-03-28', name: 'Some Poya', estimated: true }];
+  const [trip] = rankTrips({ ...base, places: [kyoto], ranges: [range('2027-03-26', '2027-03-29', 1)], holidaysByPlace: { kyoto: holidays } });
+  assert.equal(trip.holidaysEstimated, true);
+  const lines = describeTrip(trip, ['history']);
+  assert.ok(lines.includes('Local holidays estimated from 2026 dates'));
+  assert.ok(lines.includes('Overlaps local holidays: Some Poya (28 Mar)'));
+});
+
+test('describeTrip has no estimate note for confirmed holidays', () => {
+  const [trip] = rankTrips({ ...base, places: [kyoto], ranges: [range('2027-03-26', '2027-03-29', 1)] });
+  assert.ok(!describeTrip(trip, ['history']).some((l) => l.includes('estimated')));
+});

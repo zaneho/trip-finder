@@ -61,27 +61,47 @@ function checkShape(country, raw) {
   if (!Array.isArray(list) || list.length === 0) throw new Error(`No holiday data for ${country}`);
 }
 
-export async function fetchHolidays(country, place, { fetchFn = globalThis.fetch, storage = defaultStorage(), timeoutMs = 5000, minCount = 0 } = {}) {
+async function getJson(url, fetchFn, timeoutMs) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    const res = await fetchFn(url, { signal: controller.signal });
+    if (!res.ok) throw new Error(`Holiday request failed with HTTP ${res.status}: ${url}`);
+    return await res.json();
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+// Fallback: caldays.com publishes the current year for 195+ countries. When it only
+// has an earlier year, each holiday is moved to the same date in 2027 and marked
+// estimated (fixed-date holidays stay right; lunar and Islamic ones drift ~11 days a year).
+async function fetchPreviousYear(country, fetchFn, timeoutMs) {
+  const raw = await getJson(`https://caldays.com/api/holidays/${country.toLowerCase()}`, fetchFn, timeoutMs);
+  if (!Array.isArray(raw?.holidays) || raw.holidays.length === 0) throw new Error(`No fallback holiday data for ${country}`);
+  return raw.holidays.map(({ date, name }) => (date.startsWith(`${YEAR}-`)
+    ? { date, name }
+    : { date: `${YEAR}${date.slice(4)}`, name, estimated: true }));
+}
+
+export async function fetchHolidays(country, place, { fetchFn = globalThis.fetch, storage = defaultStorage(), timeoutMs = 5000, minCount = 0, fallback = true } = {}) {
   const key = `holidays:${YEAR}:${country}:${place?.id ?? 'all'}`;
   try {
     const hit = storage?.getItem(key);
     if (hit) return JSON.parse(hit);
   } catch { /* storage unavailable: fetch instead */ }
 
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), timeoutMs);
-  let raw;
+  let list;
   try {
-    const res = await fetchFn(sourceUrl(country), { signal: controller.signal });
-    if (!res.ok) throw new Error(`Holiday request for ${country} failed with HTTP ${res.status}`);
-    raw = await res.json();
-  } finally {
-    clearTimeout(timer);
+    const raw = await getJson(sourceUrl(country), fetchFn, timeoutMs);
+    checkShape(country, raw);
+    list = applyFilter(country, raw, place);
+    if (list.length < minCount) throw new Error(`Only ${list.length} holidays for ${country}, expected at least ${minCount}`);
+  } catch (err) {
+    if (!fallback) throw err;
+    list = await fetchPreviousYear(country, fetchFn, timeoutMs);
   }
 
-  checkShape(country, raw);
-  const list = applyFilter(country, raw, place);
-  if (list.length < minCount) throw new Error(`Only ${list.length} holidays for ${country}, expected at least ${minCount}`);
   try { storage?.setItem(key, JSON.stringify(list)); } catch { /* ignore */ }
   return list;
 }
