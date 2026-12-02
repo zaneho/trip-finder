@@ -9,6 +9,8 @@
   --accent-soft: #e0f0ee;
   --warn: #8a4b00;
   --warn-soft: #fdf0dc;
+  --danger: #a4161a;
+  --danger-soft: #fde4e2;
   --radius: 14px;
   color-scheme: light;
 }
@@ -24,6 +26,8 @@
     --accent-soft: #1d3533;
     --warn: #f0b765;
     --warn-soft: #3a2c17;
+    --danger: #ff8a80;
+    --danger-soft: #3d1c1b;
     color-scheme: dark;
   }
 }
@@ -131,3 +135,10 @@ button.secondary { background: transparent; color: var(--accent); border: 1px so
 .reasons li.warn { color: var(--warn); background: var(--warn-soft); list-style: none; margin-left: -18px; padding: 2px 8px; border-radius: 6px; width: fit-content; }
 
 .credits { margin-top: 32px; font-size: 0.85rem; color: var(--muted); }
+
+.safety-lines { list-style: none; margin: 8px 0 0; padding: 8px 0 0; border-top: 1px dashed var(--line); display: grid; gap: 4px; font-size: 0.9rem; }
+.safety-lines li { padding: 2px 8px; border-radius: 6px; width: fit-content; max-width: 100%; }
+.safety-lines li.warn { color: var(--warn); background: var(--warn-soft); }
+.safety-lines li.danger { color: var(--danger); background: var(--danger-soft); font-weight: 600; }
+.safety-lines li.muted { color: var(--muted); padding-left: 0; }
+.safety-lines a { color: inherit; }

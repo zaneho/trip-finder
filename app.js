@@ -4,6 +4,7 @@ import { fetchHolidays, relabelSingapore } from './src/holidays.js';
 import { rankTrips, describeTrip, noResultsMessage, noMatchMessage } from './src/score.js';
 import { pickHighlights } from './src/highlights.js';
 import { parseSearch } from './src/input.js';
+import { fetchAdvice, adviceLines, fetchDisasters, nearbyDisasters, disasterLine } from './src/safety.js';
 
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const form = document.getElementById('search');
@@ -92,7 +93,36 @@ function photoStrip(photos) {
   return strip;
 }
 
-function renderTrips(trips, interests, highlightsById) {
+// Safety is shown, never used for ranking. "Current" because advice and disasters
+// describe today, not the trip's dates.
+function safetyBlock(t, country, safety) {
+  const box = el('div', { class: 'safety' });
+  const lines = el('ul', { class: 'safety-lines' });
+  const advice = safety.advice.get(t.place.country);
+  if (advice === 'error') {
+    lines.append(el('li', { class: 'warn' }, "Couldn't check UK travel advice"));
+  } else if (advice) {
+    const alerts = adviceLines(advice.statuses, country);
+    for (const a of alerts) lines.append(el('li', { class: 'danger' }, a));
+    const link = el('a', { href: advice.url, target: '_blank', rel: 'noopener' }, alerts.length ? 'Read the UK travel advice' : 'No UK travel alerts');
+    const [y, m, d] = (advice.updated || '').split('-').map(Number);
+    const updated = y ? ` · current advice, updated ${d} ${MON[m - 1]} ${y}` : '';
+    lines.append(el('li', { class: 'muted' }, link, updated));
+  }
+  if (safety.disasters === null) {
+    lines.append(el('li', { class: 'warn' }, "Couldn't check recent natural disasters"));
+  } else {
+    for (const d of nearbyDisasters(safety.disasters, t.place)) {
+      const item = el('li', { class: d.level === 'Red' ? 'danger' : 'warn' }, disasterLine(d));
+      if (d.url) item.append(' · ', el('a', { href: d.url, target: '_blank', rel: 'noopener' }, 'GDACS report'));
+      lines.append(item);
+    }
+  }
+  if (lines.children.length) box.append(lines);
+  return box;
+}
+
+function renderTrips(trips, interests, highlightsById, safety) {
   const list = el('ol', { class: 'trips' });
   trips.forEach((t) => {
     const leave = t.leaveDays === 0 ? 'No leave needed' : `${t.leaveDays} leave day${t.leaveDays === 1 ? '' : 's'}`;
@@ -109,7 +139,8 @@ function renderTrips(trips, interests, highlightsById) {
       meta,
       // Photos only for interests this trip actually matches (no beach photo when it's too wet for the beach).
       photoStrip(pickHighlights(highlightsById[t.place.id], interests.filter((i) => (t.parts[i] ?? 0) > 0))),
-      reasons));
+      reasons,
+      safetyBlock(t, country, safety)));
   });
   const n = trips.length;
   const summary = n === 5 ? 'Top 5 trips' : `Only ${n} place${n === 1 ? ' matches' : 's match'} your interests for these dates`;
@@ -176,8 +207,22 @@ async function search() {
     const holidaysByPlace = Object.fromEntries(reachable.map((p, i) => [p.id, settled[i].status === 'fulfilled' ? settled[i].value : null]));
 
     const trips = rankTrips({ places: reachable, ranges, interests: input.interests, tripDays: input.tripDays, climateById, countsById, holidaysByPlace });
-    if (trips.length === 0) showMessage(noMatchMessage(input));
-    else renderTrips(trips, input.interests, highlightsById);
+    if (trips.length === 0) {
+      showMessage(noMatchMessage(input));
+      return;
+    }
+
+    // Safety checks only for the countries actually shown, in parallel.
+    const countries = [...new Set(trips.map((t) => t.place.country))];
+    const [adviceResults, disasterResult] = await Promise.all([
+      Promise.allSettled(countries.map((c) => fetchAdvice(c))),
+      fetchDisasters({ today }).catch(() => null),
+    ]);
+    const safety = {
+      advice: new Map(countries.map((c, i) => [c, adviceResults[i].status === 'fulfilled' ? adviceResults[i].value : 'error'])),
+      disasters: disasterResult,
+    };
+    renderTrips(trips, input.interests, highlightsById, safety);
   } catch (err) {
     showMessage(`Something went wrong: ${err.message}`, search);
   } finally {
