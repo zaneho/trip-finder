@@ -77,6 +77,16 @@ export function gdacsUrl(today) {
     + `?eventlist=${Object.keys(EVENT_TYPES).join(';')}&alertlevel=Orange;Red&fromdate=${from}&todate=${today}`;
 }
 
+// Links from the live feed become hrefs, so only keep https links to gdacs.org.
+function gdacsLink(raw) {
+  try {
+    const u = new URL(raw);
+    return u.protocol === 'https:' && (u.hostname === 'gdacs.org' || u.hostname.endsWith('.gdacs.org')) ? u.href : null;
+  } catch {
+    return null;
+  }
+}
+
 export function parseDisasters(geojson) {
   const features = Array.isArray(geojson?.features) ? geojson.features : [];
   return features.flatMap((f) => {
@@ -86,7 +96,7 @@ export function parseDisasters(geojson) {
     if (!type || !Number.isFinite(lat) || !Number.isFinite(lon)) return [];
     return [{
       type, level: p.alertlevel, name: p.name, lat, lon,
-      from: String(p.fromdate ?? '').slice(0, 10), to: String(p.todate ?? '').slice(0, 10), url: p.url?.report ?? null,
+      from: String(p.fromdate ?? '').slice(0, 10), to: String(p.todate ?? '').slice(0, 10), url: gdacsLink(p.url?.report),
     }];
   });
 }

@@ -42,3 +42,7 @@ test('every place has a valid time zone', async () => {
   assert.equal(timeDifferenceLine(places.find((p) => p.id === 'bali').tz, '2027-03-01'), 'Same time as Singapore');
   assert.equal(timeDifferenceLine(places.find((p) => p.id === 'yogyakarta').tz, '2027-03-01'), '1 h behind Singapore');
 });
+
+test('an unsupported or unknown time zone gives no line instead of throwing', () => {
+  assert.equal(timeDifferenceLine('Not/A_Zone', '2027-03-26'), null);
+});

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { PRESETS, pickSurprise } from '../src/surprise.js';
+import { PRESETS, pickSurprise, hasUpcoming } from '../src/surprise.js';
 import { parseSearch } from '../src/input.js';
 
 const KNOWN = ['beaches', 'snow', 'history', 'nature', 'festivals'];
@@ -41,4 +41,18 @@ test('any month is fine for a future year', () => {
 
 test('falls back to any preset if every month has passed', () => {
   assert.ok(pickSurprise({ random: () => 0.5, year: 2027, today: '2027-12-31' }));
+});
+
+test('this month only counts if there is still room for a trip', () => {
+  for (let i = 0; i < 50; i++) {
+    assert.notEqual(pickSurprise({ random: Math.random, year: 2027, today: '2027-06-26' }).month, 6);
+  }
+  const months = new Set(Array.from({ length: 200 }, () => pickSurprise({ random: Math.random, year: 2027, today: '2027-06-10' }).month));
+  assert.ok(months.has(6), 'mid-June can still pick June');
+});
+
+test('late December: nothing left this year, so the app should move to next year', () => {
+  assert.equal(hasUpcoming({ year: 2027, today: '2027-12-28' }), false);
+  assert.equal(hasUpcoming({ year: 2028, today: '2027-12-28' }), true);
+  assert.equal(hasUpcoming({ year: 2027, today: '2027-06-10' }), true);
 });

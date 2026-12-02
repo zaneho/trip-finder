@@ -22,7 +22,12 @@ export function utcOffsetMinutes(timeZone, isoDate) {
 
 export function timeDifferenceLine(timeZone, isoDate) {
   if (!timeZone) return null;
-  const diff = utcOffsetMinutes(timeZone, isoDate) - utcOffsetMinutes('Asia/Singapore', isoDate);
+  let diff;
+  try {
+    diff = utcOffsetMinutes(timeZone, isoDate) - utcOffsetMinutes('Asia/Singapore', isoDate);
+  } catch {
+    return null; // older browsers without 'longOffset', or an unknown zone: just leave the line out
+  }
   if (diff === 0) return 'Same time as Singapore';
   const abs = Math.abs(diff);
   const h = Math.floor(abs / 60);

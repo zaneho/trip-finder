@@ -98,3 +98,16 @@ test('verdict lines', () => {
   const same = rateVerdict('jpy', { jpy: 120 }, history(Array(12).fill(118)));
   assert.equal(verdictLine(same, 'Japanese Yen'), 'Usual rate: S$1 = 120 JPY, close to the 12-month average');
 });
+
+test('the rate line says which day the rate is from', () => {
+  const v = rateVerdict('jpy', { jpy: 123.8 }, history(Array(12).fill(118)), '2026-12-01');
+  assert.equal(v.date, '2026-12-01');
+  assert.equal(verdictLine(v), 'Favourable rate: S$1 = 123.8 JPY on 1 Dec, 4.9% more than the 12-month average');
+});
+
+test('fetchRateHistory returns the date of the latest rates', async () => {
+  const fetchFn = async (u) => ({ ok: true, status: 200, json: async () => ({ date: u.includes('@latest') ? '2026-12-01' : '2026-01-01', sgd: { jpy: 120 } }) });
+  const { fetchRateHistory } = await import('../src/currency.js');
+  const out = await fetchRateHistory({ today: '2026-12-02', fetchFn, storage: memoryStorage() });
+  assert.equal(out.latestDate, '2026-12-01');
+});

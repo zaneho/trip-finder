@@ -8,13 +8,14 @@ import { fetchAdvice, adviceLines, fetchDisasters, nearbyDisasters, disasterLine
 import { currencyOf, fetchRateHistory, rateVerdict, verdictLine } from './src/currency.js';
 import { flightLine, timeDifferenceLine } from './src/travel.js';
 import { visaLine } from './src/visa.js';
-import { pickSurprise } from './src/surprise.js';
+import { pickSurprise, hasUpcoming } from './src/surprise.js';
 
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const form = document.getElementById('search');
 const button = document.getElementById('go');
 const results = document.getElementById('results');
 const formError = document.getElementById('form-error');
+const surpriseButton = document.getElementById('surprise');
 
 const loadJson = (path) => fetch(path).then((r) => {
   if (!r.ok) throw new Error(`Couldn't load ${path}`);
@@ -68,6 +69,13 @@ function formatRange(start, end) {
   const [, sm, sd] = start.split('-').map(Number);
   const [, em, ed] = end.split('-').map(Number);
   return sm === em ? `${sd}–${ed} ${MON[sm - 1]}` : `${sd} ${MON[sm - 1]} – ${ed} ${MON[em - 1]}`;
+}
+
+function showVisaRevision(visa) {
+  const span = document.getElementById('visa-revision');
+  if (!span || !visa?.revision) return;
+  const [y, m, d] = visa.revision.split('-').map(Number);
+  span.textContent = `, rules as of ${d} ${MON[m - 1]} ${y}`;
 }
 
 function readForm() {
@@ -133,7 +141,7 @@ function rateBlock(t, rates) {
     box.append(el('li', { class: 'muted' }, "Couldn't check exchange rates"));
     return box;
   }
-  const v = rateVerdict(currencyOf(t.place.country), rates.latest, rates.history);
+  const v = rateVerdict(currencyOf(t.place.country), rates.latest, rates.history, rates.latestDate);
   if (v) box.append(el('li', { class: v.verdict === 'favourable' ? 'good' : v.verdict === 'unfavourable' ? 'warn' : 'muted' }, verdictLine(v)));
   return box;
 }
@@ -175,7 +183,13 @@ function renderTrips(trips, interests, highlightsById, safety, rates, visa, trip
   results.replaceChildren(el('p', { class: 'summary' }, summary), list);
 }
 
+// Each search gets a number; a search that finishes after a newer one has started
+// is ignored, so its results can't replace the newer ones.
+let latestSearch = 0;
+
 async function search({ autoLeave = false } = {}) {
+  const id = ++latestSearch;
+  const isStale = () => id !== latestSearch;
   refreshYears();
   const today = localToday();
   const input = readForm();
@@ -183,10 +197,12 @@ async function search({ autoLeave = false } = {}) {
   if (input.error) { formError.textContent = input.error; return; }
 
   button.disabled = true;
+  surpriseButton.disabled = true;
   button.textContent = 'Finding trips…';
   showMessage('Checking public holidays and weather…');
   try {
     const [places, climateById, countsById, highlightsById, visa] = await loadData();
+    showVisaRevision(visa);
 
     const { year } = input;
     const sgOptions = { year, minCount: 10, fallback: false };
@@ -196,6 +212,7 @@ async function search({ autoLeave = false } = {}) {
       fetchHolidays('SG', null, sgOptions),
       fetchHolidays('SG', null, { ...sgOptions, year: year + 1 }),
     ]);
+    if (isStale()) return;
     if (sgThis.status === 'rejected') {
       // "Only N holidays" means the year exists but isn't fully announced (moving
       // holidays like Hari Raya and Deepavali are missing), which retrying won't fix.
@@ -245,6 +262,7 @@ async function search({ autoLeave = false } = {}) {
       return [...main.value, ...(next.status === 'fulfilled' ? next.value : [])];
     };
     const settled = await Promise.allSettled(reachable.map(holidaysFor));
+    if (isStale()) return;
     const holidaysByPlace = Object.fromEntries(reachable.map((p, i) => [p.id, settled[i].status === 'fulfilled' ? settled[i].value : null]));
 
     const trips = rankTrips({ places: reachable, ranges, interests: input.interests, tripDays: input.tripDays, climateById, countsById, holidaysByPlace });
@@ -260,16 +278,20 @@ async function search({ autoLeave = false } = {}) {
       fetchDisasters({ today }).catch(() => null),
       fetchRateHistory({ today }).catch(() => null),
     ]);
+    if (isStale()) return;
     const safety = {
       advice: new Map(countries.map((c, i) => [c, adviceResults[i].status === 'fulfilled' ? adviceResults[i].value : 'error'])),
       disasters: disasterResult,
     };
     renderTrips(trips, input.interests, highlightsById, safety, rates, visa, input.tripDays);
   } catch (err) {
-    showMessage(`Something went wrong: ${err.message}`, search);
+    if (!isStale()) showMessage(`Something went wrong: ${err.message}`, search);
   } finally {
-    button.disabled = false;
-    button.textContent = 'Find trips';
+    if (!isStale()) {
+      button.disabled = false;
+      surpriseButton.disabled = false;
+      button.textContent = 'Find trips';
+    }
   }
 }
 
@@ -278,9 +300,15 @@ form.addEventListener('submit', (e) => { e.preventDefault(); surpriseLabel.textC
 // "Surprise me": fill the form with a popular, sensible combination and search.
 const surpriseLabel = document.getElementById('surprise-label');
 let lastSurprise = null;
-document.getElementById('surprise').addEventListener('click', () => {
+surpriseButton.addEventListener('click', () => {
   refreshYears();
-  const preset = pickSurprise({ previous: lastSurprise, year: Number(yearSelect.value), today: localToday() });
+  const today = localToday();
+  // Nothing left this year (e.g. late December)? Move to next year.
+  if (!hasUpcoming({ year: Number(yearSelect.value), today })) {
+    yearSelect.value = yearSelect.options[yearSelect.options.length - 1].value;
+    showYear();
+  }
+  const preset = pickSurprise({ previous: lastSurprise, year: Number(yearSelect.value), today });
   lastSurprise = preset;
   for (const box of form.querySelectorAll('input[name="interest"]')) box.checked = preset.interests.includes(box.value);
   form.month.value = String(preset.month);

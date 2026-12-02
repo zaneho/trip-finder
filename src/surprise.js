@@ -18,10 +18,24 @@ export const PRESETS = [
   { label: 'European summer', interests: ['history', 'nature'], month: 6, tripDays: 12, maxLeave: 8 },
 ];
 
-// Never the same idea twice in a row, and never a month that has already passed.
+const MIN_DAYS_LEFT = 7;
+const daysInMonth = (y, m) => new Date(Date.UTC(y, m, 0)).getUTCDate();
+
+function upcomingPresets({ year, today }) {
+  const [thisYear, thisMonth, thisDay] = today.split('-').map(Number);
+  const daysLeft = daysInMonth(thisYear, thisMonth) - thisDay + 1;
+  const roomThisMonth = (p) => daysLeft >= MIN_DAYS_LEFT && (p.month !== 12 || thisDay + p.tripDays - 1 <= 31);
+  return PRESETS.filter((p) => year > thisYear || p.month > thisMonth || (p.month === thisMonth && roomThisMonth(p)));
+}
+
+// Is there any idea left for this year? If not, the app moves the year picker on.
+export const hasUpcoming = ({ year, today }) => upcomingPresets({ year, today }).length > 0;
+
+// Never the same idea twice in a row, and never a month that has already passed or
+// has too few days left to start a trip (fewer than a week, or a December trip that
+// would run past the end of the year).
 export function pickSurprise({ random = Math.random, previous = null, year, today }) {
-  const [thisYear, thisMonth] = today.split('-').map(Number);
-  const upcoming = PRESETS.filter((p) => year > thisYear || p.month >= thisMonth);
+  const upcoming = upcomingPresets({ year, today });
   let pool = (upcoming.length ? upcoming : PRESETS).filter((p) => p !== previous);
   if (pool.length === 0) pool = PRESETS.filter((p) => p !== previous);
   return pool[Math.min(pool.length - 1, Math.floor(random() * pool.length))];

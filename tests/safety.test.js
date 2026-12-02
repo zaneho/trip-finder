@@ -114,3 +114,12 @@ test('fetchDisasters calls GDACS once per day and caches', async () => {
   assert.equal(a.length, 2);
   assert.deepEqual(a, b);
 });
+
+test('report links are kept only when they are https on gdacs.org', () => {
+  const withUrl = (report) => parseDisasters({ features: [{ geometry: { coordinates: [100, 13] }, properties: { eventtype: 'EQ', alertlevel: 'Red', name: 'X', fromdate: '2026-11-20', todate: '2026-11-20', url: { report } } }] })[0].url;
+  assert.equal(withUrl('https://www.gdacs.org/report.aspx?eventid=1'), 'https://www.gdacs.org/report.aspx?eventid=1');
+  assert.equal(withUrl('javascript:alert(1)'), null);
+  assert.equal(withUrl('http://www.gdacs.org/report.aspx'), null);
+  assert.equal(withUrl('https://evil.example/report'), null);
+  assert.equal(withUrl('not a url'), null);
+});

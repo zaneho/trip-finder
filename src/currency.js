@@ -9,6 +9,7 @@ const CURRENCY = {
   NZ: 'nzd', GB: 'gbp', FR: 'eur', IT: 'eur', ES: 'eur', CH: 'chf', TR: 'try',
 };
 const THRESHOLD = 3; // percent
+const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const MIN_MONTHS = 6;
 
 export const currencyOf = (country) => CURRENCY[country] ?? null;
@@ -75,12 +76,16 @@ export async function fetchRateHistory({ today, ...opts } = {}) {
     ...snapshotDates(today).map((d) => fetchRates(d, { today, ...opts })),
   ]);
   if (latest.status === 'rejected') throw latest.reason;
-  return { latest: latest.value.rates, history: months.filter((m) => m.status === 'fulfilled').map((m) => m.value) };
+  return {
+    latest: latest.value.rates,
+    latestDate: latest.value.date ?? null,
+    history: months.filter((m) => m.status === 'fulfilled').map((m) => m.value),
+  };
 }
 
 const round1 = (x) => Math.round(x * 10) / 10;
 
-export function rateVerdict(code, latestRates, history) {
+export function rateVerdict(code, latestRates, history, date = null) {
   const rate = code ? latestRates?.[code] : undefined;
   if (!Number.isFinite(rate)) return null;
   const past = history.map((h) => h.rates?.[code]).filter(Number.isFinite);
@@ -88,7 +93,7 @@ export function rateVerdict(code, latestRates, history) {
   const average = past.reduce((a, b) => a + b, 0) / past.length;
   const change = round1((rate / average - 1) * 100);
   const verdict = change >= THRESHOLD ? 'favourable' : change <= -THRESHOLD ? 'unfavourable' : 'usual';
-  return { code, rate, average: round1(average), change, verdict };
+  return { code, rate, average: round1(average), change, verdict, date };
 }
 
 export function formatRate(x) {
@@ -97,7 +102,9 @@ export function formatRate(x) {
 }
 
 export function verdictLine(v) {
-  const rate = `S$1 = ${formatRate(v.rate)} ${v.code.toUpperCase()}`;
+  // Say which day the rate is from: the source updates daily and is cached.
+  const day = v.date ? ` on ${Number(v.date.slice(8, 10))} ${MON[Number(v.date.slice(5, 7)) - 1]}` : '';
+  const rate = `S$1 = ${formatRate(v.rate)} ${v.code.toUpperCase()}${day}`;
   if (v.verdict === 'favourable') return `Favourable rate: ${rate}, ${v.change}% more than the 12-month average`;
   if (v.verdict === 'unfavourable') return `Weaker rate: ${rate}, ${Math.abs(v.change)}% less than the 12-month average`;
   return `Usual rate: ${rate}, close to the 12-month average`;
