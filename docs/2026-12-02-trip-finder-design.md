@@ -238,3 +238,10 @@ Warnings only: safety never changes the ranking or hides a place (the author cho
 - Only the countries in the top results are checked, after ranking. Advice is cached per session; disasters per day.
 - Both describe the situation now, not on the trip's dates; cards say "current advice" / "recent alert", and the footer says to check official advice before booking.
 - Ruled out: US State Department (no browser access), ReliefWeb (needs an approved app name), GDELT news (one request per 5 seconds), Warnely (gone).
+
+## Update: exchange rates (2 December 2026, at the author's request)
+
+Information only, like safety: it never changes the ranking.
+- Source: fawazahmed0/currency-api (`https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@{date|latest}/v1/currencies/sgd.min.json`, mirror `https://{date|latest}.currency-api.pages.dev/...`), no key, CORS `*`, covers every currency on the list (Frankfurter/ECB lacks VND, TWD, AED and others). Checked against ECB rates on 1 Dec 2026: within 0.3%.
+- Verdict: today's SGD rate against the average of the 1st of each of the last 12 months. At least 3% more is "Favourable", at least 3% less is "Weaker", otherwise "Usual". Needs at least 6 months of history, otherwise no line.
+- 13 small requests (today + 12 months), shared by every card; dated files are cached for the session, today's per day.

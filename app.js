@@ -5,6 +5,7 @@ import { rankTrips, describeTrip, noResultsMessage, noMatchMessage } from './src
 import { pickHighlights } from './src/highlights.js';
 import { parseSearch } from './src/input.js';
 import { fetchAdvice, adviceLines, fetchDisasters, nearbyDisasters, disasterLine } from './src/safety.js';
+import { currencyOf, fetchRateHistory, rateVerdict, verdictLine } from './src/currency.js';
 
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const form = document.getElementById('search');
@@ -122,7 +123,19 @@ function safetyBlock(t, country, safety) {
   return box;
 }
 
-function renderTrips(trips, interests, highlightsById, safety) {
+// Is S$1 strong or weak against the local currency right now? Information only.
+function rateBlock(t, rates) {
+  const box = el('ul', { class: 'rate-lines' });
+  if (rates === null) {
+    box.append(el('li', { class: 'muted' }, "Couldn't check exchange rates"));
+    return box;
+  }
+  const v = rateVerdict(currencyOf(t.place.country), rates.latest, rates.history);
+  if (v) box.append(el('li', { class: v.verdict === 'favourable' ? 'good' : v.verdict === 'unfavourable' ? 'warn' : 'muted' }, verdictLine(v)));
+  return box;
+}
+
+function renderTrips(trips, interests, highlightsById, safety, rates) {
   const list = el('ol', { class: 'trips' });
   trips.forEach((t) => {
     const leave = t.leaveDays === 0 ? 'No leave needed' : `${t.leaveDays} leave day${t.leaveDays === 1 ? '' : 's'}`;
@@ -140,6 +153,7 @@ function renderTrips(trips, interests, highlightsById, safety) {
       // Photos only for interests this trip actually matches (no beach photo when it's too wet for the beach).
       photoStrip(pickHighlights(highlightsById[t.place.id], interests.filter((i) => (t.parts[i] ?? 0) > 0))),
       reasons,
+      rateBlock(t, rates),
       safetyBlock(t, country, safety)));
   });
   const n = trips.length;
@@ -214,15 +228,16 @@ async function search() {
 
     // Safety checks only for the countries actually shown, in parallel.
     const countries = [...new Set(trips.map((t) => t.place.country))];
-    const [adviceResults, disasterResult] = await Promise.all([
+    const [adviceResults, disasterResult, rates] = await Promise.all([
       Promise.allSettled(countries.map((c) => fetchAdvice(c))),
       fetchDisasters({ today }).catch(() => null),
+      fetchRateHistory({ today }).catch(() => null),
     ]);
     const safety = {
       advice: new Map(countries.map((c, i) => [c, adviceResults[i].status === 'fulfilled' ? adviceResults[i].value : 'error'])),
       disasters: disasterResult,
     };
-    renderTrips(trips, input.interests, highlightsById, safety);
+    renderTrips(trips, input.interests, highlightsById, safety, rates);
   } catch (err) {
     showMessage(`Something went wrong: ${err.message}`, search);
   } finally {
