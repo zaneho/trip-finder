@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trip Finder 2027</title>
+  <meta name="description" content="Find where and when to travel from Singapore in 2027, using the fewest leave days.">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main class="wrap">
+    <header class="masthead">
+      <h1>Trip Finder <span>2027</span></h1>
+      <p class="lede">Where to go from Singapore, and when, using the fewest days of annual leave.</p>
+    </header>
+
+    <form id="search" class="panel" novalidate>
+      <fieldset class="interests">
+        <legend>What are you into?</legend>
+        <div class="chips">
+          <label class="chip"><input type="checkbox" name="interest" value="beaches"><span>Beaches</span></label>
+          <label class="chip"><input type="checkbox" name="interest" value="snow"><span>Snow &amp; skiing</span></label>
+          <label class="chip"><input type="checkbox" name="interest" value="history" checked><span>History &amp; heritage</span></label>
+          <label class="chip"><input type="checkbox" name="interest" value="nature" checked><span>Nature &amp; hiking</span></label>
+          <label class="chip"><input type="checkbox" name="interest" value="festivals"><span>Festivals</span></label>
+        </div>
+      </fieldset>
+
+      <div class="fields">
+        <label class="field">
+          <span>When</span>
+          <select name="month">
+            <option value="">Any month</option>
+            <option value="1">January</option><option value="2">February</option><option value="3">March</option>
+            <option value="4">April</option><option value="5">May</option><option value="6">June</option>
+            <option value="7">July</option><option value="8">August</option><option value="9">September</option>
+            <option value="10">October</option><option value="11">November</option><option value="12">December</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Trip length</span>
+          <span class="with-unit"><input type="number" name="tripDays" min="2" max="21" value="5" inputmode="numeric"> <em>days</em></span>
+        </label>
+        <label class="field">
+          <span>Max leave</span>
+          <span class="with-unit"><input type="number" name="maxLeave" min="0" max="15" value="2" inputmode="numeric"> <em>days</em></span>
+        </label>
+      </div>
+
+      <p id="form-error" class="form-error" role="alert" hidden></p>
+      <button type="submit" id="go">Find trips</button>
+    </form>
+
+    <section id="results" aria-live="polite"></section>
+
+    <footer class="credits">
+      Holidays: <a href="https://date.nager.at">Nager.Date</a>,
+      <a href="https://holidayexplore.com">HolidayExplore</a> (CC BY 4.0),
+      Taiwan DGPA and India DoPT official calendars.
+      Weather: <a href="https://open-meteo.com">Open-Meteo</a> (CC BY 4.0), 2021–2025 averages.
+      Places: <a href="https://www.wikidata.org">Wikidata</a>.
+      Leave counts assume a Monday–Friday work week.
+    </footer>
+  </main>
+</body>
+</html>

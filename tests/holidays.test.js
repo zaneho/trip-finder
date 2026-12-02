@@ -64,6 +64,7 @@ test('source routing', () => {
   assert.equal(holidaySource('MY'), 'holidayexplore');
   assert.equal(holidaySource('IN'), 'local');
   assert.equal(holidaySource('TW'), 'local');
+  assert.equal(holidaySource('AE'), 'holidayexplore');
   assert.equal(holidaySource('JP'), 'nager');
 });
 

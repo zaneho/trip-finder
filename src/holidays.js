@@ -2,7 +2,7 @@
 // or loaded from a hand-entered file (Taiwan). Results are cached per session.
 
 const YEAR = 2027;
-const HOLIDAYEXPLORE = new Set(['TH', 'MY']);
+const HOLIDAYEXPLORE = new Set(['TH', 'MY', 'AE']);
 // Hand-entered from official calendars: Taiwan (DGPA) and India (DoPT gazetted list for Delhi).
 const LOCAL = new Set(['TW', 'IN']);
 
