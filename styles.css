@@ -152,3 +152,12 @@ button.secondary { background: transparent; color: var(--accent); border: 1px so
 .rate-lines li.good { color: var(--good); background: var(--good-soft); }
 .rate-lines li.warn { color: var(--warn); background: var(--warn-soft); }
 .rate-lines li.muted { color: var(--muted); padding-left: 0; }
+
+.travel-lines { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 4px; font-size: 0.9rem; }
+.travel-lines li { padding: 2px 8px; border-radius: 6px; width: fit-content; max-width: 100%; }
+.travel-lines li.muted { color: var(--muted); padding-left: 0; }
+.travel-lines li.good { color: var(--good); background: var(--good-soft); }
+.travel-lines li.warn { color: var(--warn); background: var(--warn-soft); }
+.travel-lines li.danger { color: var(--danger); background: var(--danger-soft); font-weight: 600; }
+.card-actions { margin-top: 12px; }
+button.small { padding: 6px 14px; font-size: 0.9rem; }

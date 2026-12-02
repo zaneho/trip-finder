@@ -245,3 +245,9 @@ Information only, like safety: it never changes the ranking.
 - Source: fawazahmed0/currency-api (`https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@{date|latest}/v1/currencies/sgd.min.json`, mirror `https://{date|latest}.currency-api.pages.dev/...`), no key, CORS `*`, covers every currency on the list (Frankfurter/ECB lacks VND, TWD, AED and others). Checked against ECB rates on 1 Dec 2026: within 0.3%.
 - Verdict: today's SGD rate against the average of the 1st of each of the last 12 months. At least 3% more is "Favourable", at least 3% less is "Weaker", otherwise "Usual". Needs at least 6 months of history, otherwise no line.
 - 13 small requests (today + 12 months), shared by every card; dated files are cached for the session, today's per day.
+
+## Update: visa, getting there, calendar (2 December 2026, at the author's request)
+
+- **Visa rules for Singapore passports:** "Can I enter?" (canienter.com, CC BY-NC 4.0). Its free live API allows only 5 checks a day, so `scripts/build-visa.mjs` downloads the dataset digest (`https://api.canienter.com/llms-full.txt`, one request) and saves Singapore's row to `data/visa.json` (revision recorded). Cards show visa-free (with days, and a red warning when the trip is longer than the allowed stay), visa on arrival, ETA, e-visa or visa required. Re-run the script to refresh.
+- **Getting there:** estimated direct flight time (distance / 800 km/h + 30 min, nearest half hour) and the time difference from Singapore on the trip's start date, using each place's IANA time zone (`tz` in `data/places.json`), so daylight saving is right.
+- **Add to calendar:** each card downloads an .ics file: an all-day event for the trip, with the leave to apply for and holidays used, and (when leave is needed) a reminder 8 weeks before.

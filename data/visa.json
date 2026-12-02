@@ -1,0 +1,108 @@
+{
+  "passport": "SGP",
+  "source": "https://canienter.com",
+  "licence": "CC BY-NC 4.0",
+  "revision": "2026-12-01",
+  "rules": {
+    "TH": {
+      "requirement": "visa_free",
+      "days": 60
+    },
+    "MY": {
+      "requirement": "visa_free",
+      "days": 30
+    },
+    "ID": {
+      "requirement": "visa_free",
+      "days": 30
+    },
+    "VN": {
+      "requirement": "visa_free",
+      "days": 30
+    },
+    "KH": {
+      "requirement": "visa_free",
+      "days": 30
+    },
+    "PH": {
+      "requirement": "visa_free",
+      "days": 30
+    },
+    "LA": {
+      "requirement": "visa_free",
+      "days": 30
+    },
+    "JP": {
+      "requirement": "visa_free",
+      "days": 90
+    },
+    "KR": {
+      "requirement": "visa_free",
+      "days": 90
+    },
+    "TW": {
+      "requirement": "visa_free",
+      "days": 30
+    },
+    "HK": {
+      "requirement": "visa_free",
+      "days": 90
+    },
+    "CN": {
+      "requirement": "visa_free",
+      "days": 30
+    },
+    "IN": {
+      "requirement": "e_visa",
+      "days": null
+    },
+    "NP": {
+      "requirement": "visa_on_arrival",
+      "days": null
+    },
+    "LK": {
+      "requirement": "visa_on_arrival",
+      "days": null
+    },
+    "MV": {
+      "requirement": "visa_on_arrival",
+      "days": null
+    },
+    "AU": {
+      "requirement": "eta",
+      "days": null
+    },
+    "AE": {
+      "requirement": "visa_free",
+      "days": 90
+    },
+    "NZ": {
+      "requirement": "eta",
+      "days": null
+    },
+    "GB": {
+      "requirement": "eta",
+      "days": null
+    },
+    "FR": {
+      "requirement": "visa_free",
+      "days": 90
+    },
+    "IT": {
+      "requirement": "visa_free",
+      "days": 90
+    },
+    "ES": {
+      "requirement": "visa_free",
+      "days": 90
+    },
+    "CH": {
+      "requirement": "visa_free",
+      "days": 90
+    },
+    "TR": {
+      "requirement": "visa_free",
+      "days": 90
+    }
+  }
+}

@@ -6,6 +6,9 @@ import { pickHighlights } from './src/highlights.js';
 import { parseSearch } from './src/input.js';
 import { fetchAdvice, adviceLines, fetchDisasters, nearbyDisasters, disasterLine } from './src/safety.js';
 import { currencyOf, fetchRateHistory, rateVerdict, verdictLine } from './src/currency.js';
+import { flightLine, timeDifferenceLine } from './src/travel.js';
+import { visaLine } from './src/visa.js';
+import { buildIcs, icsFileName } from './src/ics.js';
 
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const form = document.getElementById('search');
@@ -20,7 +23,7 @@ const loadJson = (path) => fetch(path).then((r) => {
 // Bundled data, loaded once. If a load fails, the next search (or Retry) tries again.
 let dataPromise = null;
 function loadData() {
-  dataPromise ??= Promise.all(['data/places.json', 'data/climate.json', 'data/interests.json', 'data/highlights.json'].map(loadJson))
+  dataPromise ??= Promise.all(['data/places.json', 'data/climate.json', 'data/interests.json', 'data/highlights.json', 'data/visa.json'].map(loadJson))
     .catch((err) => { dataPromise = null; throw err; });
   return dataPromise;
 }
@@ -135,7 +138,31 @@ function rateBlock(t, rates) {
   return box;
 }
 
-function renderTrips(trips, interests, highlightsById, safety, rates) {
+// Getting there: flight time, time difference on the trip's dates, and visa rules.
+function travelBlock(t, visa, tripDays) {
+  const box = el('ul', { class: 'travel-lines' });
+  const time = timeDifferenceLine(t.place.tz, t.start);
+  box.append(el('li', { class: 'muted' }, [flightLine(distanceKm(SINGAPORE, t.place)), time].filter(Boolean).join(' · ')));
+  const v = visaLine(visa?.rules?.[t.place.country], tripDays);
+  box.append(el('li', { class: v.tone }, v.text));
+  return box;
+}
+
+function calendarButton(t, country) {
+  const button = el('button', { type: 'button', class: 'secondary small' }, 'Add to calendar');
+  button.addEventListener('click', () => {
+    const blob = new Blob([buildIcs({ ...t, country })], { type: 'text/calendar;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = el('a', { href: url, download: icsFileName(t) });
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  });
+  return el('div', { class: 'card-actions' }, button);
+}
+
+function renderTrips(trips, interests, highlightsById, safety, rates, visa, tripDays) {
   const list = el('ol', { class: 'trips' });
   trips.forEach((t) => {
     const leave = t.leaveDays === 0 ? 'No leave needed' : `${t.leaveDays} leave day${t.leaveDays === 1 ? '' : 's'}`;
@@ -153,8 +180,10 @@ function renderTrips(trips, interests, highlightsById, safety, rates) {
       // Photos only for interests this trip actually matches (no beach photo when it's too wet for the beach).
       photoStrip(pickHighlights(highlightsById[t.place.id], interests.filter((i) => (t.parts[i] ?? 0) > 0))),
       reasons,
+      travelBlock(t, visa, tripDays),
       rateBlock(t, rates),
-      safetyBlock(t, country, safety)));
+      safetyBlock(t, country, safety),
+      calendarButton(t, country)));
   });
   const n = trips.length;
   const summary = n === 5 ? 'Top 5 trips' : `Only ${n} place${n === 1 ? ' matches' : 's match'} your interests for these dates`;
@@ -172,7 +201,7 @@ async function search() {
   button.textContent = 'Finding trips…';
   showMessage('Checking public holidays and weather…');
   try {
-    const [places, climateById, countsById, highlightsById] = await loadData();
+    const [places, climateById, countsById, highlightsById, visa] = await loadData();
 
     const { year } = input;
     const sgOptions = { year, minCount: 10, fallback: false };
@@ -237,7 +266,7 @@ async function search() {
       advice: new Map(countries.map((c, i) => [c, adviceResults[i].status === 'fulfilled' ? adviceResults[i].value : 'error'])),
       disasters: disasterResult,
     };
-    renderTrips(trips, input.interests, highlightsById, safety, rates);
+    renderTrips(trips, input.interests, highlightsById, safety, rates, visa, input.tripDays);
   } catch (err) {
     showMessage(`Something went wrong: ${err.message}`, search);
   } finally {
